@@ -2,7 +2,7 @@
   "name": "waylock-docs",
   "private": true,
   "version": "0.1.0",
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "scripts": {
     "start": "docusaurus start",
     "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build",
@@ -30,14 +30,14 @@
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "strata-storage": "^3.1.4"
+    "strata-storage": "^4.0.0"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/plugin-content-docs": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "typescript": "~7.0.2"
   },
   "engines": {
