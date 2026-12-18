@@ -65,7 +65,7 @@ export async function checkPublication({siteDir, outDir}: {siteDir: string; outD
     throw new Error('Build GA_MEASUREMENT_ID, CLARITY_PROJECT_ID and AMPLITUDE_API_KEY from the FilesHub Waylock vault before deployment');
   }
   const feed = readFileSync(join(outDir, 'feed.xml'), 'utf8');
-  const feedPage = readFileSync(join(outDir, 'feed.html'), 'utf8');
+  const feedPage = readFileSync(join(outDir, 'feed', 'index.html'), 'utf8');
   const displayDate = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}).format(published);
   if (!feed.includes(`<pubDate>${published.toUTCString()}</pubDate>`) || !feedPage.includes(displayDate)) {
     throw new Error('Feed date differs from approved first publication date');
