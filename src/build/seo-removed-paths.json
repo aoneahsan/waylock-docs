@@ -1,0 +1,15 @@
+{
+  "note": "Retired URLs that still answer with a redirect. Tag pages were retired on 2026-12-18 (SA-P32); each goes to the guide that covered the topic.",
+  "redirects": [
+    {"from": "/guide/tags", "to": "/sitemap/"},
+    {"from": "/guide/tags/account", "to": "/guide/account-and-data/"},
+    {"from": "/guide/tags/privacy", "to": "/guide/account-and-data/"},
+    {"from": "/guide/tags/support", "to": "/guide/account-and-data/"},
+    {"from": "/guide/tags/routes", "to": "/guide/route-controls/"},
+    {"from": "/guide/tags/stops", "to": "/guide/route-controls/"},
+    {"from": "/guide/tags/navigation", "to": "/guide/route-controls/"},
+    {"from": "/guide/tags/release", "to": "/guide/release-status/"},
+    {"from": "/guide/tags/android", "to": "/guide/release-status/"}
+  ],
+  "paths": ["/guide/tags/", "/guide/tags/account/", "/guide/tags/privacy/", "/guide/tags/support/", "/guide/tags/routes/", "/guide/tags/stops/", "/guide/tags/navigation/", "/guide/tags/release/", "/guide/tags/android/"]
+}

@@ -4,7 +4,6 @@ title: Is Waylock available yet?
 description: Current Android release status and the checks still required before Waylock appears on Google Play.
 sidebar_label: Release status
 sidebar_position: 1
-tags: [release, Android]
 slug: /release-status
 ---
 
@@ -12,7 +11,7 @@ import {BuildStatus, GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Is Waylock available yet?
 
-<GuideByline path="/guide/release-status" />
+<GuideByline path="/guide/release-status/" />
 
 Waylock is in internal testing. Public installation is not available yet. Invited testers install through Google Play using the private opt-in link. This page will link to Google Play when open testing or production begins. Plans are bought on the [website](https://waylock.aoneahsan.com/plans) through Polar, not in the app.
 

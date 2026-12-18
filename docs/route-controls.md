@@ -4,7 +4,6 @@ title: How are Waylock routes meant to work?
 description: Planned stop locks, distance ranges and wrong-turn choices, with the current release limits.
 sidebar_label: Route controls
 sidebar_position: 2
-tags: [routes, stops, navigation]
 slug: /route-controls
 ---
 
@@ -12,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # How are Waylock routes meant to work?
 
-<GuideByline path="/guide/route-controls" />
+<GuideByline path="/guide/route-controls/" />
 
 Waylock is intended to let you hold a delivery stop in place, choose a range for a trip stop and decide what to do after a wrong turn. Device proof is still missing. Before treating these as available steps, [check the release status](./release-status.md).
 

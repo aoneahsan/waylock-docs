@@ -1,7 +1,10 @@
 import {readFileSync} from 'node:fs';
 import type {Config} from '@docusaurus/types';
 import waylockBuildPlugin from './src/build/plugin';
+import localPaths from './src/build/local-paths';
 import {OTHER_PLATFORMS} from './src/data/platforms';
+import {publisherGraph} from './src/data/structured-data';
+import removedPaths from './src/build/seo-removed-paths.json';
 
 const siteUrl = 'https://waylock-docs.aoneahsan.com';
 // Analytics ids come from the deploy shell (FilesHub Waylock vault); this repo is public, so none is committed.
@@ -25,8 +28,10 @@ const config: Config = {
   favicon: 'img/favicon.svg',
   organizationName: 'aoneahsan',
   projectName: 'waylock-docs',
-  trailingSlash: false,
+  // GitHub Pages serves folder/index.html and 301s /x to /x/, so every URL is the slashed form (SA-P26/P27).
+  trailingSlash: true,
   onBrokenLinks: 'throw',
+  baseUrlIssueBanner: false,
   future: {v4: true, faster: true},
   // Unnamespaced, so Docusaurus reads the plain `theme` key static/appearance-prepaint.js writes before it runs.
   storage: {type: 'localStorage', namespace: false},
@@ -49,7 +54,12 @@ const config: Config = {
             '**/__tests__/**',
             'MANUAL-TASKS.md',
             'story/**',
+            'search-consoles/**',
+            'features/**',
           ],
+          // Tag pages are retired (SA-P32): an empty tags file plus 'throw' stops the build if a tag comes back.
+          tags: 'tags.yml',
+          onInlineTags: 'throw',
         },
         blog: false,
         // src/build/site-output.ts writes sitemap.xml from the page ledger. Plugins' postBuild hooks run concurrently, so this one would race it.
@@ -63,8 +73,10 @@ const config: Config = {
   clientModules: ['./src/client/legal-notice.ts', './src/client/analytics.ts', './src/client/appearance.ts'],
   plugins: [
     waylockBuildPlugin,
+    localPaths,
     // The Waylock API, its OpenAPI document and the MCP server name `/docs/developers` as the docs address.
-    ['@docusaurus/plugin-client-redirects', {redirects: [{from: '/docs/developers', to: '/guide/developers'}]}],
+    // The retired tag pages point at the guide that covered each topic (src/build/seo-removed-paths.json).
+    ['@docusaurus/plugin-client-redirects', {redirects: [{from: '/docs/developers', to: '/guide/developers/'}, ...removedPaths.redirects]}],
   ],
   themes: [
     [
@@ -121,6 +133,10 @@ const config: Config = {
           {label: 'Updates', to: '/feed'},
         ]},
         {title: 'Waylock', items: [
+          {label: 'Waylock home', href: 'https://waylock.aoneahsan.com/'},
+          {label: 'Plans and prices', href: 'https://waylock.aoneahsan.com/plans'},
+          {label: 'Check availability', href: 'https://waylock.aoneahsan.com/download'},
+          {label: 'More from Zaions', to: '/ecosystem/'},
           {label: 'Privacy Policy', href: 'https://waylock.aoneahsan.com/privacy'},
           {label: 'Terms of Service', href: 'https://waylock.aoneahsan.com/terms'},
           {label: 'Account deletion', href: 'https://waylock.aoneahsan.com/delete-account'},
@@ -144,6 +160,8 @@ const config: Config = {
       attributes: {name: 'yandex-verification', content: 'bfb02722189028cf'},
     },
     {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Waylock guide updates', href: `${siteUrl}/feed.xml`}},
+    // Publisher, Zaions, this site and Waylock itself, in the HTML every page is served with.
+    {tagName: 'script', attributes: {type: 'application/ld+json'}, innerHTML: JSON.stringify(publisherGraph).replace(/</g, '\\u003c')},
   ],
 };
 

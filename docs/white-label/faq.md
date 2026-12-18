@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Questions buyers ask about a Waylock licence
 
-<GuideByline path="/guide/white-label/faq" />
+<GuideByline path="/guide/white-label/faq/" />
 
 ## Do I get the source code with a licence?
 

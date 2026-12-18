@@ -4,7 +4,6 @@ title: Moving from Routific to Waylock
 description: How Routific and Waylock differ, and where to start in Waylock if you use Routific today.
 sidebar_label: Routific
 sidebar_position: 5
-tags: [routes]
 slug: /compare/routific
 ---
 

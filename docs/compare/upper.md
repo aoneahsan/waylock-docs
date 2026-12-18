@@ -4,7 +4,6 @@ title: Moving from Upper Route Planner to Waylock
 description: How Upper Route Planner and Waylock differ, and where to start in Waylock if you use Upper Route Planner today.
 sidebar_label: Upper Route Planner
 sidebar_position: 8
-tags: [routes]
 slug: /compare/upper
 ---
 

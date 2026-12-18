@@ -4,7 +4,6 @@ title: Moving from inRoute to Waylock
 description: How inRoute and Waylock differ, and where to start in Waylock if you use inRoute today.
 sidebar_label: inRoute
 sidebar_position: 13
-tags: [routes]
 slug: /compare/inroute
 ---
 

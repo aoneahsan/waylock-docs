@@ -1,0 +1,208 @@
+{
+  "$schema": "ecosystem-vendored",
+  "source": "projects-finalization-record/ecosystem/products.json",
+  "sourceCommit": "355b5f1",
+  "vendored": "2026-12-18",
+  "currentProductId": "waylock",
+  "note": "showcase: true rows minus Waylock; live URLs re-proven 200 on 2026-12-18 (npm package pages answer 403 to curl and are linked as recorded). Copied into the docs site from waylock-website/src/data/ecosystem.json on 2026-12-18.",
+  "products": [
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "url": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/ztools.svg",
+      "featured": true
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "url": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "category": "saas-package",
+      "logo": "/img/ecosystem/native-update.svg",
+      "featured": true
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "url": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "category": "mobile-app",
+      "logo": "/img/ecosystem/netcage.svg",
+      "featured": true
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "url": "https://habitforge.aoneahsan.com",
+      "docsUrl": "https://habitforge-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/habitforge.svg",
+      "featured": true
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "url": "https://eatthis.aoneahsan.com",
+      "docsUrl": "https://eatthis-docs.aoneahsan.com",
+      "category": "mobile-app",
+      "logo": "/img/ecosystem/eatthis.svg",
+      "featured": true
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "url": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/lifewell.svg",
+      "featured": true
+    },
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "url": "https://rentparty.aoneahsan.com",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/rentparty.svg",
+      "featured": true
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "url": "https://clearhire.aoneahsan.com",
+      "docsUrl": "https://clearhire-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/clearhire.svg",
+      "featured": true
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "url": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/trizlink.svg",
+      "featured": true
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "url": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "category": "browser-extension",
+      "logo": "/img/ecosystem/video-controls-plus.svg",
+      "featured": true
+    },
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "url": "https://achat.aoneahsan.com",
+      "docsUrl": "https://achat-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/achat.svg",
+      "featured": false
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "url": "https://callvault.aoneahsan.com",
+      "docsUrl": "https://callvault-docs.aoneahsan.com",
+      "category": "mobile-app",
+      "logo": "/img/ecosystem/callvault.svg",
+      "featured": false
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "url": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "category": "package",
+      "logo": "/img/ecosystem/capacitor-auth-manager.svg",
+      "featured": false
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "url": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "category": "wordpress-plugin-saas",
+      "logo": "/img/ecosystem/empora.svg",
+      "featured": false
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "url": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/labflow.svg",
+      "featured": false
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "url": "https://linux-cleanup.aoneahsan.com",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com",
+      "category": "desktop-app-cli",
+      "logo": "/img/ecosystem/linux-cleanup.svg",
+      "featured": false
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "url": "https://github.com/aoneahsan/macleanup",
+      "docsUrl": null,
+      "category": "desktop-app-cli",
+      "logo": "/img/ecosystem/macleanup.svg",
+      "featured": false
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "url": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "category": "web-app",
+      "logo": "/img/ecosystem/pregnancypal.svg",
+      "featured": false
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "url": "https://smsapp.aoneahsan.com",
+      "docsUrl": "https://smsapp-docs.aoneahsan.com",
+      "category": "mobile-app",
+      "logo": "/img/ecosystem/smsapp.svg",
+      "featured": false
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "url": "https://www.npmjs.com/package/strata-storage",
+      "docsUrl": "https://stratastorage-docs.aoneahsan.com",
+      "category": "package",
+      "logo": "/img/ecosystem/strata-storage.svg",
+      "featured": false
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "url": "https://tilawah.aoneahsan.com",
+      "docsUrl": null,
+      "category": "web-app",
+      "logo": "/img/ecosystem/tilawah.svg",
+      "featured": false
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "url": "https://windowsweep.aoneahsan.com",
+      "docsUrl": null,
+      "category": "desktop-app-cli",
+      "logo": "/img/ecosystem/windowsweep.svg",
+      "featured": false
+    }
+  ]
+}

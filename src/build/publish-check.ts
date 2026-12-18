@@ -40,17 +40,17 @@ export async function checkPublication({siteDir, outDir}: {siteDir: string; outD
   if (!gate.signedBuildVersion || !Number.isInteger(gate.signedBuildVersionCode)) {
     throw new Error('Record signedBuildVersion and signedBuildVersionCode from the signed build before deployment');
   }
-  if (dates['/guide/release-status'].updated < (gate.firstFeedPublicationDate as string)) {
-    throw new Error('/guide/release-status: last-updated date is older than its first publication date');
+  if (dates['/guide/release-status/'].updated < (gate.firstFeedPublicationDate as string)) {
+    throw new Error('/guide/release-status/: last-updated date is older than its first publication date');
   }
-  for (const path of Object.keys(dates).filter(path => path === '/sitemap' || path === '/feed' || path.startsWith('/guide/tags'))) {
+  for (const path of Object.keys(dates).filter(path => path === '/sitemap/' || path === '/feed/')) {
     if (gate.utilityApprovedWords?.[path] !== dates[path].words) {
       throw new Error(`${path}: utility-page words differ from exact Story Gate 4 approval`);
     }
   }
   for (const [path, key] of [
-    ['/guide/route-controls', 'routeControlsApprovedWords'],
-    ['/guide/account-and-data', 'accountDataApprovedWords'],
+    ['/guide/route-controls/', 'routeControlsApprovedWords'],
+    ['/guide/account-and-data/', 'accountDataApprovedWords'],
   ] as const) {
     if (gate[key] !== dates[path]?.words) throw new Error(`${path}: rendered words differ from exact Story Gate 4 approval`);
   }

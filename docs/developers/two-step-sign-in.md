@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Two-step sign-in
 
-<GuideByline path="/guide/developers/two-step-sign-in" />
+<GuideByline path="/guide/developers/two-step-sign-in/" />
 
 **After Google, Waylock asks for a six-digit code from an app on your phone, so someone with your Google password still can't open your routes.** It's optional for everyone and free on every plan. It lives on the website under [Account → Two-step sign-in](https://waylock.aoneahsan.com/account/security), and in the Android app under **Settings → Two-step sign-in**. Turning it on in one turns it on for both.
 

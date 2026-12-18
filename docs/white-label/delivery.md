@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # What is delivered with a Waylock licence
 
-<GuideByline path="/guide/white-label/delivery" />
+<GuideByline path="/guide/white-label/delivery/" />
 
 Waylock sells one platform group: the mobile app. A licence for it covers four things.
 

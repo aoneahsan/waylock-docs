@@ -4,7 +4,6 @@ title: Moving from Google Maps to Waylock
 description: How Google Maps and Waylock differ, and where to start in Waylock if you use Google Maps today.
 sidebar_label: Google Maps
 sidebar_position: 21
-tags: [routes]
 slug: /compare/google-maps
 ---
 

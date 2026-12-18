@@ -4,7 +4,6 @@ title: Moving from Maposcope to Waylock
 description: How Maposcope and Waylock differ, and where to start in Waylock if you use Maposcope today.
 sidebar_label: Maposcope
 sidebar_position: 11
-tags: [routes]
 slug: /compare/maposcope
 ---
 

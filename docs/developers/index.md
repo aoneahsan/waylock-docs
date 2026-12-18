@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Waylock for developers
 
-<GuideByline path="/guide/developers" />
+<GuideByline path="/guide/developers/" />
 
 **Your saved places, route plans, stops and trip stop requests can be read and changed from outside Waylock, by tools you connect yourself.** A depot spreadsheet with an access key, an assistant such as Claude planning with your routes, or your dispatch system hearing the moment a stop is marked delivered. You set each one up on **Other apps**: on the website under [Account → Other apps](https://waylock.aoneahsan.com/account/apps), or in the Android app under **Settings → Other apps**. Both show the same list, so removing something in one place removes it in both.
 

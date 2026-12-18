@@ -1,5 +1,5 @@
 import {createHash} from 'node:crypto';
-import {existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 
 const host = 'https://waylock-docs.aoneahsan.com';
@@ -15,31 +15,20 @@ function readJson<T>(path: string): T {
   return JSON.parse(readFileSync(path, 'utf8')) as T;
 }
 
-/** The pages inside one built folder. Its index.html is the folder's own page, listed separately under its clean path. */
+/** The pages inside one built folder: each subfolder's index.html, listed under its slashed URL. */
 function folderRoutes(outDir: string, folder: string): Route[] {
-  return readdirSync(join(outDir, folder))
-    .filter(name => name.endsWith('.html') && name !== 'index.html')
-    .map(name => ({path: `/${folder}/${name.slice(0, -5)}`, file: `${folder}/${name}`}));
+  return readdirSync(join(outDir, folder), {withFileTypes: true})
+    .filter(entry => entry.isDirectory() && existsSync(join(outDir, folder, entry.name, 'index.html')))
+    .map(entry => ({path: `/${folder}/${entry.name}/`, file: `${folder}/${entry.name}/index.html`}));
 }
 
+/** Every indexable page, in the one URL form GitHub Pages serves without a hop: `/x/` from `x/index.html`. */
 function listRoutes(outDir: string): Route[] {
-  const routes: Route[] = [
-    {path: '/', file: 'index.html'},
-    {path: '/guide/release-status', file: 'guide/release-status.html'},
-    {path: '/guide/route-controls', file: 'guide/route-controls.html'},
-    {path: '/guide/account-and-data', file: 'guide/account-and-data.html'},
-    {path: '/sitemap', file: 'sitemap.html'},
-    {path: '/feed', file: 'feed.html'},
-    {path: '/apps', file: 'apps.html'},
-  ];
-  routes.push(...folderRoutes(outDir, 'guide/tags'));
-  routes.push({path: '/guide/tags', file: 'guide/tags.html'});
-  routes.push({path: '/guide/white-label', file: 'guide/white-label.html'});
-  routes.push(...folderRoutes(outDir, 'guide/white-label'));
-  routes.push({path: '/guide/developers', file: 'guide/developers.html'});
-  routes.push(...folderRoutes(outDir, 'guide/developers'));
-  routes.push({path: '/guide/compare', file: 'guide/compare.html'});
-  routes.push(...folderRoutes(outDir, 'guide/compare'));
+  const page = (path: string): Route => ({path, file: path === '/' ? 'index.html' : `${path.slice(1)}index.html`});
+  const routes: Route[] = ['/', '/guide/release-status/', '/guide/route-controls/', '/guide/account-and-data/', '/sitemap/', '/feed/', '/apps/', '/ecosystem/'].map(page);
+  for (const section of ['white-label', 'developers', 'compare']) {
+    routes.push(page(`/guide/${section}/`), ...folderRoutes(outDir, `guide/${section}`));
+  }
   return routes;
 }
 
@@ -80,7 +69,7 @@ export function printLedger({siteDir, outDir}: SitePaths): void {
 }
 
 function writeSitemap(outDir: string, routes: Array<Route & {changed: string}>): void {
-  const urls = routes.filter(route => !route.path.startsWith('/guide/tags')).map(route => `  <url><loc>${escapeXml(host + route.path)}</loc><lastmod>${route.changed}</lastmod></url>`);
+  const urls = routes.map(route => `  <url><loc>${escapeXml(host + route.path)}</loc><lastmod>${route.changed}</lastmod></url>`);
   writeFileSync(join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
 }
 
@@ -116,24 +105,11 @@ function writeFeed({siteDir, outDir}: SitePaths): void {
   const first = readJson<Omit<FeedItem, 'date' | 'path'>>(join(siteDir, 'src/content/feed-item-en-GB.json'));
   const developers = readJson<FeedItem>(join(siteDir, 'src/content/feed-item-developers-en-GB.json'));
   if (!validDay(firstDate) || !validDay(developers.date)) throw new Error('Invalid or future feed date');
-  const items: FeedItem[] = [developers, ...(firstDate ? [{...first, date: firstDate, path: '/guide/release-status'}] : [])]
+  const items: FeedItem[] = [developers, ...(firstDate ? [{...first, date: firstDate, path: '/guide/release-status/'}] : [])]
     .sort((a, b) => b.date.localeCompare(a.date));
   const newest = new Date(`${items[0].date}T00:00:00Z`).toUTCString();
-  const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Waylock guide updates</title><link>${host}/feed</link><description>Dated changes to Waylock's public guides and release status.</description><language>en-GB</language><lastBuildDate>${newest}</lastBuildDate><atom:link href="${host}/feed.xml" rel="self" type="application/rss+xml"/>${items.map(feedItemXml).join('')}</channel></rss>\n`;
+  const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Waylock guide updates</title><link>${host}/feed/</link><description>Dated changes to Waylock's public guides and release status.</description><language>en-GB</language><lastBuildDate>${newest}</lastBuildDate><atom:link href="${host}/feed.xml" rel="self" type="application/rss+xml"/>${items.map(feedItemXml).join('')}</channel></rss>\n`;
   writeFileSync(join(outDir, 'feed.xml'), rss);
-}
-
-/**
- * GitHub Pages answers `/guide/x/` from `guide/x/index.html`, so each page gets a tiny noindexed hop to its clean URL.
- * Without it, the slash variant of a shared link is a 404.
- */
-function writeSlashRedirects(outDir: string, routes: Route[]): void {
-  for (const route of routes.filter(item => item.path !== '/')) {
-    const target = escapeXml(host + route.path);
-    mkdirSync(join(outDir, route.path.slice(1)), {recursive: true});
-    writeFileSync(join(outDir, route.path.slice(1), 'index.html'),
-      `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0; url=${target}"><title>Waylock guides</title></head><body><a href="${target}">${target}</a></body></html>`);
-  }
 }
 
 /**
@@ -153,7 +129,6 @@ export function verifyAndWriteSiteOutput({siteDir, outDir}: SitePaths): void {
   if (Object.keys(ledger).length !== routes.length) throw new Error('page-dates.json includes a stale or missing route');
   writeSitemap(outDir, routes);
   writeNotFound(outDir);
-  writeSlashRedirects(outDir, routes);
   writeFeed({siteDir, outDir});
   if (!existsSync(join(outDir, 'CNAME'))) throw new Error('CNAME missing from built output');
   process.stdout.write(`Verified ${routes.length} routes, sitemap.xml, feed.xml and CNAME.\n`);

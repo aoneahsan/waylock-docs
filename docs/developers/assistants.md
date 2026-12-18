@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Assistants
 
-<GuideByline path="/guide/developers/assistants" />
+<GuideByline path="/guide/developers/assistants/" />
 
 **Claude, ChatGPT and coding tools can plan with your routes through Waylock's MCP address.** You approve each one on a Waylock page and choose what it can do. It never needs an access key.
 

@@ -4,7 +4,6 @@ title: Moving from RoadWarrior to Waylock
 description: How RoadWarrior and Waylock differ, and where to start in Waylock if you use RoadWarrior today.
 sidebar_label: RoadWarrior
 sidebar_position: 3
-tags: [routes]
 slug: /compare/roadwarrior
 ---
 

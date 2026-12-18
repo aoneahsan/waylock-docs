@@ -4,7 +4,6 @@ title: Moving from Sygic GPS Navigation to Waylock
 description: How Sygic GPS Navigation and Waylock differ, and where to start in Waylock if you use Sygic GPS Navigation today.
 sidebar_label: Sygic GPS Navigation
 sidebar_position: 16
-tags: [routes]
 slug: /compare/sygic
 ---
 

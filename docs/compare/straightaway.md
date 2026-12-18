@@ -4,7 +4,6 @@ title: Moving from Straightaway to Waylock
 description: How Straightaway and Waylock differ, and where to start in Waylock if you use Straightaway today.
 sidebar_label: Straightaway
 sidebar_position: 10
-tags: [routes]
 slug: /compare/straightaway
 ---
 

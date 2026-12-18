@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Developer changelog
 
-<GuideByline path="/guide/developers/changelog" />
+<GuideByline path="/guide/developers/changelog/" />
 
 Changes to what outside apps can reach in Waylock, newest first. The [OpenAPI document](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json) always describes the API as it runs now.
 

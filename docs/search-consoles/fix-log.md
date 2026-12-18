@@ -1,0 +1,45 @@
+# Search console fix log: waylock-docs.aoneahsan.com
+
+Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
+waylock-docs URL list). Excluded from the docs build and the content lint.
+
+## waylock-website#1 (docs list) + projects-finalization-record#2 (A, B) · 2026-12-18 · commit: not yet (main session)
+
+Status: built, deploy pending (main session). Gates green locally; nothing is live yet.
+
+| Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof |
+|---|---|---|---|---|---|
+| Two URL forms per page | SA-P26/P27 | live `/guide/route-controls` and `/guide/route-controls/` both 200, the slashed one a noindex hop | `trailingSlash: true` `docusaurus.config.ts:31`; `listRoutes()` `src/build/site-output.ts:26` slashed; slash hops removed | "flat .html page", canonical = `host + route` | pending deploy |
+| No JSON-LD | SA-P30 | none in the build | Person, Zaions, WebSite, SoftwareApplication with offers `src/data/structured-data.ts`, headTag `docusaurus.config.ts:162` | Person/Zaions/SoftwareApplication/WebSite checks on every page | pending deploy |
+| 7+ tag pages thin | SA-P32 | nine tag pages built | tags retired: front matter removed from 24 guides, `docs/tags.yml` `{}` + `onInlineTags: 'throw'` (`:61`), theme overrides deleted, redirects `src/build/seo-removed-paths.json` via `:77` | "a removed URL has no redirect", "a tag page is built again" | pending deploy |
+| Docs home: intro 150-250, Start here 3-5, Popular guides 8-12, FAQ 4-6 + FAQPage, last updated, 500+ words | SA-P32 | 354 visible main words, none of the blocks | `src/pages/index.tsx:18,87,91,100`, words `src/content/home.ts` (intro 197 words, main 968) | `checkHome()` in `src/build/seo-contract.mts` | pending deploy |
+| Ecosystem block + footer links to product home, /plans, download, /ecosystem/ | ecosystem standard | none | `src/theme/Footer/index.tsx`, `src/components/EcosystemBand.tsx`, `src/pages/ecosystem.tsx`, footer `docusaurus.config.ts:135` | band hosts 8+, footer link checks | pending deploy |
+| robots.txt names AI crawlers; llms.txt slash form | SA-P05 | generic robots; slashless llms links | `static/robots.txt`, `static/llms.txt` | both checked | pending deploy |
+| Third-party link followed | link law | Standard Webhooks link without nofollow | `docs/developers/webhooks.md` | "third-party link without nofollow" | pending deploy |
+
+Overruled by owner law (2026-11-27): "noindex,follow the tag pages / white-label pages" → tag pages retired with
+redirects; white-label pages kept indexable (shingle overlap with sister sites 10% or less).
+
+Contract: `yarn build` = `docusaurus build && yarn seo:contract` (`node src/build/seo-contract.mts`), not a postBuild
+hook. Fail-before: 130 failures on the pre-change build. Planted defects (noindex on a guide, the FAQ wrapped in
+`<div hidden>`, a sitemap URL dropped, a removed redirect deleted) each fail it. Pass-after: "42 indexable pages,
+sitemap equal to canonicals."
+
+### Pending
+
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Story Gate 4 for changed words | `/sitemap/`, `/guide/route-controls/`, `/guide/account-and-data/` lost their tag chips or topic cards, so `yarn publish:check` refuses until approved; agents never approve words | owner | approve, then record the new fingerprints in `src/content/publication.json` |
+| Deploy + live proof + IndexNow | main session owns deploys | main session | build, push `build/` to `gh-pages` (fetch `o gh-pages` first), retest below |
+| 19 compare pages | prices last checked 2026-11-07 | comparison-hub refresh agent | re-source and date |
+| Click-dummy D-108 review | drawn, not yet approved | owner | review `waylock-click-dummy/docs-home.html` |
+
+### Retest
+
+```
+curl -sI https://waylock-docs.aoneahsan.com/guide/route-controls | head -3   # expect 301 to the slashed URL
+curl -s https://waylock-docs.aoneahsan.com/guide/route-controls/ | grep -o 'rel=canonical href=[^ >]*'
+curl -s https://waylock-docs.aoneahsan.com/guide/tags/routes/ | grep -o 'url=[^"]*'
+curl -s https://waylock-docs.aoneahsan.com/ | grep -c 'ld+json'
+curl -s https://waylock-docs.aoneahsan.com/sitemap.xml | grep -c '<loc>'   # expect 42
+```

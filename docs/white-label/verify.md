@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Checking a Waylock licence
 
-<GuideByline path="/guide/white-label/verify" />
+<GuideByline path="/guide/white-label/verify/" />
 
 Every licensed copy carries a licence key, which starts with `WAYLOCK-`, and serves a licence file at `/.well-known/waylock-white-label-license.json`. Verification is run by our licensing service.
 

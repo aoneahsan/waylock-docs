@@ -4,7 +4,6 @@ title: Moving from OptimoRoute to Waylock
 description: How OptimoRoute and Waylock differ, and where to start in Waylock if you use OptimoRoute today.
 sidebar_label: OptimoRoute
 sidebar_position: 7
-tags: [routes]
 slug: /compare/optimoroute
 ---
 

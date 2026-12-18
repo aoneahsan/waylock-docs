@@ -1,202 +1,170 @@
 {
   "/": {
-    "updated": "2026-11-20",
-    "words": "ed63dc98f545efa5"
+    "updated": "2026-12-18",
+    "words": "f238620812506b3d"
   },
-  "/guide/release-status": {
+  "/guide/release-status/": {
     "updated": "2026-11-09",
-    "words": "7997eb41fae393b5"
+    "words": "14f6db602f758c67"
   },
-  "/guide/route-controls": {
+  "/guide/route-controls/": {
     "updated": "2026-11-07",
-    "words": "cb0e39d81cce7afb"
+    "words": "9484ae058bd80252"
   },
-  "/guide/account-and-data": {
+  "/guide/account-and-data/": {
     "updated": "2026-11-21",
-    "words": "562fa1da25c9ad0f"
+    "words": "8e402fbcec863150"
   },
-  "/sitemap": {
-    "updated": "2026-11-21",
-    "words": "177168fa40b0f2b0"
+  "/sitemap/": {
+    "updated": "2026-12-18",
+    "words": "de126f222c6e8556"
   },
-  "/feed": {
+  "/feed/": {
     "updated": "2026-11-21",
     "words": "ea81492a21b03bf7"
   },
-  "/guide/tags/account": {
-    "updated": "2026-11-07",
-    "words": "b3128cd5dc3cc2fb"
+  "/apps/": {
+    "updated": "2026-11-20",
+    "words": "ace536488fb37b93"
   },
-  "/guide/tags/android": {
-    "updated": "2026-11-09",
-    "words": "e5271066822e54eb"
+  "/ecosystem/": {
+    "updated": "2026-12-18",
+    "words": "29406023fcfd0fef"
   },
-  "/guide/tags/navigation": {
-    "updated": "2026-11-07",
-    "words": "7a71f4ab45ec2d98"
-  },
-  "/guide/tags/privacy": {
-    "updated": "2026-11-07",
-    "words": "c9bb1abf17a3d75d"
-  },
-  "/guide/tags/release": {
-    "updated": "2026-11-07",
-    "words": "17f7d87a58a1df80"
-  },
-  "/guide/tags/routes": {
-    "updated": "2026-11-07",
-    "words": "663190853f880160"
-  },
-  "/guide/tags/stops": {
-    "updated": "2026-10-24",
-    "words": "c16b5998c0df5da2"
-  },
-  "/guide/tags/support": {
-    "updated": "2026-10-24",
-    "words": "04c41a5833a997a3"
-  },
-  "/guide/tags": {
-    "updated": "2026-10-24",
-    "words": "3c6de18712f6c080"
-  },
-  "/guide/white-label": {
+  "/guide/white-label/": {
     "updated": "2026-11-14",
     "words": "7c033433f34bb4a2"
   },
-  "/guide/white-label/delivery": {
+  "/guide/white-label/delivery/": {
     "updated": "2026-11-13",
     "words": "2a90ad025d873bc0"
   },
-  "/guide/white-label/faq": {
+  "/guide/white-label/faq/": {
     "updated": "2026-11-14",
     "words": "823f8b580576a61a"
   },
-  "/guide/white-label/setup": {
+  "/guide/white-label/setup/": {
     "updated": "2026-11-14",
     "words": "b84f76ecbd13223a"
   },
-  "/guide/white-label/updates": {
+  "/guide/white-label/updates/": {
     "updated": "2026-11-13",
     "words": "319ef5a2f4dbba31"
   },
-  "/guide/white-label/verify": {
+  "/guide/white-label/verify/": {
     "updated": "2026-11-13",
     "words": "62eb5110c61338ef"
   },
-  "/guide/developers": {
+  "/guide/developers/": {
     "updated": "2026-11-21",
     "words": "0382b0bf30707892"
   },
-  "/guide/developers/access-keys": {
+  "/guide/developers/access-keys/": {
     "updated": "2026-11-21",
     "words": "305aadfa6402542c"
   },
-  "/guide/developers/api": {
+  "/guide/developers/api/": {
     "updated": "2026-11-21",
     "words": "231a203fe408311c"
   },
-  "/guide/developers/assistants": {
+  "/guide/developers/assistants/": {
     "updated": "2026-11-21",
     "words": "5ef9deec01d489d6"
   },
-  "/guide/developers/changelog": {
+  "/guide/developers/changelog/": {
     "updated": "2026-11-21",
     "words": "b77ba323a34e25b9"
   },
-  "/guide/developers/two-step-sign-in": {
+  "/guide/developers/two-step-sign-in/": {
     "updated": "2026-11-21",
     "words": "e6284bb3ef548b09"
   },
-  "/guide/developers/webhooks": {
+  "/guide/developers/webhooks/": {
     "updated": "2026-11-21",
     "words": "4f033cf71d627931"
   },
-  "/guide/compare": {
+  "/guide/compare/": {
     "updated": "2026-11-13",
-    "words": "cd4e866903094d57"
+    "words": "04b870d536f80899"
   },
-  "/guide/compare/furkot": {
+  "/guide/compare/furkot/": {
     "updated": "2026-11-09",
-    "words": "0c11d696ce8fa819"
+    "words": "3faedeb732984688"
   },
-  "/guide/compare/google-maps": {
+  "/guide/compare/google-maps/": {
     "updated": "2026-11-09",
-    "words": "2b748e58d5772140"
+    "words": "a4d5ed189d02980d"
   },
-  "/guide/compare/inroute": {
+  "/guide/compare/inroute/": {
     "updated": "2026-11-09",
-    "words": "966507a822de032f"
+    "words": "39b4527e28bcdde3"
   },
-  "/guide/compare/magic-earth": {
+  "/guide/compare/magic-earth/": {
     "updated": "2026-11-09",
-    "words": "dcab3b11acf089e6"
+    "words": "47bee234c85cfc00"
   },
-  "/guide/compare/maposcope": {
+  "/guide/compare/maposcope/": {
     "updated": "2026-11-09",
-    "words": "d1a1f4f49d288e00"
+    "words": "e964222ea4f63fbb"
   },
-  "/guide/compare/myrouteonline": {
+  "/guide/compare/myrouteonline/": {
     "updated": "2026-11-09",
-    "words": "e0acf35765f3a482"
+    "words": "4809dd1aa8cf3d18"
   },
-  "/guide/compare/optimoroute": {
+  "/guide/compare/optimoroute/": {
     "updated": "2026-11-09",
-    "words": "f1620d8567f0458d"
+    "words": "e27eee6d50d86a3e"
   },
-  "/guide/compare/organic-maps": {
+  "/guide/compare/organic-maps/": {
     "updated": "2026-11-09",
-    "words": "e53afdc04258501b"
+    "words": "ce480d17434058e4"
   },
-  "/guide/compare/osmand": {
+  "/guide/compare/osmand/": {
     "updated": "2026-11-09",
-    "words": "263c87902221c111"
+    "words": "6ce58ead44e8ebde"
   },
-  "/guide/compare/roadtrippers": {
+  "/guide/compare/roadtrippers/": {
     "updated": "2026-11-09",
-    "words": "104c1bfaac6ce3cc"
+    "words": "c40b09c88ece46c8"
   },
-  "/guide/compare/roadwarrior": {
+  "/guide/compare/roadwarrior/": {
     "updated": "2026-11-09",
-    "words": "eabf5fd88a4fbed2"
+    "words": "6db7cef700d43f8d"
   },
-  "/guide/compare/route4me": {
+  "/guide/compare/route4me/": {
     "updated": "2026-11-09",
-    "words": "9003c4b1a99e620b"
+    "words": "f9246da6213bd7c1"
   },
-  "/guide/compare/routific": {
+  "/guide/compare/routific/": {
     "updated": "2026-11-09",
-    "words": "66151455a1bf2de5"
+    "words": "6957727d2f361dd2"
   },
-  "/guide/compare/spoke": {
+  "/guide/compare/spoke/": {
     "updated": "2026-11-09",
-    "words": "f25a0ed8e6349fe1"
+    "words": "63e879b9415a4916"
   },
-  "/guide/compare/straightaway": {
+  "/guide/compare/straightaway/": {
     "updated": "2026-11-09",
-    "words": "c660f338aed0ad9d"
+    "words": "edec09b76515181c"
   },
-  "/guide/compare/sygic": {
+  "/guide/compare/sygic/": {
     "updated": "2026-11-09",
-    "words": "fb0983fe9e4811c1"
+    "words": "e797766f8a9e91a4"
   },
-  "/guide/compare/upper": {
+  "/guide/compare/upper/": {
     "updated": "2026-11-09",
-    "words": "38009453667cb5d5"
+    "words": "578bd30debb5eb62"
   },
-  "/guide/compare/wanderlog": {
+  "/guide/compare/wanderlog/": {
     "updated": "2026-11-09",
-    "words": "013a99960039d3a7"
+    "words": "26f4c69f45a3caf7"
   },
-  "/guide/compare/waze": {
+  "/guide/compare/waze/": {
     "updated": "2026-11-09",
-    "words": "dbaf5635bf525c3d"
+    "words": "7ecee5769667a25c"
   },
-  "/guide/compare/zeo": {
+  "/guide/compare/zeo/": {
     "updated": "2026-11-09",
-    "words": "160d52407392cb62"
-  },
-  "/apps": {
-    "updated": "2026-11-20",
-    "words": "ace536488fb37b93"
+    "words": "cb6aa96f2b985a19"
   }
 }

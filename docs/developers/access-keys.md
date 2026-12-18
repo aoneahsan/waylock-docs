@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Access keys
 
-<GuideByline path="/guide/developers/access-keys" />
+<GuideByline path="/guide/developers/access-keys/" />
 
 **An access key lets a spreadsheet, script or dispatch tool use the [Waylock API](./api.md) as you, with only what you tick.** Keys look like `wl_pat_…`. You make them on **Other apps**, under **Access keys**: on the [website](https://waylock.aoneahsan.com/account/apps) or in the Android app's **Settings**.
 

@@ -4,7 +4,6 @@ title: Moving from Wanderlog to Waylock
 description: How Wanderlog and Waylock differ, and where to start in Waylock if you use Wanderlog today.
 sidebar_label: Wanderlog
 sidebar_position: 14
-tags: [routes]
 slug: /compare/wanderlog
 ---
 

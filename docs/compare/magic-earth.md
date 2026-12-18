@@ -4,7 +4,6 @@ title: Moving from Magic Earth to Waylock
 description: How Magic Earth and Waylock differ, and where to start in Waylock if you use Magic Earth today.
 sidebar_label: Magic Earth
 sidebar_position: 20
-tags: [routes]
 slug: /compare/magic-earth
 ---
 

@@ -4,7 +4,6 @@ title: Moving to Waylock from another app
 description: Where to start in Waylock if you use another route planner or road trip app, one page per app.
 sidebar_label: Overview
 sidebar_position: 1
-tags: [routes]
 slug: /compare
 ---
 

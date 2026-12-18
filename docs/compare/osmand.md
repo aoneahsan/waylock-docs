@@ -4,7 +4,6 @@ title: Moving from OsmAnd to Waylock
 description: How OsmAnd and Waylock differ, and where to start in Waylock if you use OsmAnd today.
 sidebar_label: OsmAnd
 sidebar_position: 18
-tags: [routes]
 slug: /compare/osmand
 ---
 

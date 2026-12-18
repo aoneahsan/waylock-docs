@@ -4,7 +4,6 @@ title: Moving from Furkot to Waylock
 description: How Furkot and Waylock differ, and where to start in Waylock if you use Furkot today.
 sidebar_label: Furkot
 sidebar_position: 15
-tags: [routes]
 slug: /compare/furkot
 ---
 

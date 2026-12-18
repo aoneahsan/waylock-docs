@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Updates and renewals for a Waylock licence
 
-<GuideByline path="/guide/white-label/updates" />
+<GuideByline path="/guide/white-label/updates/" />
 
 An update is a new Waylock release applied to your build: fixes, route-control changes and support for newer Android versions.
 

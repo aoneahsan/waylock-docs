@@ -4,7 +4,6 @@ title: Moving from Spoke Route Planner to Waylock
 description: How Spoke Route Planner and Waylock differ, and where to start in Waylock if you use Spoke Route Planner today.
 sidebar_label: Spoke Route Planner
 sidebar_position: 2
-tags: [routes]
 slug: /compare/spoke
 ---
 

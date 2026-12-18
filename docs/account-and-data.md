@@ -4,7 +4,6 @@ title: Where can I find account and data information?
 description: Waylock's Privacy Policy, Terms, signed-in account-deletion route and ordinary support contact.
 sidebar_label: Account and data
 sidebar_position: 3
-tags: [account, privacy, support]
 slug: /account-and-data
 ---
 
@@ -12,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Where can I find account and data information?
 
-<GuideByline path="/guide/account-and-data" />
+<GuideByline path="/guide/account-and-data/" />
 
 The [Privacy Policy](https://waylock.aoneahsan.com/privacy) explains the information Waylock handles. The [Terms of Service](https://waylock.aoneahsan.com/terms) explain the service conditions.
 

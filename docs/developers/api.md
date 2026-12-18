@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # The Waylock API
 
-<GuideByline path="/guide/developers/api" />
+<GuideByline path="/guide/developers/api/" />
 
 **The Waylock API is a JSON REST API over your own places, route plans, stops and trip stop requests.** Every request carries an [access key](./access-keys.md) and goes to one base URL:
 

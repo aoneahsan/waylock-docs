@@ -4,7 +4,6 @@ title: Moving from Roadtrippers to Waylock
 description: How Roadtrippers and Waylock differ, and where to start in Waylock if you use Roadtrippers today.
 sidebar_label: Roadtrippers
 sidebar_position: 12
-tags: [routes]
 slug: /compare/roadtrippers
 ---
 

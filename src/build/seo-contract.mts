@@ -1,0 +1,192 @@
+/**
+ * Build-output SEO contract for build/, run after `docusaurus build` (`yarn seo:contract`). Not a postBuild hook:
+ * hooks run concurrently, so redirect pages and sitemap.xml may not exist yet when one runs.
+ * Usage: node src/build/seo-contract.mts [buildDir]
+ */
+import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
+import {join, relative} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const host = 'https://waylock-docs.aoneahsan.com';
+const siteDir = fileURLToPath(new URL('../..', import.meta.url));
+const outDir = process.argv[2] ?? join(siteDir, 'build');
+const ownedHost = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com)$/;
+// Waylock's own API host (the developer guides link its OpenAPI document) is ours, so it stays followed.
+const ownedApi = /^tmaycqghtpbonstmonjd\.supabase\.co$/;
+const ownedPath = /^https:\/\/(www\.)?(github\.com\/aoneahsan|linkedin\.com\/in\/aoneahsan|npmjs\.com\/(~aoneahsan|package\/(strata-storage|capacitor-auth-manager)))(\/|$)/;
+const personSameAs = ['https://github.com/aoneahsan', 'https://www.linkedin.com/in/aoneahsan', 'https://orcid.org/0009-0006-2311-8687'];
+const voidTags = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
+// Internal search results are noindex by design: a results page is not content (src/theme/SearchPage).
+const searchRoute = '/search/';
+
+const failures: string[] = [];
+const fail = (where: string, message: string): void => {failures.push(`${where}: ${message}`);};
+type Node = Record<string, unknown>;
+
+function htmlFiles(directory: string): string[] {
+  return readdirSync(directory).flatMap(name => {
+    const path = join(directory, name);
+    if (statSync(path).isDirectory()) return name === 'assets' ? [] : htmlFiles(path);
+    return name.endsWith('.html') ? [path] : [];
+  });
+}
+
+/** Attributes of one tag, quoted or (as the minifier writes them) unquoted. */
+function attributes(tag: string): Record<string, string> {
+  const found: Record<string, string> = {};
+  // Strip only a self-closing ` />`: the minifier writes unquoted values such as href=/ecosystem/ that end in a slash.
+  const inner = tag.replace(/^<[\w-]+/, '').replace(/>$/, '').replace(/\s\/$/, '');
+  for (const [, name, double, single, bare] of inner.matchAll(/([\w:-]+)(?:=(?:"([^"]*)"|'([^']*)'|([^\s"'>]+)))?/g)) {
+    found[name.toLowerCase()] = double ?? single ?? bare ?? '';
+  }
+  return found;
+}
+const tags = (html: string, name: string) => [...html.matchAll(new RegExp(`<${name}\\b(?:"[^"]*"|'[^']*'|[^'">])*>`, 'gi'))].map(([tag]) => tag);
+
+/** The words a person sees: hidden, inert, display:none, noscript, script, style, svg and template content removed. */
+function visibleText(html: string): string {
+  const body = html.match(/<body\b[^>]*>([\s\S]*)<\/body>/i)?.[1] ?? html;
+  const tag = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][\w-]*)((?:"[^"]*"|'[^']*'|[^'">])*)>/g;
+  const stack: Array<{name: string; hidden: boolean}> = [];
+  let hiddenDepth = 0;
+  let out = '';
+  let last = 0;
+  for (let match = tag.exec(body); match; match = tag.exec(body)) {
+    if (hiddenDepth === 0) out += body.slice(last, match.index);
+    last = tag.lastIndex;
+    const [, closing, rawName, attrs = ''] = match;
+    if (!rawName) continue;
+    const name = rawName.toLowerCase();
+    if (closing) {
+      const at = stack.map(entry => entry.name).lastIndexOf(name);
+      if (at === -1) continue;
+      for (const entry of stack.splice(at)) if (entry.hidden) hiddenDepth -= 1;
+      out += ' ';
+      continue;
+    }
+    if (voidTags.has(name) || /\/\s*$/.test(attrs)) continue;
+    const found = attributes(`<x${attrs}>`);
+    const hidden = ['script', 'style', 'svg', 'template', 'noscript'].includes(name) || 'hidden' in found || 'inert' in found
+      || /display\s*:\s*none|visibility\s*:\s*hidden/i.test(found.style ?? '');
+    stack.push({name, hidden});
+    if (hidden) hiddenDepth += 1;
+    out += ' ';
+  }
+  if (hiddenDepth === 0) out += body.slice(last);
+  return out.replace(/&[#\w]+;/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const wordCount = (text: string) => text.split(' ').filter(word => /[a-z0-9]/i.test(word)).length;
+
+function jsonLd(html: string, where: string): Node[] {
+  const nodes: Node[] = [];
+  for (const [, raw] of html.matchAll(/<script\b[^>]*\btype=(?:"application\/ld\+json"|application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/g)) {
+    try {
+      const data = JSON.parse(raw) as Node;
+      nodes.push(...(Array.isArray(data['@graph']) ? data['@graph'] as Node[] : [data]));
+    } catch {
+      fail(where, 'an ld+json block does not parse');
+    }
+  }
+  return nodes;
+}
+
+function checkLinks(html: string, where: string): void {
+  for (const anchor of tags(html, 'a')) {
+    const {href = '', rel = ''} = attributes(anchor);
+    if (!/^https?:\/\//.test(href)) continue;
+    const owned = ownedHost.test(new URL(href).hostname) || ownedApi.test(new URL(href).hostname) || ownedPath.test(href);
+    if (owned && /nofollow|ugc|sponsored/.test(rel)) fail(where, `our own link is not followed: ${href}`);
+    if (!owned && !/nofollow/.test(rel)) fail(where, `third-party link without nofollow: ${href}`);
+  }
+}
+
+function checkHome(html: string, nodes: Node[]): void {
+  const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
+  const text = visibleText(`<body>${main}</body>`);
+  if (wordCount(text) < 500) fail('/', `the docs home shows ${wordCount(text)} visible words in its main content (needs 500)`);
+  const intro = main.match(/<div\b[^>]*\bid=(?:"home-intro"|home-intro)[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? '';
+  const introWords = wordCount(visibleText(`<body>${intro}</body>`));
+  if (introWords < 150 || introWords > 250) fail('/', `the intro is ${introWords} words (150-250)`);
+  for (const phrase of ['Start here', 'Popular guides', 'Last updated', 'Questions']) if (!text.includes(phrase)) fail('/', `"${phrase}" is not visible`);
+  const steps = main.match(/<ol\b[^>]*\bid=(?:"start-here-steps"|start-here-steps)[\s\S]*?<\/ol>/)?.[0] ?? '';
+  const stepCount = (steps.match(/<li\b/g) ?? []).length;
+  if (stepCount < 3 || stepCount > 5) fail('/', `"Start here" has ${stepCount} steps (3-5)`);
+  const guides = main.match(/<ul\b[^>]*\bid=(?:"popular-guides"|popular-guides)[\s\S]*?<\/ul>/)?.[0] ?? '';
+  const guideCount = (guides.match(/<li\b/g) ?? []).length;
+  if (guideCount < 8 || guideCount > 12) fail('/', `"Popular guides" has ${guideCount} links (8-12)`);
+  const faq = nodes.find(node => node['@type'] === 'FAQPage');
+  const questions = (faq?.mainEntity as Array<{name: string}> | undefined) ?? [];
+  if (questions.length < 4 || questions.length > 6) fail('/', `FAQPage has ${questions.length} questions (4-6)`);
+  for (const {name} of questions) if (!text.includes(name)) fail('/', `FAQ question not visible on the page: ${name}`);
+  for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail('/', `the body does not link the website's ${path}`);
+}
+
+function run(): void {
+  if (!existsSync(join(outDir, 'index.html'))) throw new Error(`No build at ${outDir}; run docusaurus build first`);
+  const config = readFileSync(join(siteDir, 'docusaurus.config.ts'), 'utf8');
+  if (!/trailingSlash:\s*true/.test(config)) fail('docusaurus.config.ts', 'trailingSlash must be true on GitHub Pages');
+  if (!/onBrokenLinks:\s*'throw'/.test(config)) fail('docusaurus.config.ts', "onBrokenLinks must be 'throw'");
+  const sitemap = readFileSync(join(outDir, 'sitemap.xml'), 'utf8');
+  const listed = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc));
+  const canonicals = new Set<string>();
+  for (const file of htmlFiles(outDir)) {
+    const rel = relative(outDir, file).replaceAll('\\', '/');
+    const html = readFileSync(file, 'utf8');
+    const head = html.match(/<head>([\s\S]*?)<\/head>/i)?.[1] ?? '';
+    const robots = tags(head, 'meta').map(attributes).find(found => found.name === 'robots')?.content ?? '';
+    if (rel === '404.html') {
+      if (!/noindex/.test(robots)) fail('/404', 'the 404 page is not noindex');
+      continue;
+    }
+    if (!rel.endsWith('index.html')) {fail(rel, 'a flat .html page makes a second, slashless URL (trailingSlash: true writes x/index.html)'); continue;}
+    const route = `/${rel.slice(0, -'index.html'.length)}`;
+    if (/<meta[^>]*http-equiv=(?:"refresh"|refresh)/i.test(head)) continue;
+    if (route === searchRoute) {
+      if (!/noindex/.test(robots)) fail(route, 'internal search results should be noindex');
+      continue;
+    }
+    if (/noindex/i.test(robots) || /noindex/i.test(head)) fail(route, 'noindex on a public page');
+    if (route.startsWith('/guide/tags/')) fail(route, 'a tag page is built again (tags are retired, SA-P32)');
+    if ((head.match(/<title\b/g) ?? []).length !== 1) fail(route, 'needs exactly one <title>');
+    if (tags(head, 'meta').map(attributes).filter(found => found.name === 'description').length !== 1) fail(route, 'needs exactly one meta description');
+    const canonical = tags(head, 'link').map(attributes).filter(found => found.rel === 'canonical').map(found => found.href);
+    if (canonical.length !== 1 || canonical[0] !== `${host}${route}`) fail(route, `canonical must be exactly ${host}${route}, found ${canonical.join(', ') || 'none'}`);
+    canonicals.add(`${host}${route}`);
+    const nodes = jsonLd(html, route);
+    if (nodes.some(node => JSON.stringify(node).includes('SearchAction'))) fail(route, 'SearchAction in JSON-LD');
+    const person = nodes.find(node => node['@id'] === 'https://aoneahsan.com/#person');
+    const sameAs = (person?.sameAs as string[] | undefined) ?? [];
+    if (!person || personSameAs.some(url => !sameAs.includes(url))) fail(route, 'no publisher Person with sameAs');
+    if (!nodes.some(node => node['@type'] === 'Organization' && node.name === 'Zaions')) fail(route, 'no Zaions Organization');
+    const app = nodes.find(node => node['@type'] === 'SoftwareApplication' && node['@id'] === 'https://waylock.aoneahsan.com/#app');
+    const offers = (app?.offers as Array<{price?: string; priceCurrency?: string}> | undefined) ?? [];
+    if (!app || !offers.length || offers.some(offer => !offer.price || offer.priceCurrency !== 'USD')) fail(route, 'no SoftwareApplication with real offers');
+    if (!nodes.some(node => node['@type'] === 'WebSite')) fail(route, 'no WebSite JSON-LD');
+    const block = html.match(/<section\b[^>]*data-ecosystem[\s\S]*?<\/section>/)?.[0] ?? '';
+    const siblings = new Set(tags(block, 'a').map(a => attributes(a).href ?? '').filter(href => /^https:/.test(href)).map(href => new URL(href).host));
+    if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
+    const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
+    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/']) {
+      if (!tags(footer, 'a').some(a => attributes(a).href === target)) fail(route, `the footer does not link ${target}`);
+    }
+    checkLinks(html, route);
+    if (route === '/') checkHome(html, nodes);
+  }
+  for (const loc of listed) if (!canonicals.has(loc)) fail('sitemap.xml', `${loc} is not a built, indexable, self-canonical page`);
+  for (const canonical of canonicals) if (!listed.has(canonical)) fail('sitemap.xml', `${canonical} is missing`);
+  const removed = JSON.parse(readFileSync(join(siteDir, 'src/build/seo-removed-paths.json'), 'utf8')) as {paths: string[]};
+  for (const path of removed.paths) {
+    const file = join(outDir, path, 'index.html');
+    if (!existsSync(file) || !/http-equiv=(?:"refresh"|refresh)/.test(readFileSync(file, 'utf8'))) fail(path, 'a removed URL has no redirect');
+  }
+  if (!/^User-agent: GPTBot$/m.test(readFileSync(join(outDir, 'robots.txt'), 'utf8'))) fail('robots.txt', 'the AI crawlers are not named');
+  const llms = readFileSync(join(outDir, 'llms.txt'), 'utf8');
+  for (const [, url] of llms.matchAll(/\((https:\/\/waylock-docs\.aoneahsan\.com\/[^)#]*)\)/g)) if (!url.endsWith('/') && !/\.\w+$/.test(url)) fail('llms.txt', `slashless guide URL ${url}`);
+  if (failures.length) {
+    process.stderr.write(`SEO contract failed (${failures.length}):\n${failures.map(line => `  - ${line}`).join('\n')}\n`);
+    process.exit(1);
+  }
+  process.stdout.write(`SEO contract passed: ${canonicals.size} indexable pages, sitemap equal to canonicals.\n`);
+}
+
+run();

@@ -4,7 +4,6 @@ title: Moving from Zeo Route Planner to Waylock
 description: How Zeo Route Planner and Waylock differ, and where to start in Waylock if you use Zeo Route Planner today.
 sidebar_label: Zeo Route Planner
 sidebar_position: 4
-tags: [routes]
 slug: /compare/zeo
 ---
 

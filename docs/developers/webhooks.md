@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Webhooks
 
-<GuideByline path="/guide/developers/webhooks" />
+<GuideByline path="/guide/developers/webhooks/" />
 
 **Waylock sends a signed message to your address when something happens, like a stop marked delivered.** Your system checks the signature, then fetches what it needs with an [access key](./access-keys.md). You add addresses on [Other apps](https://waylock.aoneahsan.com/account/apps), under **Webhooks**.
 
@@ -110,7 +110,7 @@ Never coordinates, Google place IDs, start or end points, a stop's held position
 
 ## Checking the signature
 
-Waylock signs every message the [Standard Webhooks](https://www.standardwebhooks.com/) way. The signed text is `webhook-id`, a dot, `webhook-timestamp`, a dot, and the raw body, exactly as received. The signature is HMAC-SHA256 of that text, keyed with the base64-decoded part of your secret after `whsec_`, then base64-encoded and prefixed `v1,`. `webhook-signature` can hold more than one, separated by spaces, while a secret is being replaced; accept the message if any one matches.
+Waylock signs every message the <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> way. The signed text is `webhook-id`, a dot, `webhook-timestamp`, a dot, and the raw body, exactly as received. The signature is HMAC-SHA256 of that text, keyed with the base64-decoded part of your secret after `whsec_`, then base64-encoded and prefixed `v1,`. `webhook-signature` can hold more than one, separated by spaces, while a secret is being replaced; accept the message if any one matches.
 
 Check the raw body, never JSON you parsed and wrote out again, and refuse a timestamp more than five minutes from now.
 

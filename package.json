@@ -5,12 +5,13 @@
   "packageManager": "yarn@4.19.0",
   "scripts": {
     "start": "docusaurus start",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && yarn seo:contract",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "lint": "docusaurus waylock:lint",
     "publish:check": "docusaurus waylock:publish-check",
-    "ledger": "docusaurus waylock:ledger"
+    "ledger": "docusaurus waylock:ledger",
+    "seo:contract": "node src/build/seo-contract.mts"
   },
   "dependenciesMeta": {
     "@swc/core": {

@@ -4,7 +4,6 @@ title: Moving from Organic Maps to Waylock
 description: How Organic Maps and Waylock differ, and where to start in Waylock if you use Organic Maps today.
 sidebar_label: Organic Maps
 sidebar_position: 19
-tags: [routes]
 slug: /compare/organic-maps
 ---
 

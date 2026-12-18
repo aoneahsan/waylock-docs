@@ -4,7 +4,6 @@ title: Moving from MyRouteOnline to Waylock
 description: How MyRouteOnline and Waylock differ, and where to start in Waylock if you use MyRouteOnline today.
 sidebar_label: MyRouteOnline
 sidebar_position: 9
-tags: [routes]
 slug: /compare/myrouteonline
 ---
 

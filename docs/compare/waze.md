@@ -4,7 +4,6 @@ title: Moving from Waze to Waylock
 description: How Waze and Waylock differ, and where to start in Waylock if you use Waze today.
 sidebar_label: Waze
 sidebar_position: 17
-tags: [routes]
 slug: /compare/waze
 ---
 

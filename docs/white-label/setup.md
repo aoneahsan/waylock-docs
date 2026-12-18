@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # From payment to launch
 
-<GuideByline path="/guide/white-label/setup" />
+<GuideByline path="/guide/white-label/setup/" />
 
 You pay by bank transfer to our Wise account from the payment page, and send us the transfer reference. Access starts when we have confirmed the transfer, not when you return to the website from the payment page. The licence email carries your key and certificate.
 

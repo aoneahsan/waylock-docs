@@ -1,0 +1,129 @@
+{
+  "$schema": "seo-pending-tracker",
+  "description": "Resumable tracker of pending SEO/AEO work for this repo, filled from the daily Google Search Console, Bing Webmaster Tools and Yandex Webmaster audit. The first sub-task with status 'pending' or 'in_progress' is the next thing to work on. waylock-docs has GitHub Issues off; its boxes live on aoneahsan/waylock-website#1 (the comment with the waylock-docs URL list).",
+  "module": "seo-pending",
+  "repo": "aoneahsan/waylock-docs",
+  "createdAt": "2026-12-18",
+  "lastUpdated": "2026-12-18",
+  "priority": "urgent",
+  "sourceIssues": [
+    "aoneahsan/waylock-website#1",
+    "aoneahsan/projects-finalization-record#2"
+  ],
+  "masterTracker": "aoneahsan/projects-finalization-record#1",
+  "userDecisions": {
+    "scope": "Production pages only. Owner wants every end-user page crawlable, in the sitemap and indexed, with JSON-LD and llms.txt kept current.",
+    "aiCrawlers": "Keep GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and Bingbot allowed in robots.txt."
+  },
+  "knownRisks": [
+    "Some items may already be fixed by a deploy after the report date: check the live page first, and if it is fixed just mark the sub-task complete with the evidence."
+  ],
+  "phases": [
+    {
+      "id": "phase03",
+      "title": "waylock-docs.aoneahsan.com (aoneahsan/waylock-website#1)",
+      "status": "in_progress",
+      "subTasks": [
+        {
+          "id": "phase03.1",
+          "title": "No JSON-LD at all. Add `WebSite` + `Organization`/`Person` (publisher) + `SoftwareApplication` for the product the docs describe.",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. Docs: global JSON-LD (Person, Zaions, WebSite, SoftwareApplication with offers) via docusaurus.config.ts headTags; see the waylock-docs fix-log. | Original: Validate each change with Google's Rich Results Test and validator.schema.org. JSON-LD must be in the **initial HTML** (rendered on the server or at build time), not injected after load. Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.2",
+          "title": "1. Home page is not indexed (Crawled - currently not indexed: fetched and rejected). Strengthen it first: unique, specific copy above the fold, links in from the product site / docs / aoneahsan.com project page.",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. Docs home: 197-word intro, Start here (4 steps), Popular guides (10), 5 questions with FAQPage, last updated, 968 visible main words. | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.3",
+          "title": "2. 19 /compare pages not indexed. Google treats template-like comparison pages as low value. For each one: add verified specifics (price, limits, platforms, a who-should-pick-which section, the date checked, and a link to the competitor's own page), or merge the weak ones into the /compare hub and 3",
+          "status": "pending",
+          "note": "Docs compare pages: comparison-hub refresh agent (data dated 2026-11-07). | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.4",
+          "title": "3. 2 /white-label pages not indexed. They are boilerplate repeated across ~25 products. Add <meta name=\"robots\" content=\"noindex,follow\"> and drop them from sitemap.xml (or move the white-label offer to one hub on aoneahsan.com and 301).",
+          "status": "in_progress",
+          "note": "Overruled by owner law (2026-11-27): docs white-label pages stay indexable; shingle overlap with sister sites measured at 10% or less, so kept as they are. | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.5",
+          "title": "4. 7 tag pages crawled but not indexed. Docusaurus tag lists are thin: add noindex,follow to tag pages and exclude them from the sitemap (sitemap: { ignorePatterns: [\"/tags/\", \"/docs/tags/\", \"/blog/tags/\"] }).",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. Tag pages retired instead of noindexed (owner 2026-11-27): no tag front matter, empty tags.yml with onInlineTags throw, nine URLs redirect to the guide that covered each topic. | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.6",
+          "title": "5. Feeds / llms.txt / sitemap / .md mirrors in \"crawled - not indexed\" (3): expected for feeds. For .md mirrors that duplicate an HTML page, send X-Robots-Tag: noindex.",
+          "status": "in_progress",
+          "note": "The docs build has no .md mirrors; feed.xml, sitemap.xml and llms.txt are expected non-pages. robots.txt now names the AI crawlers. | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.7",
+          "title": "6. 2 other content pages not indexed (full list below). For each: make sure it says something no sister site says, link to it from at least 2 related pages with descriptive anchor text, and keep its lastmod honest.",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. Every docs URL moved to one slashed form (trailingSlash: true); the noindex slash hops are gone; every page carries the publisher graph and More from Zaions. | Original: Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase03.8",
+          "title": "7. AEO: No JSON-LD at all. Add WebSite + Organization/Person (publisher, with sameAs) + SoftwareApplication for the product.",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. See phase03.1. | Original: <details><summary>Discovered - currently not indexed (4)</summary> Source: aoneahsan/waylock-website#1, reported 2026-11-27.",
+          "awaitingUser": false
+        }
+      ]
+    },
+    {
+      "id": "phase-2026-12-18-homes",
+      "title": "Docs home: (A) content, (B) cross-linking (aoneahsan/projects-finalization-record#2)",
+      "status": "in_progress",
+      "subTasks": [
+        {
+          "id": "phase-2026-12-18-homes.4",
+          "title": "(A) Docs home: 150-250 word unique intro, 'Start here' (3-5 steps), 'Popular guides' (8-12 links with one-line descriptions), FAQ 4-6 Qs + FAQPage JSON-LD, last-updated date; at least 500 visible words (now 441)",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. See phase03.2; Story Gate 4 approval of the changed guide words is an owner step (waylock-docs fix-log). | Original: Don't copy the product home's text. Spec in projects-finalization-record#2 section (A). Page: https://waylock-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase-2026-12-18-homes.5",
+          "title": "(B) Add a server-rendered 'More apps by Ahsan Mahmood' block (8-12 sibling products, name + one line + link) and an /ecosystem page linked from the footer (links to our other sites today: 1 hosts)",
+          "status": "in_progress",
+          "note": "Built 2026-12-18, deploy pending (main session); fix-log docs/search-consoles/fix-log.md. Docs: band on every page via the Footer wrapper, /ecosystem/ page, footer links to the website home, /plans, /download and /ecosystem/. | Original: Copy the Empora / Native Update /ecosystem pattern. Every product home with ~20 ecosystem links is indexed except linux-cleanup. Page: https://waylock-docs.aoneahsan.com/. Source: aoneahsan/projects-finalization-record#2.",
+          "awaitingUser": false
+        }
+      ]
+    },
+    {
+      "id": "phase-owner",
+      "title": "Owner steps",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase-owner.1",
+          "title": "Story Gate 4: approve the changed words of /sitemap/, /guide/route-controls/ and /guide/account-and-data/ (tag chips and sitemap topic cards removed) so yarn publish:check passes",
+          "status": "blocked",
+          "note": "src/content/publication.json keeps the old approved fingerprints on purpose; an agent never approves words.",
+          "awaitingUser": true
+        }
+      ]
+    }
+  ],
+  "runHistory": [
+    {
+      "date": "2026-12-18",
+      "phase": "phase-2026-12-18-homes",
+      "summary": "SEO/AEO pass built (website + docs): publisher graph, answer bands, ecosystem, docs slash form and tag retirement, contract tests chained after both builds. Deploy, live proof, IndexNow and the issue comment are the main session's."
+    }
+  ],
+  "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."
+}

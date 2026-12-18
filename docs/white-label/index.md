@@ -11,7 +11,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 # Running Waylock under your own brand
 
-<GuideByline path="/guide/white-label" />
+<GuideByline path="/guide/white-label/" />
 
 A white-label licence puts the Waylock Android app in your drivers' hands under your company's name, logo and colours. The Waylock team builds your copy, runs the services behind it and keeps it updated. You run the deliveries.
 

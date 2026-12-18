@@ -4,7 +4,6 @@ title: Moving from Route4Me to Waylock
 description: How Route4Me and Waylock differ, and where to start in Waylock if you use Route4Me today.
 sidebar_label: Route4Me
 sidebar_position: 6
-tags: [routes]
 slug: /compare/route4me
 ---
 
