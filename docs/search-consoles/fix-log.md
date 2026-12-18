@@ -3,19 +3,19 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
-## waylock-website#1 (docs list) + projects-finalization-record#2 (A, B) · 2026-12-18 · commit: not yet (main session)
+## waylock-website#1 (docs list) + projects-finalization-record#2 (A, B) · 2026-12-18 · commit `4385042` · not published
 
-Status: built, deploy pending (main session). Gates green locally; nothing is live yet.
+Status: committed and pushed 2026-12-18; **publish held** at Story Gate 4. `yarn publish:check` refuses the build because the words of `/sitemap/`, `/guide/route-controls/` and `/guide/account-and-data/` changed and the owner has not approved them yet (`src/content/publication.json` still holds the approved words). Typecheck, lint, build, the SEO contract (42 pages) and the bundle local-path gate pass. Nothing below is live.
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof |
 |---|---|---|---|---|---|
-| Two URL forms per page | SA-P26/P27 | live `/guide/route-controls` and `/guide/route-controls/` both 200, the slashed one a noindex hop | `trailingSlash: true` `docusaurus.config.ts:31`; `listRoutes()` `src/build/site-output.ts:26` slashed; slash hops removed | "flat .html page", canonical = `host + route` | pending deploy |
-| No JSON-LD | SA-P30 | none in the build | Person, Zaions, WebSite, SoftwareApplication with offers `src/data/structured-data.ts`, headTag `docusaurus.config.ts:162` | Person/Zaions/SoftwareApplication/WebSite checks on every page | pending deploy |
-| 7+ tag pages thin | SA-P32 | nine tag pages built | tags retired: front matter removed from 24 guides, `docs/tags.yml` `{}` + `onInlineTags: 'throw'` (`:61`), theme overrides deleted, redirects `src/build/seo-removed-paths.json` via `:77` | "a removed URL has no redirect", "a tag page is built again" | pending deploy |
-| Docs home: intro 150-250, Start here 3-5, Popular guides 8-12, FAQ 4-6 + FAQPage, last updated, 500+ words | SA-P32 | 354 visible main words, none of the blocks | `src/pages/index.tsx:18,87,91,100`, words `src/content/home.ts` (intro 197 words, main 968) | `checkHome()` in `src/build/seo-contract.mts` | pending deploy |
-| Ecosystem block + footer links to product home, /plans, download, /ecosystem/ | ecosystem standard | none | `src/theme/Footer/index.tsx`, `src/components/EcosystemBand.tsx`, `src/pages/ecosystem.tsx`, footer `docusaurus.config.ts:135` | band hosts 8+, footer link checks | pending deploy |
-| robots.txt names AI crawlers; llms.txt slash form | SA-P05 | generic robots; slashless llms links | `static/robots.txt`, `static/llms.txt` | both checked | pending deploy |
-| Third-party link followed | link law | Standard Webhooks link without nofollow | `docs/developers/webhooks.md` | "third-party link without nofollow" | pending deploy |
+| Two URL forms per page | SA-P26/P27 | live `/guide/route-controls` and `/guide/route-controls/` both 200, the slashed one a noindex hop | `trailingSlash: true` `docusaurus.config.ts:31`; `listRoutes()` `src/build/site-output.ts:26` slashed; slash hops removed | "flat .html page", canonical = `host + route` | awaiting Story Gate 4, then publish |
+| No JSON-LD | SA-P30 | none in the build | Person, Zaions, WebSite, SoftwareApplication with offers `src/data/structured-data.ts`, headTag `docusaurus.config.ts:162` | Person/Zaions/SoftwareApplication/WebSite checks on every page | awaiting Story Gate 4, then publish |
+| 7+ tag pages thin | SA-P32 | nine tag pages built | tags retired: front matter removed from 24 guides, `docs/tags.yml` `{}` + `onInlineTags: 'throw'` (`:61`), theme overrides deleted, redirects `src/build/seo-removed-paths.json` via `:77` | "a removed URL has no redirect", "a tag page is built again" | awaiting Story Gate 4, then publish |
+| Docs home: intro 150-250, Start here 3-5, Popular guides 8-12, FAQ 4-6 + FAQPage, last updated, 500+ words | SA-P32 | 354 visible main words, none of the blocks | `src/pages/index.tsx:18,87,91,100`, words `src/content/home.ts` (intro 197 words, main 968) | `checkHome()` in `src/build/seo-contract.mts` | awaiting Story Gate 4, then publish |
+| Ecosystem block + footer links to product home, /plans, download, /ecosystem/ | ecosystem standard | none | `src/theme/Footer/index.tsx`, `src/components/EcosystemBand.tsx`, `src/pages/ecosystem.tsx`, footer `docusaurus.config.ts:135` | band hosts 8+, footer link checks | awaiting Story Gate 4, then publish |
+| robots.txt names AI crawlers; llms.txt slash form | SA-P05 | generic robots; slashless llms links | `static/robots.txt`, `static/llms.txt` | both checked | awaiting Story Gate 4, then publish |
+| Third-party link followed | link law | Standard Webhooks link without nofollow | `docs/developers/webhooks.md` | "third-party link without nofollow" | awaiting Story Gate 4, then publish |
 
 Overruled by owner law (2026-11-27): "noindex,follow the tag pages / white-label pages" → tag pages retired with
 redirects; white-label pages kept indexable (shingle overlap with sister sites 10% or less).
