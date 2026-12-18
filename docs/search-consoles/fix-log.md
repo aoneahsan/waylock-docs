@@ -3,6 +3,16 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
+## More from Zaions: lines from this site's own angle · 2026-12-18
+
+Status: live-verified 2026-12-18 (committed, publish held).
+
+| Box | What was wrong (evidence) | Root fix | Check | Live proof |
+|---|---|---|---|---|
+| projects-finalization-record#2 (B), ecosystem law: each host describes each product from its own angle | A cross-host audit of the "More from Zaions" lines (11 hosts, 263 lines) found 171 near-paraphrase pairs: five marketing sites summarised the same roster facts in nearly the same words | `src/content/ecosystem.ts`: four lines (Capacitor Auth Manager, Empora, Video Controls Plus, CallVault) rewritten around what each product's guides cover. Not published: the site waits for Story Gate 4 | every line compared with every other host's line for the same product (sequence ratio under 0.7, different first four words); 0 pairs left across the 11 hosts | live page matches the build; IndexNow sent |
+
+Owner wording behind it: *"instead of repeating one same text … we write it from scratch in a different angle"* (rules-detail/ecosystem-showcase.md).
+
 ## waylock-website#1 (docs list) + projects-finalization-record#2 (A, B) · 2026-12-18 · commit `4385042` · not published
 
 Status: committed and pushed 2026-12-18; **publish held** at Story Gate 4. `yarn publish:check` refuses the build because the words of `/sitemap/`, `/guide/route-controls/` and `/guide/account-and-data/` changed and the owner has not approved them yet (`src/content/publication.json` still holds the approved words). Typecheck, lint, build, the SEO contract (42 pages) and the bundle local-path gate pass. Nothing below is live.
