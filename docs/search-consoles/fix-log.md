@@ -5,6 +5,8 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 ## More from Zaions: lines from this site's own angle · 2026-12-18
 
+Status: live-verified 2026-12-18 (commit `d3f188d`, gh-pages `5b8aae4`). Owner approved Story Gate 4 for the changed words in session (recorded in `src/content/publication.json`); `yarn publish:check` passes (it now reads `feed/index.html` under trailingSlash). `/`, `/ecosystem/`, `/sitemap/`, `/guide/route-controls/` and `sitemap.xml` byte-identical to `build/`; rendered live at 1440 and 390, no errors; IndexNow 200 (42 URLs).
+
 Status: live-verified 2026-12-18 (committed, publish held).
 
 | Box | What was wrong (evidence) | Root fix | Check | Live proof |
