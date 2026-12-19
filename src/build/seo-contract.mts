@@ -166,7 +166,8 @@ function run(): void {
     const siblings = new Set(tags(block, 'a').map(a => attributes(a).href ?? '').filter(href => /^https:/.test(href)).map(href => new URL(href).host));
     if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
     const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
-    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/']) {
+    // 'raise indexing odds', part 3: the aoneahsan.com project page, followed (the link-law check above refuses nofollow).
+    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/', 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
       if (!tags(footer, 'a').some(a => attributes(a).href === target)) fail(route, `the footer does not link ${target}`);
     }
     checkLinks(html, route);

@@ -137,6 +137,7 @@ const config: Config = {
           {label: 'Plans and prices', href: 'https://waylock.aoneahsan.com/plans'},
           {label: 'Check availability', href: 'https://waylock.aoneahsan.com/download'},
           {label: 'More from Zaions', to: '/ecosystem/'},
+          {label: 'The Waylock project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.waylock'},
           {label: 'Privacy Policy', href: 'https://waylock.aoneahsan.com/privacy'},
           {label: 'Terms of Service', href: 'https://waylock.aoneahsan.com/terms'},
           {label: 'Account deletion', href: 'https://waylock.aoneahsan.com/delete-account'},

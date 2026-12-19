@@ -6,9 +6,11 @@ import roster from '../data/ecosystem.json';
  * commit in its sourceCommit), Waylock removed there and again here. Each line is this site's own angle: what a
  * reader would go to that product's guides to learn. Facts only from the roster's records; no prices.
  */
-export type EcosystemProduct = {id: string; name: string; url: string; docsUrl?: string | null; category: string; logo: string; featured?: boolean};
+export type EcosystemProduct = {id: string; name: string; visitName?: string; url: string; docsUrl?: string | null; category: string; logo: string; featured?: boolean};
 
 const lines: Record<string, string> = {
+  'aoneahsan-portfolio': translate({id: 'ecosystem.product.aoneahsan-portfolio', message: 'The developer’s own site: what he has shipped since January 2018 and how he takes on new work.'}),
+  slackvault: translate({id: 'ecosystem.product.slackvault', message: 'A read-only copy of your team’s Slack; its guides cover setting up the Slack app and the Firebase project.'}),
   ztools: translate({id: 'ecosystem.product.ztools', message: 'A site of small text, image and developer tools; its guides say which ones run in your browser and which use a server.'}),
   'native-update': translate({id: 'ecosystem.product.native-update', message: 'Over-the-air updates for Capacitor apps; its guides cover signing a bundle and rolling one back.'}),
   netcage: translate({id: 'ecosystem.product.netcage', message: 'Blocks the internet for chosen Android apps; its guides explain profiles and schedules by time of day.'}),

@@ -12,7 +12,7 @@ export default function Ecosystem(): React.JSX.Element {
     '@context': 'https://schema.org', '@type': 'ItemList', '@id': `${site}/ecosystem/#list`, name: ecosystemCopy.pageTitle,
     itemListElement: ecosystemProducts.map((product, index) => ({
       '@type': 'ListItem', position: index + 1,
-      item: {'@type': 'SoftwareApplication', name: product.name, url: product.url, description: ecosystemLine(product.id), creator: {'@id': PERSON_ID}},
+      item: {'@type': product.category === 'portfolio' ? 'WebSite' : 'SoftwareApplication', name: product.name, url: product.url, description: ecosystemLine(product.id), creator: {'@id': PERSON_ID}},
     })),
   };
   return (
@@ -29,7 +29,7 @@ export default function Ecosystem(): React.JSX.Element {
                 <img src={product.logo} alt="" width={40} height={40} loading="lazy"/>
                 <h2><a href={product.url} target="_blank" rel="noopener">{product.name}</a></h2>
                 <p>{ecosystemLine(product.id)}</p>
-                {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.name)}</a> : null}
+                {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.visitName ?? product.name)}</a> : null}
               </li>
             ))}
           </ul>

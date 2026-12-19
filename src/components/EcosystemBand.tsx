@@ -16,7 +16,7 @@ export function EcosystemBand(): React.JSX.Element {
               <img src={product.logo} alt="" width={40} height={40} loading="lazy"/>
               <h3><a href={product.url} target="_blank" rel="noopener">{product.name}</a></h3>
               <p>{ecosystemLine(product.id)}</p>
-              {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.name)}</a> : null}
+              {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.visitName ?? product.name)}</a> : null}
             </li>
           ))}
         </ul>

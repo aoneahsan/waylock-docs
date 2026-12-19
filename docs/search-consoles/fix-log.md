@@ -3,6 +3,22 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
+## 2026-12-19 — "More from Zaions" in the owner's order
+
+The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.
+
+The build's contract counts the band's followed product links, so a short or missing band stops the build. Retest: open the home page without scripts and compare the band with the roster's `mainOrder`.
+
+## 2026-12-19 — aoneahsan/waylock-website#1, docs list (raise indexing odds, part 3): link to the aoneahsan.com project page
+
+**Why.** The search audit's "raise indexing odds" box asks that product, docs and the aoneahsan.com project page link each other both ways with descriptive anchors. The website already links `https://aoneahsan.com/projects/com.aoneahsan.waylock` (200); the guides did not. Issues are off on this repo, so the list lives on waylock-website#1.
+
+**Fix.** Footer column "Waylock": "The Waylock project page" (`docusaurus.config.ts:140`, the website's own wording, `ecosystem.projectPage`), so every page carries it, do-follow. Footer words are outside the page-dates fingerprints: no page-dates.json row changed, and `src/content/publication.json` is untouched.
+
+**Contract.** `src/build/seo-contract.mts:169-170` adds the project page to the links every page's footer must carry; the link-law check (`:98`) fails it if it is ever nofollow/ugc/sponsored. Replacing it in `build/index.html` fails ("/: the footer does not link https://aoneahsan.com/projects/com.aoneahsan.waylock", exit 1); restored, "SEO contract passed: 42 indexable pages, sitemap equal to canonicals."
+
+**Live proof.** pending deploy (gh-pages).
+
 ## More from Zaions: lines from this site's own angle · 2026-12-18
 
 Status: live-verified 2026-12-18 (commit `d3f188d`, gh-pages `5b8aae4`). Owner approved Story Gate 4 for the changed words in session (recorded in `src/content/publication.json`); `yarn publish:check` passes (it now reads `feed/index.html` under trailingSlash). `/`, `/ecosystem/`, `/sitemap/`, `/guide/route-controls/` and `sitemap.xml` byte-identical to `build/`; rendered live at 1440 and 390, no errors; IndexNow 200 (42 URLs).
