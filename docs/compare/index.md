@@ -9,7 +9,7 @@ slug: /compare
 
 # Moving to Waylock from another app
 
-Checked on 7 November 2026. Each page says how the two differ and where to start here. The [full comparison](https://waylock.aoneahsan.com/compare) has the prices and feature rows.
+Checked on 20 December 2026. Each page says how the two differ and where to start here. The [full comparison](https://waylock.aoneahsan.com/compare) has the prices and feature rows.
 
 ## Delivery route planners
 

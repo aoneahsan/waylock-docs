@@ -9,7 +9,20 @@ slug: /compare/route4me
 
 # Moving from Route4Me to Waylock
 
-Checked on 7 November 2026. Route planning software for businesses, with a separate driver app. See <a href="https://route4me.com" target="_blank" rel="noopener noreferrer nofollow">Route4Me</a> for its own details.
+Checked on 20 December 2026. Route planning software for businesses, with a separate driver app. See <a href="https://route4me.com" target="_blank" rel="noopener noreferrer nofollow">Route4Me</a> for its own details.
+
+## What does each cost?
+
+From Route4Me's own pages, read on 20 December 2026:
+
+- Route Optimization: Quote only
+- Business Optimization: Quote only
+- Enterprise Optimization: Quote only
+- Driver app, Free: $0 (Up to 10 stops; routes saved for 7 days)
+- Driver app, Monthly: $9.99 a month (Unlimited stops)
+- Driver app, Annual: $79.99 a year (Unlimited stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 
@@ -20,6 +33,7 @@ Checked on 7 November 2026. Route planning software for businesses, with a separ
 **Waylock is ahead on:**
 
 - One plan covers trip planning and delivery order for a driver.
+- A price on the page for every plan on sale: Route4Me's three business plans now say to contact sales.
 
 The [full comparison](https://waylock.aoneahsan.com/compare/route4me) has both sets of prices and every feature row.
 

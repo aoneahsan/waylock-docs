@@ -9,7 +9,15 @@ slug: /compare/google-maps
 
 # Moving from Google Maps to Waylock
 
-Checked on 7 November 2026. Google's own map and directions app, and what Waylock is built over. See <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer nofollow">Google Maps</a> for its own details.
+Checked on 20 December 2026. Google's own map and directions app, and what Waylock is built over. See <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer nofollow">Google Maps</a> for its own details.
+
+## What does each cost?
+
+From Google Maps's own pages, read on 20 December 2026:
+
+- App: $0 (Up to 9 stops, final destination included)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

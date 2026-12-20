@@ -3,6 +3,16 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
+## 2026-12-20 — compare pages checked again, prices added to each
+
+**Why.** The twenty rival pages still said "Checked on 7 November 2026", past the 30-day limit, and none of them showed a price: a reader had to leave for the website to see one.
+
+**Fix.** Every rival's own pages were opened again on 20 December 2026 and the website's competitor data was updated first; these pages follow it. All 21 files in `docs/compare/` carry the new date. Each rival page has a new "What does each cost?" section with that rival's prices as its own pages show them and Waylock's Free, Pro and Family prices from the Plans catalogue. Bullets changed where the point changed: `route4me.md` (its three business plans are now quote only), `roadwarrior.md` (Teams from $49 a month), `sygic.md` (free with no time limit; Premium+ 15.99 € a year). No rival has closed.
+
+**Check.** `yarn typecheck` passes. Every page's words changed, so the 21 `/guide/compare/` rows in `src/content/page-dates.json` need new fingerprints from `yarn ledger` and the date 2026-12-20 before the build passes.
+
+**Live proof.** pending deploy (gh-pages).
+
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
 The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.

@@ -9,7 +9,18 @@ slug: /compare/roadtrippers
 
 # Moving from Roadtrippers to Waylock
 
-Checked on 7 November 2026. A road-trip planner that recommends things to see along your route. See <a href="https://roadtrippers.com" target="_blank" rel="noopener noreferrer nofollow">Roadtrippers</a> for its own details.
+Checked on 20 December 2026. A road-trip planner that recommends things to see along your route. See <a href="https://roadtrippers.com" target="_blank" rel="noopener noreferrer nofollow">Roadtrippers</a> for its own details.
+
+## What does each cost?
+
+From Roadtrippers's own pages, read on 20 December 2026:
+
+- Free: $0 (3 stops a trip)
+- Basic: $35.99 a year (20 stops a trip; or $11.99 a month)
+- Pro: $49.99 a year (50 stops a trip; or $16.99 a month)
+- Premium: $59.99 a year (150 stops a trip; or $19.99 a month)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

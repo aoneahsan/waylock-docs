@@ -9,7 +9,17 @@ slug: /compare/spoke
 
 # Moving from Spoke Route Planner to Waylock
 
-Checked on 7 November 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <a href="https://spoke.com/route-planner" target="_blank" rel="noopener noreferrer nofollow">Spoke Route Planner</a> for its own details.
+Checked on 20 December 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <a href="https://spoke.com/route-planner" target="_blank" rel="noopener noreferrer nofollow">Spoke Route Planner</a> for its own details.
+
+## What does each cost?
+
+From Spoke Route Planner's own pages, read on 20 December 2026:
+
+- Free: $0 (Up to 10 stops a route)
+- Lite: $9.99 a month (Unlimited stops a route)
+- Standard: $19.99 a month (Unlimited stops a route, with arrival time windows)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

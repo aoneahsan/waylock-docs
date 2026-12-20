@@ -9,7 +9,13 @@ slug: /compare/furkot
 
 # Moving from Furkot to Waylock
 
-Checked on 7 November 2026. A road-trip planner that suggests overnight stops from your daily limits. See <a href="https://trips.furkot.com" target="_blank" rel="noopener noreferrer nofollow">Furkot</a> for its own details.
+Checked on 20 December 2026. A road-trip planner that suggests overnight stops from your daily limits. See <a href="https://trips.furkot.com" target="_blank" rel="noopener noreferrer nofollow">Furkot</a> for its own details.
+
+## What does each cost?
+
+Furkot shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

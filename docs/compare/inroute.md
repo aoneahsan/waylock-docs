@@ -9,7 +9,18 @@ slug: /compare/inroute
 
 # Moving from inRoute to Waylock
 
-Checked on 7 November 2026. A route planner for iPhone and iPad that factors in weather, elevation and curves. See <a href="https://apps.apple.com/app/id703796787" target="_blank" rel="noopener noreferrer nofollow">inRoute</a> for its own details.
+Checked on 20 December 2026. A route planner for iPhone and iPad that factors in weather, elevation and curves. See <a href="https://apps.apple.com/app/id703796787" target="_blank" rel="noopener noreferrer nofollow">inRoute</a> for its own details.
+
+## What does each cost?
+
+From inRoute's own pages, read on 20 December 2026:
+
+- Free: $0 (8 locations)
+- Pro: $5.99 a month (150 locations)
+- Pro: $59.99 a year (150 locations)
+- Pro for Families: $7.99 a month (Up to 6 members)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

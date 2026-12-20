@@ -9,7 +9,15 @@ slug: /compare/organic-maps
 
 # Moving from Organic Maps to Waylock
 
-Checked on 7 November 2026. A free offline maps app. See <a href="https://organicmaps.app" target="_blank" rel="noopener noreferrer nofollow">Organic Maps</a> for its own details.
+Checked on 20 December 2026. A free offline maps app. See <a href="https://organicmaps.app" target="_blank" rel="noopener noreferrer nofollow">Organic Maps</a> for its own details.
+
+## What does each cost?
+
+From Organic Maps's own pages, read on 20 December 2026:
+
+- App: $0 (Free for everyone)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

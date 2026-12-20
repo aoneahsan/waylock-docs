@@ -9,7 +9,17 @@ slug: /compare/straightaway
 
 # Moving from Straightaway to Waylock
 
-Checked on 7 November 2026. A route planner app for drivers. See <a href="https://www.getstraightaway.com" target="_blank" rel="noopener noreferrer nofollow">Straightaway</a> for its own details.
+Checked on 20 December 2026. A route planner app for drivers. See <a href="https://www.getstraightaway.com" target="_blank" rel="noopener noreferrer nofollow">Straightaway</a> for its own details.
+
+## What does each cost?
+
+From Straightaway's own pages, read on 20 December 2026:
+
+- Starter: $0 (Up to 25 stops)
+- Personal: $9.99 a month (Up to 250 stops)
+- Personal: $95.99 a year (Up to 250 stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

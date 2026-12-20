@@ -9,7 +9,13 @@ slug: /compare/magic-earth
 
 # Moving from Magic Earth to Waylock
 
-Checked on 7 November 2026. A navigation app with offline use and a paid Premium licence. See <a href="https://www.magicearth.com" target="_blank" rel="noopener noreferrer nofollow">Magic Earth</a> for its own details.
+Checked on 20 December 2026. A navigation app with offline use and a paid Premium licence. See <a href="https://www.magicearth.com" target="_blank" rel="noopener noreferrer nofollow">Magic Earth</a> for its own details.
+
+## What does each cost?
+
+Magic Earth shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

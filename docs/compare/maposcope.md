@@ -9,7 +9,16 @@ slug: /compare/maposcope
 
 # Moving from Maposcope to Waylock
 
-Checked on 7 November 2026. A multi-stop route app for couriers, on Apple devices in its App Store listing. See <a href="https://apps.apple.com/app/id1502155614" target="_blank" rel="noopener noreferrer nofollow">Maposcope</a> for its own details.
+Checked on 20 December 2026. A multi-stop route app for couriers, on Apple devices in its App Store listing. See <a href="https://apps.apple.com/app/id1502155614" target="_blank" rel="noopener noreferrer nofollow">Maposcope</a> for its own details.
+
+## What does each cost?
+
+From Maposcope's own pages, read on 20 December 2026:
+
+- PRO: $9.99 a month (Up to 500 stops)
+- PRO: $74.99 a year (Up to 500 stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

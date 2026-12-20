@@ -9,7 +9,17 @@ slug: /compare/myrouteonline
 
 # Moving from MyRouteOnline to Waylock
 
-Checked on 7 November 2026. Web route planning paid for by address credits. See <a href="https://www.myrouteonline.com" target="_blank" rel="noopener noreferrer nofollow">MyRouteOnline</a> for its own details.
+Checked on 20 December 2026. Web route planning paid for by address credits. See <a href="https://www.myrouteonline.com" target="_blank" rel="noopener noreferrer nofollow">MyRouteOnline</a> for its own details.
+
+## What does each cost?
+
+From MyRouteOnline's own pages, read on 20 December 2026:
+
+- Basic: $19 a month (50 address credits)
+- Classic: $49 a month (500 address credits)
+- Premium: $99 a month (1,200 address credits)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

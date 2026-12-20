@@ -9,7 +9,13 @@ slug: /compare/osmand
 
 # Moving from OsmAnd to Waylock
 
-Checked on 7 November 2026. An offline map and navigation app built on OpenStreetMap. See <a href="https://osmand.net" target="_blank" rel="noopener noreferrer nofollow">OsmAnd</a> for its own details.
+Checked on 20 December 2026. An offline map and navigation app built on OpenStreetMap. See <a href="https://osmand.net" target="_blank" rel="noopener noreferrer nofollow">OsmAnd</a> for its own details.
+
+## What does each cost?
+
+OsmAnd shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

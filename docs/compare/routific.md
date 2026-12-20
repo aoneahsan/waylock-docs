@@ -9,7 +9,16 @@ slug: /compare/routific
 
 # Moving from Routific to Waylock
 
-Checked on 7 November 2026. Route planning for delivery businesses, priced by orders. See <a href="https://www.routific.com" target="_blank" rel="noopener noreferrer nofollow">Routific</a> for its own details.
+Checked on 20 December 2026. Route planning for delivery businesses, priced by orders. See <a href="https://www.routific.com" target="_blank" rel="noopener noreferrer nofollow">Routific</a> for its own details.
+
+## What does each cost?
+
+From Routific's own pages, read on 20 December 2026:
+
+- Free: $0 (Up to 100 orders a month; no SMS)
+- Paid: $150 a month (Flat, up to 1,000 orders a month)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 
