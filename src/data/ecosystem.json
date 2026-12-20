@@ -163,8 +163,8 @@
     {
       "id": "macleanup",
       "name": "macleanup",
-      "url": "https://github.com/aoneahsan/macleanup",
-      "docsUrl": null,
+      "url": "https://macleanup.aoneahsan.com",
+      "docsUrl": "https://macleanup-docs.aoneahsan.com",
       "category": "desktop-app-cli",
       "logo": "/img/ecosystem/macleanup.svg",
       "featured": true
@@ -217,7 +217,7 @@
     {
       "id": "strata-storage",
       "name": "Strata Storage",
-      "url": "https://www.npmjs.com/package/strata-storage",
+      "url": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "category": "package",
       "logo": "/img/ecosystem/strata-storage.svg",
