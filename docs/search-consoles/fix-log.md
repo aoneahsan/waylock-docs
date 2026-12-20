@@ -29,7 +29,7 @@ The build's contract counts the band's followed product links, so a short or mis
 
 **Contract.** `src/build/seo-contract.mts:169-170` adds the project page to the links every page's footer must carry; the link-law check (`:98`) fails it if it is ever nofollow/ugc/sponsored. Replacing it in `build/index.html` fails ("/: the footer does not link https://aoneahsan.com/projects/com.aoneahsan.waylock", exit 1); restored, "SEO contract passed: 42 indexable pages, sitemap equal to canonicals."
 
-**Live proof.** pending deploy (gh-pages).
+**Live proof.** live 2026-12-20 (gh-pages).
 
 ## More from Zaions: lines from this site's own angle · 2026-12-18
 
