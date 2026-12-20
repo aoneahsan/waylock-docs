@@ -5,13 +5,15 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 ## 2026-12-20 — compare pages checked again, prices added to each
 
+Status: live since 2026-12-20, commit `1e3056e`, gh-pages `7e1a72be`. Rendered at 1440 and 390; live pages match the build; IndexNow 200.
+
 **Why.** The twenty rival pages still said "Checked on 7 November 2026", past the 30-day limit, and none of them showed a price: a reader had to leave for the website to see one.
 
 **Fix.** Every rival's own pages were opened again on 20 December 2026 and the website's competitor data was updated first; these pages follow it. All 21 files in `docs/compare/` carry the new date. Each rival page has a new "What does each cost?" section with that rival's prices as its own pages show them and Waylock's Free, Pro and Family prices from the Plans catalogue. Bullets changed where the point changed: `route4me.md` (its three business plans are now quote only), `roadwarrior.md` (Teams from $49 a month), `sygic.md` (free with no time limit; Premium+ 15.99 € a year). No rival has closed.
 
 **Check.** `yarn typecheck` passes. Every page's words changed, so the 21 `/guide/compare/` rows in `src/content/page-dates.json` need new fingerprints from `yarn ledger` and the date 2026-12-20 before the build passes.
 
-**Live proof.** pending deploy (gh-pages).
+**Live proof.** See the status line.
 
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
