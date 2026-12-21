@@ -83,3 +83,10 @@ curl -s https://waylock-docs.aoneahsan.com/guide/tags/routes/ | grep -o 'url=[^"
 curl -s https://waylock-docs.aoneahsan.com/ | grep -c 'ld+json'
 curl -s https://waylock-docs.aoneahsan.com/sitemap.xml | grep -c '<loc>'   # expect 42
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 42 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
