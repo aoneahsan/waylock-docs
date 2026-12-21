@@ -1,0 +1,2449 @@
+# Waylock docs
+
+> Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.
+
+# Know the route before you go
+
+Source: https://waylock-docs.aoneahsan.com/
+
+Guides / Overview
+The Waylock field guide By the Waylock team · Last updated: 21 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website · All apps
+Check release status ↗
+03 · HELD
+
+Release status
+
+## Is Waylock available yet?
+
+Waylock is in internal testing. Public installation is not available yet. These guides change when a release does. Device checks on the route controls remain open, so until those checks pass, these guides describe planned controls rather than steps you can rely on.
+Read the current release status ↗
+W
+
+## What Waylock is for
+
+Waylock is an Android route planner for people who drive to several places in a day and need some of those places to stay put. A courier may need one drop to stay third in the run whatever happens to the rest; a family errand run may need the pharmacy before the school gate. Waylock lets you hold a chosen stop in its position while it reorders the others, look for a matching stop within a distance range of where you start or of the stop before, and keep your chosen route drawn on the map after a wrong turn, while Google's navigation does the turn-by-turn guiding underneath. These guides explain how each of those controls is meant to work, what the Android release can and cannot do today, and where your account and data live. Waylock is in internal testing: invited testers install it through a private opt-in link, and public installation is not available yet. Device checks on the route controls are still open, so read the guides as a description of planned behaviour, never as a promise about arrival times or the shortest route. Plans are bought on the website, not in the app.
+
+01 / First steps
+
+## Start here
+
+-
+
+### Check where the release stands
+
+The release-status guide lists what is left before a public Google Play listing.
+-
+
+### Read how the route controls are meant to work
+
+Stop lock, distance range and the locked route after a wrong turn, with their limits.
+-
+
+### Compare the plans on the website
+
+Free costs nothing. Pro is $9.99 a month or $99.90 a year, bought through Polar on the website.
+-
+
+### See where Waylock can be installed
+
+The download page links to Google Play once open testing begins. For now, only invited testers can install.
+
+02 / Planning
+
+## Which route control do you want to understand?
+
+Start with route controls . Three choices are planned:
+01
+
+### Hold a delivery stop
+
+Keep a chosen stop in its position while reviewing an estimated order for the other stops.
+Read guide ↗ 02
+
+### Choose a distance range
+
+Look for a matching trip stop within a range measured from the origin or a previous stop.
+Read guide ↗ 03
+
+### Respond to a wrong turn
+
+Review your chosen route as an overlay while Google Navigation SDK may reroute guidance, then choose a way back or a new route when stopped.
+Read guide ↗
+The controls still need device and released-app verification. Check an estimated order and its constraints before setting off. Times are estimates.
+03 / Reading list
+
+## Popular guides
+
+- Release status Internal testing, and the checks still open.
+- Route controls Hold a stop, pick one in range, recover from a wrong turn.
+- Account and data Legal pages, support and the signed-in deletion path.
+- Moving from another app One page for each of twenty route and road trip apps.
+- Moving from Spoke Route Planner Where a Spoke user starts in Waylock.
+- Moving from Google Maps What changes when Waylock plans the order.
+- Waylock for developers Access keys, the API and what each plan allows.
+- Connect Claude or ChatGPT Add the MCP address and approve what an assistant may do.
+- Running Waylock under your own brand What a white-label licence is and who it suits.
+- Questions buyers ask Source code, other licensees, Play publishing and buyouts.
+
+04 / Account
+
+## Where are account and data details?
+
+Account and data links to Waylock's Privacy Policy , Terms of Service and account deletion page . The deletion flow requires you to sign in and confirm with Google again, whether you use the website after uninstalling or the Android app. A requested deletion waits 7 days, and you can cancel it during that wait. Both paths still need live verification. Plans are bought on the website through Polar, not in the app.
+Privacy Policy ↗ Terms of Service ↗ Account deletion ↗
+
+05 / Setup
+
+## What you need before the first route
+
+An Android phone on Android 8.0 or newer, a Google account signed in on that phone, and an invitation to the internal test. Waylock is installed from Google Play through a private opt-in link; there is no public listing and no file to download yet. You sign in with Google and nothing else. If the phone has no Google account, sign-in stops with code G02, so add one in Android settings first. A working connection matters too: the map, place search and routes are all requests to Google, and your plans are saved to your Waylock account. Waylock asks for three permissions, each at the moment it needs it. Location is asked for when guidance needs your position, and you can still plan stops without it. Notifications are asked for only if you turn them on in Settings. The microphone is asked for when you tap Speak in the Assistant.
+06 / First run
+
+## Your first ten minutes in the app
+
+This is the order the screens come in on a fresh install of the testing build.
+
+-
+
+### Continue with Google
+
+Pick the account to use. Waylock restores it on later launches; if that fails, the screen names a code you can send to support.
+-
+
+### Read the one-line notice
+
+A bar says that using Waylock means agreeing to the Privacy Policy and Terms, and that usage is counted to improve the app. Tap Okay.
+-
+
+### Go through the route primer
+
+Three short lessons: keep a stop in place, find a stop along the way, choose after a wrong turn. They illustrate the controls and use no live search.
+-
+
+### Choose what Waylock can use
+
+Set location and notifications to Ask when needed or Not now. Either way, you can change them later in Android settings.
+
+07 / First task
+
+## Plan your first delivery run
+
+Six steps from an empty Delivery planner to an order you can drive. The route controls guide explains the reasoning behind each one. Route controls
+
+-
+
+### Add the stops
+
+Search a place or address, or tap the map and choose Use this point. On Free, a pin is the way in, because Free includes no Waylock-funded place searches.
+-
+
+### Fix what cannot move
+
+Hold position keeps a stop at its number. First and Last pin it to an end. "Visit before" ties it to another stop.
+-
+
+### Add windows if you need them
+
+Give a stop a window start and end, typed as YYYY-MM-DD HH:mm, and a service time in whole minutes. Leave both empty when they do not matter.
+-
+
+### Optimise the remaining stops
+
+Waylock works out an order for everything you left free. Held stops stay where they are.
+-
+
+### Review your stop order
+
+Each fixed stop shows its reason, and a stop that may miss its window is flagged. Edit stops if something looks wrong.
+-
+
+### Use the order
+
+Free opens it in Google Maps. On Pro, Use this order saves it for guidance inside Waylock, and at each stop you record Delivered, Could not deliver or Skip for now.
+
+08 / Second task
+
+## Plan a trip with a stop by distance
+
+The Trip planner comes with Pro. It suits a long drive where you know roughly how far along you want a stop.
+
+-
+
+### Set both ends
+
+Choose a starting point and a destination. Ranges are measured along the road between them.
+-
+
+### Describe the stop
+
+Type what you want and the from and to distances, such as a petrol stop between 100 and 150 km. Switch to miles if you prefer.
+-
+
+### Pick where the range starts
+
+Measure from the trip origin, or from the previous stop when one request depends on another.
+-
+
+### Choose a match
+
+Find stops lists the places in range, each with about how many minutes it adds and how far along the route it sits. Pick one per request, then preview the route.
+Already on the road? Add a stop to this trip opens "Ask for a stop ahead": a request and a distance, a proposed place with the time it adds, and Confirm stop before anything changes.
+09 / On the road
+
+## Drive the route you chose
+
+What the guidance screens are designed to do once a Pro route is running. Pull over before you choose anything.
+
+-
+
+### Confirm the route
+
+Route preview offers the routes Google found, with minutes and distance for each. The one you confirm becomes the route you lock, and Start guidance hands it to Google's turn-by-turn.
+-
+
+### After a wrong turn, choose
+
+A sheet shows your locked route, a dashed way back and a dotted new route, each with about how many minutes it adds or saves. Without a choice, guidance heads back after 15 seconds.
+-
+
+### Record each stop
+
+On arrival, choose Delivered, Could not deliver or Skip for now, then Save outcome before moving on. A failed save asks you to try again first.
+-
+
+### Ask for a change
+
+The Assistant takes a typed request, or a spoken one after you tap Speak. It shows a proposed change, and only Confirm change applies it.
+Ended early? Saved trip ready appears in History with each outcome. Review the remaining route, let Waylock check a fresh one, and start the next leg when you are ready. Nothing resumes on its own, and an outcome you recorded never changes because a route check failed.
+
+## How Waylock thinks about a route
+
+### The plan and the guidance are separate
+
+Waylock decides the order of your stops and keeps the route you chose. Turn-by-turn guidance comes from Google, through Google Maps on Free or the Navigation SDK inside Waylock on Pro. When guidance reroutes, the line you locked is still Waylock's own overlay, so it does not disappear with it.
+
+### Estimates, never promises
+
+An order uses current travel-time data when it is available and approximate distances when it is not, and the result says which. Times carry "about". No guide here promises the shortest route, a deadline or an arrival time.
+
+### Daily allowances
+
+Each plan has a daily allowance for planning, place searches and Waylock-funded AI requests. When one runs out, the app says so in plain words and points you to Plans. A "temporarily at capacity" message is different: it means the shared service is busy, so try again later.
+
+### Saved trips come back in legs
+
+A started trip is saved with each stop's outcome. Picking it up needs a fresh route check, and a long trip returns as several legs, each reviewed and started on its own. Outcomes you already recorded stay in History.
+
+### One account on the website and in the app
+
+Plans are bought on the website and reach the app once payment is confirmed and you are signed in with the same Google account. Account deletion also starts on the website, from a signed-in page.
+
+## Glossary of Waylock terms
+
+Held stop A stop kept at its position number while the others are reordered. Release position frees it again.
+First, Last, Visit before Ordering rules: a stop at either end of the run, or a stop that has to come before another one.
+Time window The start and end time a stop should be visited within. Missing one is shown as a warning, not hidden.
+Service time The whole minutes you expect to spend at a stop.
+Locked route The route you confirmed before guidance, drawn by Waylock so it stays visible after a reroute.
+Back to your route The dashed line towards your locked route after a wrong turn. It is the default after 15 seconds without a choice.
+New route The dotted line that continues from where you are instead of returning.
+Distance range A from and to distance along the road where a trip stop should fall, in kilometres or miles.
+Stop outcome What happened at a stop: Delivered, Could not deliver or Skipped. Outcomes are saved with the trip.
+Leg One part of a long saved trip, started on its own after a fresh route check.
+Your own AI key An Anthropic or OpenAI key you add in Settings. It is encrypted on the phone, lifts only Waylock's daily AI cap, and your provider may charge you for its use.
+
+## Troubleshooting map: what a message means
+
+Find the words on your screen, then the next step. Codes are worth keeping: they tell support which step stopped.
+
+### Signing in
+
+Code G01: Google sign-in closed before it finished The Google sheet was dismissed. Try again; if it keeps closing on its own, send the code.
+Code G02: no Google account on this device Add a Google account in Android settings and try again. If one is already there, send the code.
+Code G03: Google sign-in could not finish Try again. If it keeps happening, send the code with your phone model and Android version.
+Codes A01, A02, A03: Waylock could not sign you in Google answered, but checking or restoring your Waylock account failed or timed out. Check your connection and try again, then send the code if it continues.
+This account is set to be deleted Sign-in stops while a deletion waits. To keep the account, cancel the deletion on the website's delete-account page during the 7 days.
+
+### Planning
+
+Code M01: the map has not loaded Check your connection and tap Try again. Choose a pin only after the map appears; if it stays blank, describe the screen to support.
+Could not find an order for these stops The rules you set cannot all be met at once. Check the held stops and time windows, loosen one and optimise again.
+Travel-time data is unavailable The order was still made, from approximate distances and times. Read it with that in mind.
+You have used today's planning allowance The daily limit for your plan is reached. Check your plan on the website for a higher limit, or plan again tomorrow.
+No place matched this range Widen the range by the step offered, or change the request. If the message says the stretch may be behind your current position, move the range further ahead.
+
+### On the road
+
+Route choices are temporarily at capacity The off-route choices could not load right now. Your locked route stays visible; try again when stopped.
+A return path is unavailable There is no way back to the locked route from here, so there is no timed default either. Choose the new route or keep the locked line as a reference.
+The outcome was not saved Try saving it again before moving on to the next stop, so History holds the right result.
+Update Waylock to keep going A newer build is required. Take the update the screen offers; your saved stops stay in History while you do.
+Still stuck? Email the code, your phone model, your Android version and the step you were on. Never send a password, an access key or a sign-in token. Account and data
+
+## What your plan changes in these guides
+
+Free costs nothing. It plans a run on your phone with held stops and First and Last, then opens the estimated order in Google Maps for the driving. Place searches inside Waylock are not included on Free, so stops come from map pins. Pro is $9.99 a month or $99.90 a year, for one driver. It adds place search inside the app, the Trip planner, guidance inside Waylock with the locked route on top, and the off-route choices. Family, from $26.97 a month for three seats at $8.99 a seat, is Pro for a household and is not on sale yet. Plans are bought on the website after signing in with Google, through Polar's checkout. Polar's billing portal is where you cancel or change your card. The app itself sells nothing. Plans and prices on the website
+
+## How these guides are written and kept
+
+Every guide here describes the Android build in internal testing. The screens and messages are taken from the app itself, but none of the route controls has passed the device checks a release claim needs, so read the steps as how the app is designed to behave. Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow. The guides are written in English with British spelling, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below. Release status · Updates · Every guide
+
+## Questions people ask first
+
+Can I install Waylock today? Only as an invited tester. Waylock is in internal testing, and testers install it from Google Play through a private opt-in link. Public installation is not available yet; the release-status guide changes when that does.
+Which phones will Waylock run on? Waylock is an Android app and needs Android 8.0 or newer.
+What do the Waylock plans cost? Free costs nothing. Pro is $9.99 a month or $99.90 a year. Family, from $26.97 a month for three seats at $8.99 a seat, is not on sale yet. Plans are bought on the website through Polar, not in the app.
+Will Waylock find the fastest route or promise an arrival time? No. A stop order and its times are estimates, and Google's navigation may reroute guidance on the road. Check the order and its constraints before you set off.
+How do I delete my Waylock account? Use the signed-in deletion page on the website and confirm with Google again. A requested deletion waits 7 days, and you can cancel it during that wait. This path still needs a live test.
+
+## Need help with Waylock?
+
+For an ordinary product, account or legal question, email aoneahsan@gmail.com . Account deletion will use the signed-in flow, not email. Choose the guide that matches your next step.
+
+---
+
+# Get Waylock
+
+Source: https://waylock-docs.aoneahsan.com/apps/
+
+Waylock for Android is in internal testing, so it is not listed here yet. Read about it on the website, and keep these guides a tab away. Waylock website
+
+## The website
+
+What Waylock is for, its plans, and your account.
+Open the website Guides
+
+## These guides
+
+The planned route controls and where the Android release stands.
+You're reading them
+
+---
+
+# Products from Zaions
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/
+
+More apps by Ahsan Mahmood Waylock is one of 25 products Ahsan Mahmood builds and runs under Zaions. Each card links to the product's own site and, where it has one, to its guides.
+-
+
+## Rent Party
+
+A property-trading board game for one phone, CPU players or an online room; its guides hold the rules.
+Rent Party guides
+-
+
+## LifeWell
+
+Pages for the people in your life and a family tree; its guides cover sharing photos and notes with them.
+LifeWell guides
+-
+
+## Native Update
+
+Over-the-air updates for Capacitor apps; its guides cover signing a bundle and rolling one back.
+Native Update guides
+-
+
+## Ahsan Mahmood
+
+The developer’s own site: what he has shipped since January 2018 and how he takes on new work.
+aoneahsan.com guides
+-
+
+## LabFlow
+
+Lab orders, samples and results; its guides follow a result through validation to release.
+LabFlow guides
+-
+
+## Video Controls Plus
+
+Its guides list all 40+ keyboard shortcuts and what each control does.
+Video Controls Plus guides
+-
+
+## ZTools
+
+A site of small text, image and developer tools; its guides say which ones run in your browser and which use a server.
+ZTools guides
+-
+
+## windowsweep
+
+A Windows cleanup that names each path first and offers a dry run that removes nothing.
+-
+
+## AchatAI
+
+Messaging by username, invite link or QR code; its guides explain who can reach you.
+AchatAI guides
+-
+
+## ClearHire
+
+Resumes exported as PDF and DOCX, plus a job-application tracker; its guides walk through both.
+ClearHire guides
+-
+
+## NetCage
+
+Blocks the internet for chosen Android apps; its guides explain profiles and schedules by time of day.
+NetCage guides
+-
+
+## HabitForge
+
+A habit tracker drawn as a rope; its guides show how a missed day frays it and how check-ins work.
+HabitForge guides
+-
+
+## Empora
+
+Its guides go module by module through what a WooCommerce shop can switch on.
+Empora guides
+-
+
+## Trizlink
+
+Editable short links, link-in-bio pages and QR codes; its guides cover changing where a link goes.
+Trizlink guides
+-
+
+## CallVault
+
+Its guides explain which recordings stay on the phone and how private backup works.
+CallVault guides
+-
+
+## PregnancyPal
+
+Pregnancy tracking week by week; its guides explain the logs and the report for a doctor visit.
+PregnancyPal guides
+-
+
+## Tilawah
+
+Tajweed and Tafseer lessons with progress, and live recitation sessions booked in your timezone.
+-
+
+## macleanup
+
+A Mac cleanup script in numbered sections you can read before running it, with a dry run.
+macleanup guides
+-
+
+## linux-cleanup
+
+A Linux cleanup command; its guides list each path it can clear and how the dry run works.
+linux-cleanup guides
+-
+
+## Capacitor Auth Manager
+
+Its guides walk a Capacitor app through Google sign-in setup on each platform.
+Capacitor Auth Manager guides
+-
+
+## Eat This
+
+Food lookup by nutrient, mood or time of day; its guides explain how a serving is measured.
+Eat This guides
+-
+
+## SlackVault
+
+A read-only copy of your team’s Slack; its guides cover setting up the Slack app and the Firebase project.
+SlackVault guides
+-
+
+## SMS App
+
+Bulk texts sent from your own Android phone; its guides explain the gaps between messages.
+SMS App guides
+-
+
+## Strata Storage
+
+One storage API across browser and native storage; its guides compare each adapter.
+Strata Storage guides
+
+---
+
+# Where can I find account and data information?
+
+Source: https://waylock-docs.aoneahsan.com/guide/account-and-data/
+
+By the Waylock team · Last updated: 21 December 2026
+
+The Privacy Policy explains the information Waylock handles. The Terms of Service explain the service conditions.
+
+## How would I delete my account after uninstalling the app?
+
+The account-deletion page is up, and its flow has not yet passed a live deletion test. It is a signed-in self-service path that asks you to use the Google account linked to Waylock, confirm that sign-in again and explicitly confirm deletion. Deletion then waits 7 days. Sign-in stops during that wait, and you can cancel on the same page or on Account . Removal comes on or soon after the date shown, in your time zone. The website and in-app paths need verification; an uncertain response does not prove that deletion happened.
+
+## Where do I cancel a plan or change my card?
+
+In the billing portal Polar hosts. Polar emails you the link. Billing ends when your account is removed. To stop it sooner, cancel it there.
+
+## Which other apps can reach my account?
+
+Only the ones you connect on Other apps : access keys, assistants such as Claude, and webhook addresses. Each reaches your own records and only the parts you tick, and none can read your sign-in, payments or anyone else's plans. Developers explains each one, and two-step sign-in adds a code from your phone after Google.
+
+## What if I need help?
+
+For an ordinary product or legal question, email aoneahsan@gmail.com . Account deletion uses the signed-in page, not email. If the page cannot confirm an outcome, check the account status before you submit again. If that check fails too, write to aoneahsan@gmail.com , and the team can tell you whether a deletion was scheduled; email cannot delete an account.
+
+---
+
+# Moving to Waylock from another app
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/
+
+Checked on 20 December 2026. Each page says how the two differ and where to start here. The full comparison has the prices and feature rows.
+
+## Delivery route planners
+
+- Spoke Route Planner
+
+- RoadWarrior
+
+- Zeo Route Planner
+
+- Routific
+
+- Route4Me
+
+- OptimoRoute
+
+- Upper Route Planner
+
+- MyRouteOnline
+
+- Straightaway
+
+- Maposcope
+
+## Road trip and navigation apps
+
+- Roadtrippers
+
+- inRoute
+
+- Wanderlog
+
+- Furkot
+
+- Sygic GPS Navigation
+
+- Waze
+
+- OsmAnd
+
+- Organic Maps
+
+- Magic Earth
+
+- Google Maps
+
+---
+
+# Moving from Furkot to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/furkot/
+
+Checked on 20 December 2026. A road-trip planner that suggests overnight stops from your daily limits. See Furkot for its own details.
+
+## What does each cost?
+
+Furkot shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Furkot is the better fit if you want:
+
+- Daily driving limits and overnight stops.
+
+Waylock is ahead on:
+
+- In-car guidance on Android with your route kept on the map.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Furkot until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Google Maps to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/google-maps/
+
+Checked on 20 December 2026. Google's own map and directions app, and what Waylock is built over. See Google Maps for its own details.
+
+## What does each cost?
+
+From Google Maps's own pages, read on 20 December 2026:
+
+- App: $0 (Up to 9 stops, final destination included)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Google Maps is the better fit if you want:
+
+- Free, everywhere, and likely already on your phone.
+
+- Google still runs Waylock's map and guidance.
+
+Waylock is ahead on:
+
+- Stop order worked out for you: its help page doesn't mention it.
+
+- Your chosen route kept on the map after a wrong turn.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Google Maps until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from inRoute to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/inroute/
+
+Checked on 20 December 2026. A route planner for iPhone and iPad that factors in weather, elevation and curves. See inRoute for its own details.
+
+## What does each cost?
+
+From inRoute's own pages, read on 20 December 2026:
+
+- Free: $0 (8 locations)
+
+- Pro: $5.99 a month (150 locations)
+
+- Pro: $59.99 a year (150 locations)
+
+- Pro for Families: $7.99 a month (Up to 6 members)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+inRoute is the better fit if you want:
+
+- Weather and elevation along the route.
+
+- A family plan on sale today.
+
+Waylock is ahead on:
+
+- An Android app.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep inRoute until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Magic Earth to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/magic-earth/
+
+Checked on 20 December 2026. A navigation app with offline use and a paid Premium licence. See Magic Earth for its own details.
+
+## What does each cost?
+
+Magic Earth shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Magic Earth is the better fit if you want:
+
+- Offline navigation, plus truck and EV routing.
+
+Waylock is ahead on:
+
+- Stops by distance along the road.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Magic Earth until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Maposcope to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/maposcope/
+
+Checked on 20 December 2026. A multi-stop route app for couriers, on Apple devices in its App Store listing. See Maposcope for its own details.
+
+## What does each cost?
+
+From Maposcope's own pages, read on 20 December 2026:
+
+- PRO: $9.99 a month (Up to 500 stops)
+
+- PRO: $74.99 a year (Up to 500 stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Maposcope is the better fit if you want:
+
+- Up to 500 stops on PRO.
+
+Waylock is ahead on:
+
+- An Android app.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Maposcope until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from MyRouteOnline to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/myrouteonline/
+
+Checked on 20 December 2026. Web route planning paid for by address credits. See MyRouteOnline for its own details.
+
+## What does each cost?
+
+From MyRouteOnline's own pages, read on 20 December 2026:
+
+- Basic: $19 a month (50 address credits)
+
+- Classic: $49 a month (500 address credits)
+
+- Premium: $99 a month (1,200 address credits)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+MyRouteOnline is the better fit if you want:
+
+- Pay-as-you-go credits for occasional large lists.
+
+Waylock is ahead on:
+
+- An Android navigation screen with your route kept on the map.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep MyRouteOnline until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from OptimoRoute to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/optimoroute/
+
+Checked on 20 December 2026. Route and schedule planning for fleets, priced per driver. See OptimoRoute for its own details.
+
+## What does each cost?
+
+From OptimoRoute's own pages, read on 20 December 2026:
+
+- Lite: $35.10 a month (Per driver, billed yearly; up to 700 orders at once)
+
+- Pro: $44.10 a month (Per driver, billed yearly; up to 1,000 orders at once)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+OptimoRoute is the better fit if you want:
+
+- Hundreds of orders at once across drivers.
+
+Waylock is ahead on:
+
+- A price made for one driver.
+
+- A trip planner by distance along the road.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep OptimoRoute until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Organic Maps to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/organic-maps/
+
+Checked on 20 December 2026. A free offline maps app. See Organic Maps for its own details.
+
+## What does each cost?
+
+From Organic Maps's own pages, read on 20 December 2026:
+
+- App: $0 (Free for everyone)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Organic Maps is the better fit if you want:
+
+- Free for everyone, and every feature works offline.
+
+Waylock is ahead on:
+
+- Stop rules and stops by distance along the road.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Organic Maps until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from OsmAnd to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/osmand/
+
+Checked on 20 December 2026. An offline map and navigation app built on OpenStreetMap. See OsmAnd for its own details.
+
+## What does each cost?
+
+OsmAnd shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+OsmAnd is the better fit if you want:
+
+- A free version, offline maps and open data.
+
+Waylock is ahead on:
+
+- Google Maps data with your chosen route kept on the map.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep OsmAnd until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Roadtrippers to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/roadtrippers/
+
+Checked on 20 December 2026. A road-trip planner that recommends things to see along your route. See Roadtrippers for its own details.
+
+## What does each cost?
+
+From Roadtrippers's own pages, read on 20 December 2026:
+
+- Free: $0 (3 stops a trip)
+
+- Basic: $35.99 a year (20 stops a trip; or $11.99 a month)
+
+- Pro: $49.99 a year (50 stops a trip; or $16.99 a month)
+
+- Premium: $59.99 a year (150 stops a trip; or $19.99 a month)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Roadtrippers is the better fit if you want:
+
+- Must-see stops recommended along the way.
+
+- Up to 150 stops a trip on Premium.
+
+Waylock is ahead on:
+
+- A request for a kind of place within a distance range.
+
+- A route that stays on the map after a wrong turn.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Roadtrippers until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from RoadWarrior to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/roadwarrior/
+
+Checked on 20 December 2026. A route planner for individual drivers and teams. See RoadWarrior for its own details.
+
+## What does each cost?
+
+From RoadWarrior's own pages, read on 20 December 2026:
+
+- Basic: $0 (Up to 8 stops)
+
+- Pro: $14.99 a month (Up to 120 stops)
+
+- Pro: $120 a year (Up to 120 stops)
+
+- Teams: $49 a month (Base price with one driver seat; $20 a month for each added driver; up to 200 stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+RoadWarrior is the better fit if you want:
+
+- Routes up to 120 stops on Pro.
+
+- A team plan on sale today, from $49 a month with one driver seat.
+
+Waylock is ahead on:
+
+- Stop lock, first, last and before rules.
+
+- A route that stays on the map after a wrong turn.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep RoadWarrior until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Route4Me to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/route4me/
+
+Checked on 20 December 2026. Route planning software for businesses, with a separate driver app. See Route4Me for its own details.
+
+## What does each cost?
+
+From Route4Me's own pages, read on 20 December 2026:
+
+- Route Optimization: Quote only
+
+- Business Optimization: Quote only
+
+- Enterprise Optimization: Quote only
+
+- Driver app, Free: $0 (Up to 10 stops; routes saved for 7 days)
+
+- Driver app, Monthly: $9.99 a month (Unlimited stops)
+
+- Driver app, Annual: $79.99 a year (Unlimited stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Route4Me is the better fit if you want:
+
+- A full web platform for planning across a fleet.
+
+Waylock is ahead on:
+
+- One plan covers trip planning and delivery order for a driver.
+
+- A price on the page for every plan on sale: Route4Me's three business plans now say to contact sales.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Route4Me until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Routific to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/routific/
+
+Checked on 20 December 2026. Route planning for delivery businesses, priced by orders. See Routific for its own details.
+
+## What does each cost?
+
+From Routific's own pages, read on 20 December 2026:
+
+- Free: $0 (Up to 100 orders a month; no SMS)
+
+- Paid: $150 a month (Flat, up to 1,000 orders a month)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Routific is the better fit if you want:
+
+- Built for a business dispatching many drivers, with capacities and shifts.
+
+Waylock is ahead on:
+
+- Priced for one driver rather than a delivery business.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Routific until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Spoke Route Planner to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/spoke/
+
+Checked on 20 December 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See Spoke Route Planner for its own details.
+
+## What does each cost?
+
+From Spoke Route Planner's own pages, read on 20 December 2026:
+
+- Free: $0 (Up to 10 stops a route)
+
+- Lite: $9.99 a month (Unlimited stops a route)
+
+- Standard: $19.99 a month (Unlimited stops a route, with arrival time windows)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Spoke Route Planner is the better fit if you want:
+
+- Unlimited stops a route on Lite, where Waylock Pro plans 15.
+
+- Its pricing page lists first and last stops plainly.
+
+Waylock is ahead on:
+
+- Hold a stop at a set position inside the order.
+
+- Ask for a stop by distance along the road.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Spoke Route Planner until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Straightaway to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/straightaway/
+
+Checked on 20 December 2026. A route planner app for drivers. See Straightaway for its own details.
+
+## What does each cost?
+
+From Straightaway's own pages, read on 20 December 2026:
+
+- Starter: $0 (Up to 25 stops)
+
+- Personal: $9.99 a month (Up to 250 stops)
+
+- Personal: $95.99 a year (Up to 250 stops)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Straightaway is the better fit if you want:
+
+- Up to 25 stops free and 250 on Personal.
+
+Waylock is ahead on:
+
+- Stop lock, first, last and before rules.
+
+- Trip stops by distance along the road.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Straightaway until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Sygic GPS Navigation to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/sygic/
+
+Checked on 20 December 2026. A GPS navigation app that works offline. See Sygic GPS Navigation for its own details.
+
+## What does each cost?
+
+From Sygic GPS Navigation's own pages, read on 20 December 2026:
+
+- Free: €0 (No time limit; offline maps, without voice and turn instructions)
+
+- Premium+: €15.99 a year (Billed yearly; shown reduced from 19.99 €)
+
+- Premium+: €4 a month (Billed as 11.99 € every 3 months)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Sygic GPS Navigation is the better fit if you want:
+
+- Offline maps, free with no time limit.
+
+- Premium+ for 15.99 € a year on its page.
+
+Waylock is ahead on:
+
+- A delivery order with held stops.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Sygic GPS Navigation until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Upper Route Planner to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/upper/
+
+Checked on 20 December 2026. Route planning for delivery teams, priced per user. See Upper Route Planner for its own details.
+
+## What does each cost?
+
+From Upper Route Planner's own pages, read on 20 December 2026:
+
+- Starter: $50 a month (Per user; 250 stops a route; shown at $40 with 20% off)
+
+- Professional: $60 a month (Per user; 500 stops a route; shown at $48 with 20% off)
+
+- Optimize: $89 a month (Per user; 1,500 stops a route; shown at $71 with 20% off)
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Upper Route Planner is the better fit if you want:
+
+- Up to 1,500 stops a route, with proof of delivery.
+
+Waylock is ahead on:
+
+- A free plan and a lower price for one driver.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Upper Route Planner until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Wanderlog to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/wanderlog/
+
+Checked on 20 December 2026. A trip itinerary app with routes, stops, lodging and budgets. See Wanderlog for its own details.
+
+## What does each cost?
+
+Wanderlog shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Wanderlog is the better fit if you want:
+
+- A full itinerary with lodging and budgets.
+
+Waylock is ahead on:
+
+- Guidance while you drive, with your chosen route kept on the map.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Wanderlog until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Waze to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/waze/
+
+Checked on 20 December 2026. A community-reported driving app. See Waze for its own details.
+
+## What does each cost?
+
+Waze shows no price on the pages we checked on 20 December 2026.
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Waze is the better fit if you want:
+
+- Free, with traffic reports from other drivers.
+
+Waylock is ahead on:
+
+- More than one added stop on a route: Waze's help page says one.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Trip planner, set where you start and finish, then ask for a stop by distance along the road.
+
+- Keep Waze until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Moving from Zeo Route Planner to Waylock
+
+Source: https://waylock-docs.aoneahsan.com/guide/compare/zeo/
+
+Checked on 20 December 2026. A driver app with a fleet dashboard. See Zeo Route Planner for its own details.
+
+## What does each cost?
+
+From Zeo Route Planner's own pages, read on 20 December 2026:
+
+- Fleet Management: $599 a year (Per driver seat)
+
+- Enterprise: Quote only
+
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans has the detail.
+
+## How do they differ?
+
+Zeo Route Planner is the better fit if you want:
+
+- A fleet dashboard for running several drivers.
+
+Waylock is ahead on:
+
+- A plan for one driver with a monthly price on its page.
+
+- A route that stays on the map after a wrong turn.
+
+The full comparison has both sets of prices and every feature row.
+
+## How do I move across?
+
+Waylock has no import from other apps yet, so this is a fresh start.
+
+- Waylock is in internal testing. Public installation is not available yet.
+
+- Sign in with Google.
+
+- On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
+
+- Keep Zeo Route Planner until you have tried a route.
+
+Waylock's controls are built, and their device checks are still open. Google's navigation still does the guiding. Route controls explains each one.
+
+---
+
+# Waylock for developers
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Your saved places, route plans, stops and trip stop requests can be read and changed from outside Waylock, by tools you connect yourself. A depot spreadsheet with an access key, an assistant such as Claude planning with your routes, or your dispatch system hearing the moment a stop is marked delivered. You set each one up on Other apps : on the website under Account → Other apps , or in the Android app under Settings → Other apps . Both show the same list, so removing something in one place removes it in both.
+
+Each key, assistant or webhook acts as you and reaches only your own records, and only the parts you tick for it.
+
+## Three ways in
+
+Way What it's for Read An access key and the API A spreadsheet, script or dispatch tool lists your route plans, adds stops to a draft run or reads today's counts Access keys , The API An assistant Ask Claude, ChatGPT, Claude Code or Cursor to "add these six drops to Tuesday's run" or "which stops failed today?" Assistants Webhooks Waylock sends a signed message to your server when something happens, like a route started or a stop skipped Webhooks
+
+There is no calendar feed. Waylock route plans carry no date, so there is nothing to put in a calendar.
+
+## What an outside app can reach
+
+Part What it holds From outside Saved places The labels and pins you saved Read, change, delete Route plans Delivery runs, trips and simple routes, with their settings Read, change, delete Stops Stops on your plans, held positions, time windows and outcomes Read, change, delete Trip stop requests Stops you asked for along a trip, like fuel 50–60 km out Read, change, delete Family Your household, its seats, and your own place in it Read only Plan and usage Your plan, your AI level and today's counts Read only
+
+Delete is its own tick, off unless you choose it. When an assistant deletes something, it only prepares the delete; you confirm it in Waylock within 10 minutes, or nothing goes.
+
+Family and Plan and usage are read only whatever a key says: a POST , PATCH or DELETE there answers 405 . Nothing from outside can invite someone, remove a member, change seats or touch a payment. A household read never names its other members.
+
+## What an outside app can never reach
+
+- Your Google sign-in, two-step codes and recovery codes.
+
+- Your keys, webhook secrets, and your own AI key.
+
+- Payments, cards or anything about a purchase.
+
+- Other people's plans, even people in your Family.
+
+- A GPS trail. Waylock doesn't keep one: where you've been exists only as your own plans and stop outcomes.
+
+- Parcel details on a stop. Waylock's server keeps none.
+
+- Admin, or another person's account.
+
+No address in the API reaches these, whatever a key is ticked for.
+
+## The addresses
+
+Address API base https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1 OpenAPI document …/api/v1/openapi.json , also as Markdown . No key needed MCP, for assistants https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp Confirming an assistant's delete https://waylock.aoneahsan.com/developers/confirm/<id>
+
+The addresses sit on Waylock's own Supabase project, which is why they don't carry the waylock.aoneahsan.com name.
+
+## Limits on each plan
+
+Free Pro Family Access keys at once 5 25 50 API and assistant requests a day 5,000 50,000 100,000 Webhook addresses at once 3 20 40 Connected assistants at once 3 10 25
+
+Requests a day count every key and assistant of yours together, and the day starts again at midnight UTC. Each key or assistant is also held to 120 requests a minute, so a runaway script stops early. Other apps shows where you stand under Against your plan . For more room, see plans .
+
+## Two-step sign-in
+
+Keys, signing secrets and connected assistants are worth protecting. Two-step sign-in adds a six-digit code from your phone after Google, and showing a saved key again always asks for a fresh one.
+
+## Where things stand
+
+The API, the MCP address, webhooks and two-step sign-in have been live since 21 November 2026. The Android app itself is in internal testing (see release status ), so most people reach Other apps on the website. Changes to this section are listed in the changelog .
+
+---
+
+# Access keys
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/access-keys/
+
+By the Waylock team · Last updated: 21 November 2026
+
+An access key lets a spreadsheet, script or dispatch tool use the Waylock API as you, with only what you tick. Keys look like wl_pat_… . You make them on Other apps , under Access keys : on the website or in the Android app's Settings .
+
+Give each tool its own key, so removing one stops only that tool.
+
+## Making a key
+
+- Choose Make a key .
+
+- Under What it's for , give it a name only you see, like "Depot spreadsheet".
+
+- Under What it can do , tick Read , Change or Delete for each part: Saved places, Route plans, Stops and Trip stop requests. Family and Plan and usage have Read only. Tick at least one Read box.
+
+- Under How long it lasts , choose 30 days, 90 days, a year, or Never ends .
+
+- Make the key and copy it. We email you that a key was made, never the key itself.
+
+Delete stays off unless you tick it, and Change and Delete reach only your own records.
+
+Only a read-only key can be kept without an end date. A key with any Change or Delete tick must end after 30 days, 90 days or a year; the server refuses one set to never end.
+
+## What each tick reaches
+
+Tick In the API Addresses Saved places places:read , places:write , places:delete /places Route plans routes:read , routes:write , routes:delete /routes Stops stops:read , stops:write , stops:delete /stops Trip stop requests trip_requests:read , trip_requests:write , trip_requests:delete /trip_requests Family family:read /households , /household_memberships Plan and usage usage:read /plan , /usage
+
+Change is the :write scope: it creates and changes. A request outside a key's ticks answers 403 with the scope it needed in details.scope .
+
+## Showing a key again
+
+Waylock shows a new key once. After that, Show again works within ten minutes of signing in. If you signed in longer ago, the row asks you to Sign in again , then brings you back to the same row. With two-step sign-in on, showing a key also needs a fresh code, even on a remembered browser or phone.
+
+Admin never shows your key. Support sees its name, its first characters, its ticks and its dates, and a webhook address by its host only.
+
+## Replacing a key
+
+Choose Replace , then Make the new key . Waylock makes a new key with the same name and reach, and the old one keeps working for 24 hours, then stops; its row says when. If the old key had an end date, the new one ends 90 days after the replacement. A key that never ends is replaced by another that never ends.
+
+## Removing a key
+
+Choose Remove , then press again. The key stops at once, and the next request with it answers 401 .
+
+## Checking what a key can do
+
+GET /token needs no tick. It answers with the kind of credential, your account id and the scopes it holds:
+
+```
+curl https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/token \
+
+-H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+```
+{
+
+"data": {
+
+"kind": "pat",
+
+"user_id": "4c1e8a2f-6b3d-4f90-a7e5-2d9c0b1a8e63",
+
+"client_id": null,
+
+"scopes": ["account:read", "routes:read", "stops:read", "stops:write"]
+
+}
+
+}
+```
+
+Each row on Other apps also shows when the key was made, when it was last used and when it ends.
+
+## How many you can have
+
+Free holds 5 keys at once, Pro 25 and Family 50. When every one is in use, remove a key or see plans . Every limit is in the overview .
+
+Keep a key out of shared code and public repositories. Anyone holding it can do what it's ticked for until you remove it.
+
+---
+
+# The Waylock API
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/api/
+
+By the Waylock team · Last updated: 21 November 2026
+
+The Waylock API is a JSON REST API over your own places, route plans, stops and trip stop requests. Every request carries an access key and goes to one base URL:
+
+```
+https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1
+```
+
+The OpenAPI document describes every address and field, and is built from the same field list the API serves. It needs no key, and there is a Markdown copy too. The examples below set two shell variables first:
+
+```
+export WAYLOCK_API="https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1"
+
+export WAYLOCK_KEY="wl_pat_…" # from Other apps → Access keys
+```
+
+## Signing requests
+
+Send the key as a bearer token:
+
+```
+curl "$WAYLOCK_API/routes" -H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+A request acts as you. It sees the rows you see in Waylock, in the parts the key is ticked for, and nothing of anyone else's. The API also accepts the sign-in token of an assistant you connected, though assistants usually come in through MCP .
+
+Bodies are JSON with Content-Type: application/json , up to 64 KB. A field the resource doesn't list is refused, never ignored.
+
+## What comes back
+
+One record comes back inside data :
+
+```
+{ "data": { "id": "9e2b6d41-0c7a-4f38-b5e1-3a8d2f6c9b70", "label": "Depot gate B", "source": "manual" } }
+```
+
+A list comes back as a page, with meta :
+
+```
+{ "data": [ { "id": "…" }, { "id": "…" } ], "meta": { "next_cursor": "eyJyIjoi…", "limit": 20 } }
+```
+
+A create answers 201 with the new record. A delete answers 204 with no body, or 202 when an assistant asked for it (see Deleting ).
+
+## Errors
+
+Every error has the same shape. message is a sentence you can show a person; quote correlation_id when you write to us.
+
+```
+{
+
+"error": {
+
+"code": "scope_required",
+
+"message": "This credential needs the stops:write permission.",
+
+"details": { "scope": "stops:write" },
+
+"correlation_id": "req_3f9a1c07d2e84b65"
+
+}
+
+}
+```
+
+Status code When 400 invalid_request A field is missing, not allowed or the wrong shape ( details.issues lists each one), the body isn't JSON, a linked record isn't yours, or a cursor has run out 401 invalid_token No key, or a key that is wrong, ended or removed 403 scope_required The key isn't ticked for this. details.scope names the tick it needs 404 not_found Nothing with that id on your account, including another person's id and a malformed one 405 method_not_allowed The address exists, but not for this method, such as a POST to /households 409 conflict A trip rule refused the change, such as a new stop on a finished plan. message says which 413 payload_too_large The body is over 64 KB 429 rate_limited Too many requests. Wait for Retry-After seconds 500 internal Something went wrong on our side
+
+## Pages of results
+
+Lists return 20 records unless you ask for between 1 and 50 with limit . When there are more, meta.next_cursor holds a cursor; send it back as cursor with the same query. When it's null , you have them all.
+
+```
+curl "$WAYLOCK_API/stops?plan_id.eq=6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24&sort=seq&limit=50" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY"
+
+curl "$WAYLOCK_API/stops?plan_id.eq=6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24&sort=seq&limit=50&cursor=eyJyIjoi…" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+A cursor lasts 15 minutes and works only for the query that made it. After that, start again without it. Each list names its orders under sort and its filters as field.eq=value , below.
+
+## Rate limits
+
+- 120 requests a minute for each key or assistant.
+
+- Requests a day for you, across every key and assistant together: 5,000 on Free, 50,000 on Pro, 100,000 on Family. The day starts again at midnight UTC.
+
+Answers carry RateLimit-Limit , RateLimit-Remaining and RateLimit-Reset (seconds until the tighter of the two limits starts again). A 429 adds Retry-After . Refused requests still count, so a tight retry loop keeps you refused.
+
+## Deleting
+
+With a key ticked Delete , a DELETE removes the record at once and answers 204 .
+
+When an assistant asks to delete something, nothing goes straight away. The API answers 202 :
+
+```
+{
+
+"data": {
+
+"status": "pending_confirmation",
+
+"confirm_url": "https://waylock.aoneahsan.com/developers/confirm/2d7c9e14-5a3b-4f86-8e0d-b1c4a7f3e952",
+
+"expires_at": "2026-11-21T10:22:00.000Z"
+
+}
+
+}
+```
+
+The person opens the link, sees what it asked to delete, and chooses Delete it or Keep it . After 10 minutes the request ends and nothing is deleted. More in Assistants .
+
+## Locations
+
+origin , destination , a stop's place_snapshot and a trip request's chosen_place are locations in the app's own form: a Google place, or a pin of yours.
+
+```
+{ "kind": "google_place", "placeId": "ChIJdd4hrwug2EcRmSrV3Vo6llI", "userLabel": "Depot" }
+
+{ "kind": "manual", "lat": 51.5072, "lng": -0.1276, "userLabel": "Back gate" }
+```
+
+userLabel is optional. Locations come back through the API because they are your own records; they never travel in a webhook .
+
+## Saved places
+
+The labels and pins you saved, newest first. kind is always custom , a place you saved yourself. source is manual for a pin (send latitude and longitude ) or google_place (send place_id ).
+
+Addresses GET /places · POST /places · GET , PATCH , DELETE /places/{id} Sort -created_at (default), created_at Fields id , kind , label , source , place_id , latitude , longitude , created_at , updated_at You send label (up to 120 characters) and source , both required; place_id , latitude , longitude
+
+```
+curl -X POST "$WAYLOCK_API/places" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY" -H "Content-Type: application/json" \
+
+-d '{"label": "Depot gate B", "source": "manual", "latitude": 53.4794, "longitude": -2.2453}'
+```
+
+## Route plans
+
+Delivery runs, trips and simple routes, newest first. kind is simple , delivery or trip , and a plan keeps its kind. status moves one way: draft → active (started) → completed (finished), and any of them → archived . A new plan starts as draft or active . Start and end points change only while the plan is a draft. settings holds the plan's settings as the app saved them; read a plan you made in the app before you write one. optimisation_version counts how many times the order was optimised.
+
+Addresses GET /routes · POST /routes · GET , PATCH , DELETE /routes/{id} Filter status.eq Sort -created_at (default), created_at Fields id , kind , status , origin , destination , settings , optimisation_version , created_at , updated_at You send kind and origin , both required; status , destination (leave it out when the run ends at its last stop), settings
+
+```
+curl "$WAYLOCK_API/routes?status.eq=active" -H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+```
+{
+
+"data": [
+
+{
+
+"id": "6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24",
+
+"kind": "delivery",
+
+"status": "active",
+
+"origin": { "kind": "manual", "lat": 53.4794, "lng": -2.2453, "userLabel": "Depot" },
+
+"destination": null,
+
+"optimisation_version": 2,
+
+"created_at": "2026-11-21T06:40:12.000Z",
+
+"updated_at": "2026-11-21T07:05:48.000Z"
+
+}
+
+],
+
+"meta": { "next_cursor": null, "limit": 20 }
+
+}
+```
+
+settings is left out above. Each plan carries it, in the app's own shape.
+
+Finish a run:
+
+```
+curl -X PATCH "$WAYLOCK_API/routes/6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY" -H "Content-Type: application/json" \
+
+-d '{"status": "completed"}'
+```
+
+## Stops
+
+Stops on your plans. seq is a stop's number on its plan, from 0, set by Waylock. A new stop goes at the end of a draft or started plan, as pending ; a plan holds at most 100. constraints holds held positions and time windows as the app saved them. An outcome is set once, from pending to delivered , failed or skipped , and completed_at records when. A stop with an outcome is final: it can't change, move or be deleted. A stop stays on its plan; to move one, delete it and add it to the other plan. Deleting a pending stop closes the gap in the numbers.
+
+Addresses GET /stops · POST /stops · GET , PATCH , DELETE /stops/{id} Filter plan_id.eq Sort seq , -seq , created_at , -created_at Fields id , plan_id , seq , place_snapshot , constraints , status , completed_at , created_at , updated_at You send plan_id and place_snapshot , both required; constraints ; status to set the outcome
+
+Add a drop to the end of a run:
+
+```
+curl -X POST "$WAYLOCK_API/stops" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY" -H "Content-Type: application/json" \
+
+-d '{"plan_id": "6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24", "place_snapshot": {"kind": "manual", "lat": 53.4668, "lng": -2.3197, "userLabel": "Unit 4, Trafford Park"}}'
+```
+
+Mark it delivered:
+
+```
+curl -X PATCH "$WAYLOCK_API/stops/c3e8b1a0-7d2f-4a59-8b6e-0f1d9c2a4e37" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY" -H "Content-Type: application/json" \
+
+-d '{"status": "delivered"}'
+```
+
+## Trip stop requests
+
+Stops you asked for along a trip, such as fuel between 50 and 60 km out, oldest first. anchor says where the range is measured from: origin , the start of the trip, or previous_stop . chosen_place is the place picked for the request, once one is.
+
+Addresses GET /trip_requests · POST /trip_requests · GET , PATCH , DELETE /trip_requests/{id} Filter plan_id.eq Sort created_at (default), -created_at Fields id , plan_id , seq , query , range_start_meters , range_end_meters , anchor , chosen_place , created_at , updated_at You send plan_id , seq (0 to 99), query (up to 120 characters), range_start_meters , range_end_meters and anchor , all required; chosen_place
+
+```
+curl -X POST "$WAYLOCK_API/trip_requests" \
+
+-H "Authorization: Bearer $WAYLOCK_KEY" -H "Content-Type: application/json" \
+
+-d '{"plan_id": "b85d2c6f-1e4a-4b37-9c08-7f3e2a1d6b59", "seq": 0, "query": "fuel", "range_start_meters": 50000, "range_end_meters": 60000, "anchor": "origin"}'
+```
+
+## Family, read only
+
+A household involves other people, so it's read only from outside Waylock, whatever the key says: a POST , PATCH or DELETE answers 405 . Both need the Family tick ( family:read ).
+
+Address What it holds GET /households , GET /households/{id} Your household's name , its seat_limit , and your role in it: owner or member . Never who else is in it GET /household_memberships , GET /household_memberships/{id} Your own place in a household: household_id , role , accepted_at
+
+```
+curl "$WAYLOCK_API/households" -H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+## Plan and usage, read only
+
+Both need the Plan and usage tick ( usage:read ), and both answer 405 to anything but GET .
+
+Address What it holds GET /plan , GET /plan/{id} Your plan: plan_code ( free , pro , family or another code), plan_name , source ( play , polar , admin or referral ), your ai_level ( spark , pulse or surge ), starts_at , ends_at GET /usage , GET /usage/{id} Your counts: the UTC day or month in period , what was counted in kind (such as route_requests or ai_calls ), and count so far GET /token What the key in this request is and which scopes it holds. Needs no tick ( example )
+
+```
+curl "$WAYLOCK_API/usage" -H "Authorization: Bearer $WAYLOCK_KEY"
+```
+
+Payments, purchase tokens and Polar's subscription details are never here.
+
+---
+
+# Assistants
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/assistants/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Claude, ChatGPT and coding tools can plan with your routes through Waylock's MCP address. You approve each one on a Waylock page and choose what it can do. It never needs an access key.
+
+```
+https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp
+```
+
+The same address, with a copy button, is under Assistants on Other apps .
+
+## Connecting one
+
+Assistant Steps Claude Settings → Connectors → Add custom connector . Paste the address and name it Waylock. Claude opens a Waylock page: choose what it can do and press Allow . ChatGPT Settings → Connectors → Create (turn on developer mode if it asks). Paste the address, choose OAuth, and save. ChatGPT opens a Waylock page: choose what it can do and press Allow . Claude Code Run the command below in a terminal, then type /mcp in Claude Code and choose waylock . Your browser opens a Waylock page: choose what it can do and press Allow . Cursor Settings → MCP → Add new MCP server . Choose Streamable HTTP and paste the address. Cursor opens a Waylock page: choose what it can do and press Allow .
+
+```
+claude mcp add --transport http waylock https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp
+```
+
+## The page that asks you
+
+The Waylock page names the assistant and the address it returns to, and says which account it would act as. You tick Read , Change or Delete for Saved places, Route plans, Stops and Trip stop requests, and Read for Family and Plan and usage. Tick at least one Read box, or choose Don't allow .
+
+- Delete is off unless you tick it. Even then, each delete waits for your yes in Waylock.
+
+- With two-step sign-in on, a remembered browser can allow read-only access without a code. Ticking any Change or Delete box asks for one.
+
+- If every assistant your plan allows is already connected, the page says so. Remove one on Other apps first.
+
+An assistant can never read your Google sign-in, two-step codes, keys, payments, your own AI key, or anyone else's plans.
+
+## What an assistant can do
+
+Its tools follow your ticks, one set per part:
+
+Tool What it does list_places , list_routes , list_stops , list_trip_requests Up to 50 records a call, with a cursor for the next page. Stops and trip requests filter by plan_id.eq , route plans by status.eq get_… One record by its id create_… , update_… Make or change a record, held to the same trip rules as the API prepare_delete_… Asks you to delete a record. Nothing goes until you confirm list_households , list_household_memberships , list_plan , list_usage and their get_… Read only. There are no tools that change them
+
+So "add these six drops to the end of Tuesday's run", "mark stop 4 as failed" or "how many route requests have I made today?" all work, within what you ticked. Every call counts toward your plan's requests a day, together with your keys.
+
+## Deletes wait for your yes
+
+When an assistant deletes a place, a route plan, a stop or a trip stop request, it only prepares the delete. It gets back a link of the form https://waylock.aoneahsan.com/developers/confirm/<id> and passes it to you.
+
+- Open the link while signed in to Waylock.
+
+- Check What it asked to delete .
+
+- Choose Delete it , or Keep it .
+
+The request ends 10 minutes after it was made. If you do nothing, nothing is deleted; ask again from the assistant if you still want it gone. Requests still waiting are listed under Waiting for your yes on Other apps, so you can open one later in those 10 minutes.
+
+## Renaming or disconnecting
+
+Every assistant you allowed is under Connected on Other apps, with when it was connected and last used.
+
+- Rename gives it a name of 1 to 60 characters on that list.
+
+- Remove , then press again, disconnects it. It can't reach your account any more, even mid-conversation.
+
+Removing it on the website removes it in the Android app too, and the other way round.
+
+---
+
+# Developer changelog
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/changelog/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Changes to what outside apps can reach in Waylock, newest first. The OpenAPI document always describes the API as it runs now.
+
+## 21 November 2026
+
+The first version, v1 , went live.
+
+- API at https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1 : saved places, route plans, stops and trip stop requests to read, change and delete; Family and Plan and usage to read. The API
+
+- Access keys ( wl_pat_… ) with Read, Change and Delete ticks per part. A key that can change things always has an end date. Access keys
+
+- MCP at https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp for Claude, ChatGPT, Claude Code and Cursor. An assistant's delete waits for your yes for 10 minutes. Assistants
+
+- Webhooks for 14 events plus webhook.test , signed the Standard Webhooks way. Webhooks
+
+- Two-step sign-in on the website and the Android app, with ten recovery codes and an opt-in seven-day remembered browser or phone. Two-step sign-in
+
+- No calendar feed: route plans carry no date.
+
+---
+
+# Two-step sign-in
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/two-step-sign-in/
+
+By the Waylock team · Last updated: 21 December 2026
+
+After Google, Waylock asks for a six-digit code from an app on your phone, so someone with your Google password still can't open your routes. It's optional for everyone and free on every plan. It lives on the website under Account → Two-step sign-in , and in the Android app under Settings → Two-step sign-in . Turning it on in one turns it on for both.
+
+## Setting it up
+
+Any authenticator app works: Google Authenticator, Microsoft Authenticator, 1Password, Aegis.
+
+- Choose Set up two-step .
+
+- Add Waylock to your authenticator: scan the square, or type the key if you can't scan. On the phone that runs Waylock, Open in an authenticator app hands the key over directly.
+
+- Type the code it shows, then choose Turn on two-step .
+
+- Keep your ten recovery codes. Copy all ten or download them as a text file, then choose I've kept them .
+
+Each recovery code works once, if your phone is lost or wiped. This is the only time Waylock shows them, so keep them somewhere that isn't your phone.
+
+## Signing in
+
+Sign in with Google as before. Waylock then asks for the code from your authenticator app. Codes change every 30 seconds; type the one showing now. After too many wrong codes, Waylock asks you to wait and says until when.
+
+## Remembering a browser or phone for seven days
+
+Under the code box, Remember this browser for seven days on the website, or Remember this phone for seven days in the app, is unticked. Tick it and that browser or phone skips the code for seven days, then asks again. Visiting doesn't stretch the seven days. Leave it unticked on a shared or borrowed computer or phone.
+
+A remembered browser or phone never skips:
+
+- Google itself.
+
+- Showing a saved key or webhook signing secret again. That always asks for a fresh code.
+
+- Allowing an assistant to change or delete anything.
+
+- Admin, for Waylock staff.
+
+On the website, the browser is remembered by a cookie only Waylock's server can read. On Android, the phone keeps it in its keystore. Both are listed on Two-step sign-in under Remembered browsers and Remembered devices , where Forget or Forget all makes them ask for a code next time. Signing out forgets that browser or phone too.
+
+Recent sign-ins lists where your account is signed in, and Sign out everywhere else signs out every other browser and device. The one you're using stays signed in.
+
+## Recovery codes
+
+A recovery code is ten characters with a dash, like abcde-23456 . On the code screen, choose Use a recovery code instead and type one. It signs you in once and is then used up. We email you when one is used, and Two-step sign-in shows how many of the ten are left.
+
+Two-step stays on after a recovery code. To make a new set, choose Make new recovery codes ; it needs a sign-in from the last ten minutes and a code, and the old set stops working the moment the new one is made.
+
+## If you lose your phone
+
+- Sign in with Google, then use a recovery code.
+
+- On Two-step sign-in, choose Moved to a new phone within ten minutes.
+
+- Add Waylock to the authenticator on the new phone and type the code it shows.
+
+The old phone's authenticator stops working for Waylock. If the old phone still works, you can type a code from it instead of a recovery code.
+
+## If you lose your phone and your recovery codes
+
+Write to support at aoneahsan@gmail.com .
+
+What support can do: once support has checked it is you, a Waylock admin turns two-step off for your account. You then sign in with Google alone until you set it up again, and we email you that it happened. Every reset is audited with its reason.
+
+What support can't do: see or send your recovery codes, read your keys or signing secrets, set two-step up for you, or switch it off for someone without checking who they are.
+
+## Turning it off
+
+Choose Turn off two-step and type a code. Your remembered browsers and devices are forgotten too.
+
+Staff accounts keep two-step on; if a staff member's phone is gone, a more senior admin resets it from Admin. Admin asks for a fresh code at every staff sign-in, even on a remembered browser.
+
+---
+
+# Webhooks
+
+Source: https://waylock-docs.aoneahsan.com/guide/developers/webhooks/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Waylock sends a signed message to your address when something happens, like a stop marked delivered. Your system checks the signature, then fetches what it needs with an access key . You add addresses on Other apps , under Webhooks .
+
+## Adding an address
+
+- Choose Add an address .
+
+- Enter a full https:// address on port 443 or 8443, with no username or password in it, such as https://hooks.your-depot.co.uk/waylock .
+
+- Add a note if you like, and under Send when , choose at least one event.
+
+- Leave Include what was written off unless your system needs the few values it adds (see below ).
+
+- Copy the signing secret. It starts with whsec_ , and like a key it shows again only within ten minutes of signing in.
+
+Waylock only sends to public addresses. An address inside a private network, on Waylock's own domains or on Supabase is refused.
+
+## What a message looks like
+
+Each message is a POST with a JSON body:
+
+```
+POST /waylock HTTP/1.1
+
+Host: hooks.your-depot.co.uk
+
+Content-Type: application/json
+
+User-Agent: Waylock-Webhooks/1.0
+
+webhook-id: msg_5f0c9e2a7d4b4c1e9a3f6b8d2e1c0a97
+
+webhook-timestamp: 1795262340
+
+webhook-signature: v1,8tC2E4IKZaHvrmiNT9dVPWEs66ahjoxXaNmcQiUv9nk=
+
+{"type":"stop.delivered","timestamp":"2026-11-21T11:59:00.412Z","data":{"id":"0b9d4f6e-3c2a-4e71-8f5d-9a1b2c3d4e5f","kind":"stop","occurred_at":"2026-11-21T11:59:00.412Z"}}
+```
+
+data carries the record's id , its kind and occurred_at . Nothing else, unless you tick Include what was written . Coordinates never travel in a message, with or without that box.
+
+webhook-id stays the same on every retry and when you choose Send again , so your system can ignore a copy it already has.
+
+## Events
+
+Event Sent when data.kind data.id is place.saved A place is saved place the place place.updated A saved place changes place the place place.removed A saved place is deleted place the place route.planned A route plan is made route the plan route.started A plan is started ( status becomes active ) route the plan route.updated Anything else on a plan changes, including archiving it route the plan route.finished A plan is finished ( status becomes completed ) route the plan route.deleted A plan is deleted route the plan stop.delivered A pending stop is marked delivered stop the stop stop.failed A pending stop is marked failed stop the stop stop.skipped A pending stop is skipped stop the stop household.member_joined Someone joins your household, or you join one household the household household.member_left Someone leaves your household, or you leave one household the household plan.changed Your plan changes plan the plan record webhook.test You choose Send a test
+
+Events fire for changes made anywhere: in the app, on the website, by a key or by an assistant. A household event goes to the household's owner and to the person it is about, and never says who joined or left.
+
+A thin message, as every event sends by default:
+
+```
+{"type":"route.started","timestamp":"2026-11-21T06:52:17.204Z","data":{"id":"6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24","kind":"route","occurred_at":"2026-11-21T06:52:17.204Z"}}
+```
+
+```
+{"type":"household.member_joined","timestamp":"2026-11-21T18:03:41.930Z","data":{"id":"e71a4c9b-0d2f-4b86-a3e5-9c1d7f2b6a04","kind":"household","occurred_at":"2026-11-21T18:03:41.930Z"}}
+```
+
+```
+{"type":"plan.changed","timestamp":"2026-11-21T09:15:02.118Z","data":{"id":"3b8e1f5a-6c2d-4a97-b0e4-d5f9a2c7e183","kind":"plan","occurred_at":"2026-11-21T09:15:02.118Z"}}
+```
+
+The test message:
+
+```
+{"type":"webhook.test","timestamp":"2026-11-21T10:30:00.000Z","data":{"message":"Test event"}}
+```
+
+### Include what was written
+
+With the box ticked for an address, its messages add a few values:
+
+Part Added Places label Route plans route_kind ( simple , delivery or trip ) and status Stops plan_id , seq and status Households, plan Nothing
+
+```
+{"type":"stop.failed","timestamp":"2026-11-21T12:41:09.655Z","data":{"id":"c3e8b1a0-7d2f-4a59-8b6e-0f1d9c2a4e37","kind":"stop","occurred_at":"2026-11-21T12:41:09.655Z","plan_id":"6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24","seq":4,"status":"failed"}}
+```
+
+```
+{"type":"place.saved","timestamp":"2026-11-21T08:02:33.071Z","data":{"id":"9e2b6d41-0c7a-4f38-b5e1-3a8d2f6c9b70","kind":"place","occurred_at":"2026-11-21T08:02:33.071Z","label":"Depot gate B"}}
+```
+
+Never coordinates, Google place IDs, start or end points, a stop's held positions, parcel notes or photos, an email, or another person's name. For anything more, fetch the record with a key.
+
+## Checking the signature
+
+Waylock signs every message the Standard Webhooks way. The signed text is webhook-id , a dot, webhook-timestamp , a dot, and the raw body, exactly as received. The signature is HMAC-SHA256 of that text, keyed with the base64-decoded part of your secret after whsec_ , then base64-encoded and prefixed v1, . webhook-signature can hold more than one, separated by spaces, while a secret is being replaced; accept the message if any one matches.
+
+Check the raw body, never JSON you parsed and wrote out again, and refuse a timestamp more than five minutes from now.
+
+### Node
+
+```
+import {createHmac, timingSafeEqual} from 'node:crypto';
+
+/** True when a Waylock delivery is genuine and recent. `rawBody` is the exact text received. */
+
+export function verifyWaylock(rawBody, headers, secret, now = Math.floor(Date.now() / 1000)) {
+
+const id = headers['webhook-id'];
+
+const timestamp = headers['webhook-timestamp'];
+
+const signatures = headers['webhook-signature'];
+
+if (!id || !timestamp || !signatures) return false;
+
+if (Math.abs(now - Number(timestamp)) > 300) return false;
+
+const key = Buffer.from(secret.replace(/^whsec_/, ''), 'base64');
+
+const expected = createHmac('sha256', key).update(`${id}.${timestamp}.${rawBody}`).digest();
+
+return signatures.split(' ').some(part => {
+
+const [version, value] = part.split(',');
+
+if (version !== 'v1' || !value) return false;
+
+const given = Buffer.from(value, 'base64');
+
+return given.length === expected.length && timingSafeEqual(given, expected);
+
+});
+
+}
+```
+
+### Python
+
+```
+import base64, hashlib, hmac, time
+
+def verify_waylock(raw_body: bytes, headers, secret: str, now=None) -> bool:
+
+"""True when a Waylock delivery is genuine and recent. raw_body is the exact bytes received."""
+
+msg_id = headers.get("webhook-id")
+
+timestamp = headers.get("webhook-timestamp")
+
+signatures = headers.get("webhook-signature")
+
+if not msg_id or not timestamp or not signatures:
+
+return False
+
+now = int(time.time()) if now is None else now
+
+if abs(now - int(timestamp)) > 300:
+
+return False
+
+key = base64.b64decode(secret.removeprefix("whsec_"))
+
+signed = f"{msg_id}.{timestamp}.".encode() + raw_body
+
+expected = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
+
+for part in signatures.split(" "):
+
+version, _, value = part.partition(",")
+
+if version == "v1" and hmac.compare_digest(value, expected):
+
+return True
+
+return False
+```
+
+### A message to test against
+
+Both functions above return true for the message shown earlier , with now set to 1795262340 , and this sample secret:
+
+```
+whsec_d2F5bG9jay1kb2NzLXNhbXBsZS1zaWduaW5nLXNlY3JldC0zMmIh
+```
+
+It signs nothing real. Change one character of the body and both return false.
+
+## Answering and retries
+
+Answer with any 2xx within 10 seconds. Anything else, or no answer, is a failed try. Waylock tries again after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours: eight tries in all, over a little more than 27 hours. Answer 410 Gone and Waylock turns the address off at once.
+
+An address that keeps failing for five days is turned off by Waylock. Its row says Turned off by Waylock ; fix the address, then choose Turn back on .
+
+The Delivery log on each address shows every message, the answer and the try number, with the time of the next try. Send again resends one with the same webhook-id .
+
+## Replacing the secret
+
+Choose Replace secret . For the next 24 hours each message carries two signatures, one from each secret, so your system can switch over without dropping a message. After that, only the new secret signs.
+
+## Pausing or removing an address
+
+- Pause stops it. Nothing is sent and nothing is queued while it's paused. Turn back on sends new events from then on.
+
+- Remove , then press again, deletes the address. Nothing more is sent to it.
+
+Free holds 3 webhook addresses at once, Pro 20 and Family 40.
+
+---
+
+# Is Waylock available yet?
+
+Source: https://waylock-docs.aoneahsan.com/guide/release-status/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Waylock is in internal testing. Public installation is not available yet. Invited testers install through Google Play using the private opt-in link. This page will link to Google Play when open testing or production begins. Plans are bought on the website through Polar, not in the app.
+
+The current Android build identifies itself as version 1.2.0 (code 2), but its route controls still need device checks before these guides can give steps, and Play submission remains open. These guides describe intended controls, not instructions proven on a device.
+
+## Where can I check again?
+
+Revisit this page for a dated update. For an ordinary product question, email the Waylock team . We will update the page after checking the public listing and released app.
+
+---
+
+# How are Waylock routes meant to work?
+
+Source: https://waylock-docs.aoneahsan.com/guide/route-controls/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Waylock is intended to let you hold a delivery stop in place, choose a range for a trip stop and decide what to do after a wrong turn. Device proof is still missing. Before treating these as available steps, check the release status .
+
+## How would I keep a delivery stop in position?
+
+A stop lock is intended to keep one chosen delivery stop in place while the planner reorders other stops around it, subject to the limits you set. Review the estimated order while stopped, before you set off. Times are estimates.
+
+## How would I choose a stop within a distance range?
+
+The Trip planner is intended to find a matching stop within a range measured along the route from the origin or a previous stop. Check the proposed place and route before guidance. A search can find no match.
+
+## What would happen after a wrong turn?
+
+Your chosen route is designed to stay visible as an overlay while the Google Navigation SDK may reroute its own guidance, so you can compare a way back with a new route. Stop before choosing. The exact recovery steps for a failed route calculation still need a device test.
+
+## What steps and recovery can this guide give?
+
+None yet. The device test must show the actual stop-lock, Trip planner and route-choice controls before the guide can name steps a driver can follow. It must also show what remains safe after a failed route calculation and how the driver recovers. Until then, check the release status .
+
+---
+
+# Running Waylock under your own brand
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/
+
+By the Waylock team · Last updated: 21 December 2026
+
+A white-label licence puts the Waylock Android app in your drivers' hands under your company's name, logo and colours. The Waylock team builds your copy, runs the services behind it and keeps it updated. You run the deliveries.
+
+It suits a courier firm, a dispatch office or a field team that wants stop locks, distance ranges and a locked route without building a maps app first.
+
+## Two ways to buy
+
+- Licence. We host and update your branded copy. The source code stays with us, and other firms can license Waylock too until someone buys it outright.
+
+- Buyout. You receive the source code and Waylock comes off sale to everyone else. You then pay us a 7% royalty on the gross revenue Waylock earns, for as long as it earns ( how the royalty works ).
+
+The licence price page and the buyout page show the current amounts, read from our licensing service. This guide does not repeat them, so it never shows an old number.
+
+## Where to go next
+
+- What is delivered
+
+- From payment to launch
+
+- Updates and renewals
+
+- Checking a licence
+
+- Questions buyers ask
+
+Waylock is in Google Play internal testing and is not public yet. A licensed copy is published under the buyer's own developer account.
+
+---
+
+# What is delivered with a Waylock licence
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/delivery/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Waylock sells one platform group: the mobile app. A licence for it covers four things.
+
+- Your Android build. Your app name, icon and colours, built from the current Waylock release and published under your own Google Play developer account.
+
+- The services behind it. Sign-in, saved stops and routes, and the map and route requests the app makes, set up for your deployment.
+
+- Your domain. The account, plans and account-deletion pages your drivers open from the app, served on the domain you name.
+
+- Updates. New Waylock releases applied to your build for the months included with the licence, then renewals if you want them.
+
+## What about iOS?
+
+Waylock is a native Android app. An iOS app would be a separate build, delivered on request once you provide or fund an Apple developer account. No iOS version exists today.
+
+## What is not included
+
+The source code comes only with a buyout . Changes made only for your drivers are custom work , quoted separately. Accounts you choose to pay for, such as your domain, your store account and paid services, stay yours.
+
+---
+
+# Questions buyers ask about a Waylock licence
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/faq/
+
+By the Waylock team · Last updated: 21 December 2026
+
+## Do I get the source code with a licence?
+
+No. A licence covers your built app and the services we run for it. The code changes hands only with a buyout.
+
+## Can another firm license Waylock as well?
+
+Yes, until somebody buys it outright. A buyout ends sales to anyone else, and the buyer pays us a 7% royalty on the gross revenue Waylock earns; licences sold before it keep their terms.
+
+## Who publishes the app on Google Play?
+
+You do, under your own developer account. We prepare the build and the listing with you.
+
+## Is there an iOS app?
+
+Not today. Waylock is built for Android. An iOS build is delivered on request when you provide or fund an Apple developer account.
+
+## What does a buyout hand over?
+
+The Android app repository, with the Supabase migrations and server functions it runs on, the website repository and the guides repository, plus six months of updates. Google Maps Platform, Google Play, Supabase and payment accounts are opened in your name.
+
+The buyout agreement carries a royalty: you pay us 7% of the gross revenue Waylock earns, not counting sales tax or VAT collected. It is paid each quarter with a revenue statement, for as long as Waylock earns revenue, and it is still owed after you sell Waylock on. The licence terms set it out.
+
+## Can you change Waylock just for my drivers?
+
+Yes, as separate paid work. Describe it on the custom work page and we reply with questions or a written quote.
+
+## Where are the terms?
+
+The licence terms explain the licence in plain words. The Terms of Service are the binding version and cover payments.
+
+---
+
+# From payment to launch
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/setup/
+
+By the Waylock team · Last updated: 21 December 2026
+
+You pay by bank transfer to our Wise account from the payment page, and send us the transfer reference. Access starts when we have confirmed the transfer, not when you return to the website from the payment page. The licence email carries your key and certificate.
+
+## The order of work
+
+- Branding. We agree your app name, icon, colours and the domain for your drivers' pages by email.
+
+- Your build. We prepare the Android build and the store listing with you.
+
+- Your Play listing. You publish the app under your Google Play developer account. Google reviews it on its own schedule.
+
+- Deployment. We deploy the services and pages on your domain, with your licence file at /.well-known/waylock-white-label-license.json .
+
+No launch date is promised here: Play review and your own decisions set the pace. Ask on the custom work page if you need a date agreed in writing.
+
+---
+
+# Updates and renewals for a Waylock licence
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/updates/
+
+By the Waylock team · Last updated: 21 December 2026
+
+An update is a new Waylock release applied to your build: fixes, route-control changes and support for newer Android versions.
+
+A licence or a buyout includes six months of updates from the day you pay. A renewal of 3, 6 or 12 months extends them. It counts from the later of today and your current end date, so renewing early loses nothing.
+
+Without a renewal, your app keeps running on its last version.
+
+Renew on the updates page with your licence key and the email on the licence. That page shows each renewal's current price.
+
+---
+
+# Checking a Waylock licence
+
+Source: https://waylock-docs.aoneahsan.com/guide/white-label/verify/
+
+By the Waylock team · Last updated: 21 December 2026
+
+Every licensed copy carries a licence key, which starts with WAYLOCK- , and serves a licence file at /.well-known/waylock-white-label-license.json . Verification is run by our licensing service.
+
+## By key
+
+Enter the key on Verify a licence . The answer is one of: valid, paid but not yet deployed, revoked, no licence with this key, or not a Waylock key. A valid licence shows the company it is licensed to, its domains, the issue date and the date its updates run until. It never shows an email or a price.
+
+## By domain
+
+Choose Domain on the same page and enter the address without https:// . Our licensing service fetches that domain's licence file and checks the key it names. It reports whether the domain holds a valid licence, names a different domain, has no file, or could not be reached.
+
+## In the app
+
+A licensed copy checks its own key once each time it starts. If the licence is revoked or does not cover the address it runs on, the app shows a notice and pauses. Nothing saved is deleted. A network failure never pauses the app; it checks again on the next start.
