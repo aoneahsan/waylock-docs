@@ -25,7 +25,7 @@ function folderRoutes(outDir: string, folder: string): Route[] {
 /** Every indexable page, in the one URL form GitHub Pages serves without a hop: `/x/` from `x/index.html`. */
 function listRoutes(outDir: string): Route[] {
   const page = (path: string): Route => ({path, file: path === '/' ? 'index.html' : `${path.slice(1)}index.html`});
-  const routes: Route[] = ['/', '/guide/release-status/', '/guide/route-controls/', '/guide/account-and-data/', '/sitemap/', '/feed/', '/apps/', '/ecosystem/'].map(page);
+  const routes: Route[] = ['/', '/guide/release-status/', '/guide/route-controls/', '/guide/account-and-data/', '/sitemap/', '/feed/', '/apps/', '/ecosystem/', '/about-developer/'].map(page);
   for (const section of ['white-label', 'developers', 'compare']) {
     routes.push(page(`/guide/${section}/`), ...folderRoutes(outDir, `guide/${section}`));
   }

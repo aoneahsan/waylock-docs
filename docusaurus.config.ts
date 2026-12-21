@@ -137,6 +137,7 @@ const config: Config = {
           {label: 'Plans and prices', href: 'https://waylock.aoneahsan.com/plans'},
           {label: 'Check availability', href: 'https://waylock.aoneahsan.com/download'},
           {label: 'More from Zaions', to: '/ecosystem/'},
+          {label: 'About the developer', to: '/about-developer/'},
           {label: 'The Waylock project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.waylock'},
           {label: 'Privacy Policy', href: 'https://waylock.aoneahsan.com/privacy'},
           {label: 'Terms of Service', href: 'https://waylock.aoneahsan.com/terms'},
@@ -144,7 +145,8 @@ const config: Config = {
           {label: 'White-label', to: '/guide/white-label'},
         ]},
       ],
-      copyright: 'Waylock guides',
+      // The about-developer credit: the product owns the copyright, the Zaions team built it.
+      copyright: `Waylock — developed with love by the Zaions team · © ${new Date().getUTCFullYear()} Waylock`,
     },
     metadata: [
       {name: 'theme-color', content: '#15392f'},

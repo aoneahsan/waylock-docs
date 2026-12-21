@@ -37,6 +37,9 @@ Waylock is an Android route-planning app. Waylock is in internal testing. Public
 - [Questions buyers ask](https://waylock-docs.aoneahsan.com/guide/white-label/faq/)
 - Prices: [licence price](https://waylock.aoneahsan.com/white-label/pricing), [buyout](https://waylock.aoneahsan.com/white-label/buyout), [verify a licence](https://waylock.aoneahsan.com/verify-license)
 
+## About the developer
+- [About the developer](https://waylock-docs.aoneahsan.com/about-developer/): Ahsan Mahmood started Waylock while planning a road trip; why he built it, each dated step since 13 October 2026, and how it is made.
+
 ## More from Zaions
 - [Products from Zaions](https://waylock-docs.aoneahsan.com/ecosystem/): the other products Ahsan Mahmood builds under Zaions, with links to each one's site and guides.
 

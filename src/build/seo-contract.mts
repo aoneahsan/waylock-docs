@@ -121,6 +121,24 @@ function checkHome(html: string, nodes: Node[]): void {
   for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail('/', `the body does not link the website's ${path}`);
 }
 
+/** /about-developer/: an AboutPage about the publisher, the followed portfolio button, and only real, past dates in order. */
+function checkAbout(html: string, nodes: Node[]): void {
+  const where = '/about-developer/';
+  const page = nodes.find(node => node['@type'] === 'AboutPage');
+  if (!page || (page.mainEntity as {'@id'?: string} | undefined)?.['@id'] !== 'https://aoneahsan.com/#person') fail(where, 'no AboutPage whose mainEntity is the publisher Person');
+  if (!nodes.some(node => node['@type'] === 'BreadcrumbList')) fail(where, 'no BreadcrumbList');
+  const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
+  const button = tags(main, 'a').map(attributes).find(found => found.href === 'https://aoneahsan.com/');
+  if (!button || button.target !== '_blank' || button.rel !== 'noopener') fail(where, 'the portfolio button is not a followed new-tab link to https://aoneahsan.com/');
+  // The app has no public release: no publication date may be claimed anywhere on the page.
+  if (/datePublished/.test(html)) fail(where, 'a datePublished is claimed');
+  const days = tags(main, 'time').map(attributes).map(found => found.datetime ?? '').filter(day => day);
+  const stops = days.slice(1);
+  if (stops.length < 5) fail(where, `only ${stops.length} dated journey stops`);
+  for (const day of days) if (!/^\d{4}-\d{2}-\d{2}$/.test(day) || new Date(`${day}T00:00:00Z`) > new Date()) fail(where, `date ${day} is malformed or in the future`);
+  if ([...stops].sort().join() !== stops.join()) fail(where, 'journey stops are out of date order');
+}
+
 function run(): void {
   if (!existsSync(join(outDir, 'index.html'))) throw new Error(`No build at ${outDir}; run docusaurus build first`);
   const config = readFileSync(join(siteDir, 'docusaurus.config.ts'), 'utf8');
@@ -167,11 +185,13 @@ function run(): void {
     if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
     const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
     // 'raise indexing odds', part 3: the aoneahsan.com project page, followed (the link-law check above refuses nofollow).
-    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/', 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
+    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/', '/about-developer/', 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
       if (!tags(footer, 'a').some(a => attributes(a).href === target)) fail(route, `the footer does not link ${target}`);
     }
+    if (!visibleText(footer).includes('Waylock — developed with love by the Zaions team')) fail(route, 'the footer credit is missing');
     checkLinks(html, route);
     if (route === '/') checkHome(html, nodes);
+    if (route === '/about-developer/') checkAbout(html, nodes);
   }
   for (const loc of listed) if (!canonicals.has(loc)) fail('sitemap.xml', `${loc} is not a built, indexable, self-canonical page`);
   for (const canonical of canonicals) if (!listed.has(canonical)) fail('sitemap.xml', `${canonical} is missing`);
