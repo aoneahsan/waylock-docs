@@ -1,7 +1,7 @@
 ---
 id: changelog
 title: Waylock developer changelog
-description: Dated changes to Waylock's API, MCP address, webhooks and two-step sign-in, newest first.
+description: "Dated changes to Waylock's API, MCP address for assistants, signed webhooks and two-step sign-in, newest first, so you can see what moved and when."
 sidebar_label: Changelog
 sidebar_position: 7
 slug: /developers/changelog

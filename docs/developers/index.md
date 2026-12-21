@@ -1,7 +1,7 @@
 ---
 id: index
 title: Waylock for developers
-description: What a script, an assistant such as Claude or ChatGPT, or your own server can reach in your Waylock account, the three addresses they use, and what each plan allows.
+description: "What a script, an assistant such as Claude or ChatGPT, or your own server can reach in your Waylock account, the three ways in and what each one allows."
 sidebar_label: Overview
 sidebar_position: 1
 slug: /developers

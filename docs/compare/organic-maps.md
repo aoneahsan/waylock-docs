@@ -1,7 +1,7 @@
 ---
 id: organic-maps
 title: Moving from Organic Maps to Waylock
-description: How Organic Maps and Waylock differ, and where to start in Waylock if you use Organic Maps today.
+description: "Moving from Organic Maps? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Organic Maps
 sidebar_position: 19
 slug: /compare/organic-maps

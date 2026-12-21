@@ -1,7 +1,7 @@
 ---
 id: routific
 title: Moving from Routific to Waylock
-description: How Routific and Waylock differ, and where to start in Waylock if you use Routific today.
+description: "Moving from Routific? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Routific
 sidebar_position: 5
 slug: /compare/routific

@@ -1,7 +1,7 @@
 ---
 id: roadwarrior
 title: Moving from RoadWarrior to Waylock
-description: How RoadWarrior and Waylock differ, and where to start in Waylock if you use RoadWarrior today.
+description: "Moving from RoadWarrior? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: RoadWarrior
 sidebar_position: 3
 slug: /compare/roadwarrior

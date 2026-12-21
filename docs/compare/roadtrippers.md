@@ -1,7 +1,7 @@
 ---
 id: roadtrippers
 title: Moving from Roadtrippers to Waylock
-description: How Roadtrippers and Waylock differ, and where to start in Waylock if you use Roadtrippers today.
+description: "Moving from Roadtrippers? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Roadtrippers
 sidebar_position: 12
 slug: /compare/roadtrippers

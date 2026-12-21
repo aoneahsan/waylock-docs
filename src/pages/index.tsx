@@ -6,6 +6,8 @@ import {GuideByline} from '../components/ReleaseFacts';
 import Head from '@docusaurus/Head';
 import {PRIMARY_PLATFORM} from '@site/src/data/platforms';
 import {homeCopy, homeIntro, homeQuestions, popularGuides, startSteps, type HomeLink} from '../content/home';
+import {homeDefinition} from '../content/home-guide';
+import {HomeGettingStarted, HomeReference} from '../components/HomeGuide';
 
 const site = 'https://waylock-docs.aoneahsan.com';
 
@@ -46,7 +48,7 @@ const guideCards = [
 
 export default function Home(): React.JSX.Element {
   return (
-    <Layout title={translate({id: 'home.meta.title', message: 'Know the route before you go'})} description={translate({id: 'home.meta.description', message: 'Waylock guides explain planned route controls and the current Android release status.'})}>
+    <Layout title={translate({id: 'home.meta.title', message: 'Know the route before you go'})} description={translate({id: 'home.meta.description', message: 'Waylock guides for Android testers: set up, plan a first delivery run and a road trip, learn the terms, fix sign-in and map errors, and check the release.'})}>
       <Head><script type="application/ld+json">{JSON.stringify(homeJsonLd)}</script></Head>
       <div className="guide-shell">
         <aside className="guide-home-sidebar" aria-label={translate({id: 'home.navigation.label', message: 'Guide navigation'})}>
@@ -58,6 +60,10 @@ export default function Home(): React.JSX.Element {
             <a href="#route-controls"><Translate id="home.nav.routeControls">Route controls</Translate></a>
             <a href="#popular"><Translate id="home.nav.popular">Popular guides</Translate></a>
             <a href="#account"><Translate id="home.nav.account">Account and data</Translate></a>
+            <a href="#setup"><Translate id="home.nav.setup">Setup</Translate></a>
+            <a href="#first-delivery"><Translate id="home.nav.firstTask">First delivery run</Translate></a>
+            <a href="#troubleshooting"><Translate id="home.nav.troubleshooting">Troubleshooting</Translate></a>
+            <a href="#glossary"><Translate id="home.nav.glossary">Glossary</Translate></a>
             <a href="#questions"><Translate id="home.nav.questions">Questions</Translate></a>
             <a href="#help"><Translate id="home.nav.help">Get help</Translate></a>
           </nav>
@@ -71,6 +77,7 @@ export default function Home(): React.JSX.Element {
                 <p className="eyebrow"><Translate id="home.fieldGuide">The Waylock field guide</Translate></p>
                 <h1><Translate id="home.heading">Know the route before you go</Translate></h1>
                 <GuideByline path="/"/>
+                <p className="lead">{homeDefinition}</p>
                 <p className="lead"><Translate id="home.intro">You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands.</Translate></p>
                 <p className="lead"><Translate id="home.getWaylock">Get Waylock:</Translate> <a href={PRIMARY_PLATFORM.href}>{PRIMARY_PLATFORM.name}</a> · <Link to="/apps"><Translate id="home.allApps">All apps</Translate></Link></p>
                 <a className="text-link" href="#availability"><Translate id="home.checkStatus">Check release status</Translate><span aria-hidden="true">↗</span></a>
@@ -100,6 +107,8 @@ export default function Home(): React.JSX.Element {
             <ul id="popular-guides">{popularGuides.map(guide => <li key={guide.href}><GuideLink link={guide}/><span>{guide.text}</span></li>)}</ul>
           </section>
           <section id="account" className="account-group"><div><span className="group-index"><Translate id="home.accountIndex">04 / Account</Translate></span><h2><Translate id="home.accountHeading">Where are account and data details?</Translate></h2><p><Translate id="home.accountDetail" values={{accountData: <Link to="/guide/account-and-data"><Translate id="home.accountGuide">Account and data</Translate></Link>, privacy: <a href="https://waylock.aoneahsan.com/privacy"><Translate id="home.accountPrivacy">Privacy Policy</Translate></a>, terms: <a href="https://waylock.aoneahsan.com/terms"><Translate id="home.accountTerms">Terms of Service</Translate></a>, deletion: <a href="https://waylock.aoneahsan.com/delete-account"><Translate id="home.accountDeletion">account deletion page</Translate></a>, plans: <a href="https://waylock.aoneahsan.com/plans"><Translate id="home.accountPlans">website</Translate></a>}}>{"{accountData} links to Waylock's {privacy}, {terms} and {deletion}. The deletion flow requires you to sign in and confirm with Google again, whether you use the website after uninstalling or the Android app. A requested deletion waits 7 days, and you can cancel it during that wait. Both paths still need live verification. Plans are bought on the {plans} through Polar, not in the app."}</Translate></p></div><div className="account-links"><a href="https://waylock.aoneahsan.com/privacy"><Translate id="home.privacy">Privacy Policy</Translate> <span>↗</span></a><a href="https://waylock.aoneahsan.com/terms"><Translate id="home.terms">Terms of Service</Translate> <span>↗</span></a><a href="https://waylock.aoneahsan.com/delete-account"><Translate id="home.deletion">Account deletion</Translate> <span>↗</span></a></div></section>
+          <HomeGettingStarted/>
+          <HomeReference/>
           <section id="questions" className="guide-questions">
             <h2>{homeCopy.questionsHeading}</h2>
             <dl>{homeQuestions.map(item => <div key={item.q}><dt>{item.q}</dt><dd>{item.a}</dd></div>)}</dl>

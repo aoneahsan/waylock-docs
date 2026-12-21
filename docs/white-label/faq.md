@@ -1,7 +1,7 @@
 ---
 id: faq
-title: Questions buyers ask about a Waylock licence
-description: Source code, other licensees, Google Play publishing, iOS, custom work and what happens after a Waylock buyout.
+title: "Buyer questions about a Waylock licence"
+description: "Source code, other licensees, Google Play publishing, iOS, custom work and what happens after a buyout: the questions buyers ask about a Waylock licence."
 sidebar_label: Questions buyers ask
 sidebar_position: 6
 slug: /white-label/faq

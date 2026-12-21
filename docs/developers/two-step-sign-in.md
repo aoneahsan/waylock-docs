@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: Two-step sign-in for Waylock
-description: Turn on two-step sign-in on the Waylock website or Android app, keep your ten recovery codes, remember a browser or phone for seven days, and what to do if you lose your phone.
+description: "Turn on two-step sign-in for Waylock on the website or in the app, keep your recovery codes, remember a device for seven days, and recover a lost phone."
 sidebar_label: Two-step sign-in
 sidebar_position: 6
 slug: /developers/two-step-sign-in

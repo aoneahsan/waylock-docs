@@ -1,7 +1,7 @@
 ---
 id: sygic
 title: Moving from Sygic GPS Navigation to Waylock
-description: How Sygic GPS Navigation and Waylock differ, and where to start in Waylock if you use Sygic GPS Navigation today.
+description: "Moving from Sygic GPS Navigation? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Sygic GPS Navigation
 sidebar_position: 16
 slug: /compare/sygic

@@ -1,0 +1,162 @@
+{
+  "id": "waylock",
+  "name": "Waylock",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "Keep the stops you chose",
+  "definition": "Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.",
+  "description": "Waylock for Android holds the delivery stops that cannot move, orders the rest and keeps your chosen route on the map. In internal testing, not yet public.",
+  "primaryKeyword": "android route planner",
+  "secondaryKeywords": [
+    "delivery route planner",
+    "multi-stop route planner",
+    "stop lock",
+    "route planner with fixed stops",
+    "road trip stop by distance"
+  ],
+  "audience": "Couriers, delivery drivers and road-trip drivers on Android who plan several stops and need some of them to stay in a set position.",
+  "category": "TravelApplication",
+  "platforms": [
+    "Android 8.0 or newer"
+  ],
+  "pages": {
+    "pricing": "/plans",
+    "download": "/download",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/#questions"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "A local estimated stop order with held stops, opened in Google Maps."
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "For one driver: trip planning, a locked route and off-route choices."
+    },
+    {
+      "name": "Pro, yearly",
+      "price": 99.9,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "Pro, billed once a year."
+    },
+    {
+      "name": "Family",
+      "price": 26.97,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "Pro for three or more people in one household at $8.99 a seat. Not on sale yet."
+    }
+  ],
+  "releaseDate": "",
+  "version": "",
+  "themeColor": "#173c32",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://orcid.org/0009-0006-2311-8687"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/assets/pwa/pwa-512.png",
+    "og": "/assets/waylock-og.png",
+    "screenshots": [
+      "/assets/screenshots/02-home-deliver.png",
+      "/assets/screenshots/03-hold-stop.png",
+      "/assets/screenshots/04-change-stop.png",
+      "/assets/screenshots/05-search-place.png",
+      "/assets/screenshots/06-saved-places.png"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "Spoke Route Planner",
+      "comparePath": "/compare/spoke",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "RoadWarrior",
+      "comparePath": "/compare/roadwarrior",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Google Maps",
+      "comparePath": "/compare/google-maps",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Pro $9.99 a month or $99.90 a year; Family from $26.97 a month, not on sale yet",
+      "source": "/plans",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Platform",
+      "value": "Android 8.0 or newer; no iPhone version",
+      "source": "/#questions",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Release",
+      "value": "Play internal testing by invitation; no public install yet",
+      "source": "/download",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Publisher",
+      "value": "Ahsan Mahmood, trading as CanyonDigital",
+      "source": "/privacy",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/account",
+    "/checkout",
+    "/auth",
+    "/oauth",
+    "/developers",
+    "/admin",
+    "/white-label/thank-you",
+    "/family-invitation",
+    "/referral"
+  ],
+  "locales": [
+    "en-GB"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://waylock.aoneahsan.com",
+      "indexNowKey": "80d2753622f52defd5c4c8e39acfbf14",
+      "touchIcon": "/assets/pwa/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://waylock-docs.aoneahsan.com",
+      "indexNowKey": "80d2753622f52defd5c4c8e39acfbf14",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

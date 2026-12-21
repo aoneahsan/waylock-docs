@@ -1,7 +1,7 @@
 ---
 id: release-status
 title: Is Waylock available yet?
-description: Current Android release status and the checks still required before Waylock appears on Google Play.
+description: "Where the Waylock Android release stands: internal testing by invitation, the device checks still open, and what has to happen before a Google Play listing."
 sidebar_label: Release status
 sidebar_position: 1
 slug: /release-status

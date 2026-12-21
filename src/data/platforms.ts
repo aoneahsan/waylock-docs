@@ -25,7 +25,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get Waylock',
-  description: 'Every place Waylock is released: the website and these guides.',
+  metaTitle: 'Get Waylock: the website and these guides',
+  description: 'Every place Waylock is released today: the website and these guides. The Android app is in Google Play internal testing, so it is not listed here yet.',
   lead: 'Waylock for Android is in internal testing, so it is not listed here yet. Read about it on the website, and keep these guides a tab away.',
 } as const;
 

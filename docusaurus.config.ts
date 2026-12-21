@@ -100,7 +100,7 @@ const config: Config = {
     colorMode: {defaultMode: 'light', disableSwitch: false, respectPrefersColorScheme: false},
     navbar: {
       title: 'WAYLOCK · GUIDES',
-      logo: {alt: 'Waylock', src: 'img/favicon.svg'},
+      logo: {alt: 'Waylock', src: 'img/favicon.svg', width: 32, height: 32},
       items: [
         {to: '/guide/release-status', label: 'Release status', position: 'left'},
         {to: '/guide/route-controls', label: 'Route controls', position: 'left'},

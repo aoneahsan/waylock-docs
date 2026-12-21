@@ -1,7 +1,7 @@
 ---
 id: google-maps
 title: Moving from Google Maps to Waylock
-description: How Google Maps and Waylock differ, and where to start in Waylock if you use Google Maps today.
+description: "Moving from Google Maps? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Google Maps
 sidebar_position: 21
 slug: /compare/google-maps

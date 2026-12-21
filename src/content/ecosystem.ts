@@ -47,6 +47,6 @@ export const ecosystemCopy = {
   intro: translate({id: 'ecosystem.intro', message: 'Waylock is one of the products Ahsan Mahmood builds under Zaions. Each of these has its own guides too.'}),
   all: translate({id: 'ecosystem.all', message: 'See all products from Zaions'}),
   pageTitle: translate({id: 'ecosystem.page.title', message: 'Products from Zaions'}),
-  pageDescription: translate({id: 'ecosystem.page.description', message: 'The other products Ahsan Mahmood builds under Zaions, with a line on what each one\'s guides cover and links to its site and guides.'}),
+  pageDescription: translate({id: 'ecosystem.page.description', message: 'The other products Ahsan Mahmood builds under the Zaions name, with a line on what each one\'s guides cover and followed links to its own site and guides.'}),
   pageLead: translate({id: 'ecosystem.page.lead', message: 'Waylock is one of {count} products Ahsan Mahmood builds and runs under Zaions. Each card links to the product\'s own site and, where it has one, to its guides.'}, {count: String(ecosystemProducts.length + 1)}),
 };

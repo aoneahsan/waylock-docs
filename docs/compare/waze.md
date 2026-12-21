@@ -1,7 +1,7 @@
 ---
 id: waze
 title: Moving from Waze to Waylock
-description: How Waze and Waylock differ, and where to start in Waylock if you use Waze today.
+description: "Moving from Waze? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Waze
 sidebar_position: 17
 slug: /compare/waze

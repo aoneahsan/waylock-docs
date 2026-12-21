@@ -1,7 +1,7 @@
 ---
 id: furkot
 title: Moving from Furkot to Waylock
-description: How Furkot and Waylock differ, and where to start in Waylock if you use Furkot today.
+description: "Moving from Furkot? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Furkot
 sidebar_position: 15
 slug: /compare/furkot

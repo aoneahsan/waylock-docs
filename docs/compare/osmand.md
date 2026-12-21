@@ -1,7 +1,7 @@
 ---
 id: osmand
 title: Moving from OsmAnd to Waylock
-description: How OsmAnd and Waylock differ, and where to start in Waylock if you use OsmAnd today.
+description: "Moving from OsmAnd? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: OsmAnd
 sidebar_position: 18
 slug: /compare/osmand

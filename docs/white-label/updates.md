@@ -1,7 +1,7 @@
 ---
 id: updates
 title: Updates and renewals for a Waylock licence
-description: What counts as a Waylock update, the months included with a licence or buyout, and how a renewal extends them.
+description: "What counts as a Waylock white-label update, how many months come with a licence or a buyout, and how a renewal extends them from the day it is paid."
 sidebar_label: Updates and renewals
 sidebar_position: 4
 slug: /white-label/updates

@@ -1,5 +1,7 @@
 # Waylock guides
 
+> Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.
+
 Waylock is an Android route-planning app. Waylock is in internal testing. Public installation is not available yet. Device checks on the route controls remain open, so these guides describe planned controls rather than steps you can rely on.
 
 

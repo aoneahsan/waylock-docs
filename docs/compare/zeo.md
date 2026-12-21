@@ -1,7 +1,7 @@
 ---
 id: zeo
 title: Moving from Zeo Route Planner to Waylock
-description: How Zeo Route Planner and Waylock differ, and where to start in Waylock if you use Zeo Route Planner today.
+description: "Moving from Zeo Route Planner? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Zeo Route Planner
 sidebar_position: 4
 slug: /compare/zeo

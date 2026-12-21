@@ -1,7 +1,7 @@
 ---
 id: webhooks
 title: Waylock webhooks
-description: Every event Waylock can send with a sample payload, how to check the Standard Webhooks signature in Node and Python, the retry schedule, and how to pause or remove an address.
+description: "Every event Waylock can send, with sample payloads, how to check the Standard Webhooks signature, the retry schedule and how to pause or remove an address."
 sidebar_label: Webhooks
 sidebar_position: 5
 slug: /developers/webhooks

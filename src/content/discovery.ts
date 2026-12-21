@@ -6,7 +6,7 @@ import developersFeedItem from './feed-item-developers-en-GB.json';
 export const discovery = {
   sitemap: {
     title: translate({id: 'discovery.sitemap.title', message: 'Find a Waylock guide'}),
-    description: translate({id: 'discovery.sitemap.description', message: 'Find the release-status, route-control and account guides, the developer and white-label guides, and every comparison.'}),
+    description: translate({id: 'discovery.sitemap.description', message: 'Find any Waylock guide: release status, route controls, account and data, the developer and white-label guides, and all twenty comparison pages.'}),
     intro: translate({id: 'discovery.sitemap.intro', message: 'Start with the guide for your next question. Waylock is in internal testing. Public installation is not available yet. Check release status before relying on any planned route control.'}),
     search: translate({id: 'discovery.sitemap.search', message: 'Search pages'}),
     searchHint: translate({id: 'discovery.sitemap.searchHint', message: 'Route, account or release'}),
@@ -14,7 +14,7 @@ export const discovery = {
   },
   feed: {
     title: translate({id: 'discovery.feed.title', message: 'Guide updates'}),
-    description: translate({id: 'discovery.feed.description', message: "Dated changes to Waylock's public guides and release status."}),
+    description: translate({id: 'discovery.feed.description', message: 'Dated changes to the Waylock guides and release status, newest first, with a link to the guide each one changed. The same items are in the RSS feed.'}),
     introDated: translate({id: 'discovery.feed.introDated', message: 'Dated guide updates appear below, newest first. Open an update\'s guide for where things stand now; each update records the change on its date, and the guide may change later.'}),
     rss: translate({id: 'discovery.feed.rss', message: 'Subscribe to RSS'}),
     category: translate({id: 'discovery.feed.category', message: firstFeedItem.category}),

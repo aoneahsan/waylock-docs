@@ -1,7 +1,7 @@
 ---
 id: upper
 title: Moving from Upper Route Planner to Waylock
-description: How Upper Route Planner and Waylock differ, and where to start in Waylock if you use Upper Route Planner today.
+description: "Moving from Upper Route Planner? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Upper Route Planner
 sidebar_position: 8
 slug: /compare/upper

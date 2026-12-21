@@ -1,7 +1,7 @@
 ---
 id: inroute
 title: Moving from inRoute to Waylock
-description: How inRoute and Waylock differ, and where to start in Waylock if you use inRoute today.
+description: "Moving from inRoute? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: inRoute
 sidebar_position: 13
 slug: /compare/inroute

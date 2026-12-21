@@ -99,13 +99,14 @@ function feedItemXml(item: FeedItem): string {
   return `<item><title>${escapeXml(item.title)}</title><link>${link}</link><guid isPermaLink="true">${link}</guid><pubDate>${new Date(`${item.date}T00:00:00Z`).toUTCString()}</pubDate><category>${escapeXml(item.category)}</category><description>${escapeXml(item.body)}</description></item>`;
 }
 
-/** Writes feed.xml newest first: the developer launch, then the first release-status update once it has a date. */
+/** Writes feed.xml newest first: the guide-home update, the developer launch, then the first release-status update once it has a date. */
 function writeFeed({siteDir, outDir}: SitePaths): void {
   const firstDate = readJson<{firstFeedPublicationDate: string | null}>(join(siteDir, 'src/content/publication.json')).firstFeedPublicationDate;
   const first = readJson<Omit<FeedItem, 'date' | 'path'>>(join(siteDir, 'src/content/feed-item-en-GB.json'));
   const developers = readJson<FeedItem>(join(siteDir, 'src/content/feed-item-developers-en-GB.json'));
-  if (!validDay(firstDate) || !validDay(developers.date)) throw new Error('Invalid or future feed date');
-  const items: FeedItem[] = [developers, ...(firstDate ? [{...first, date: firstDate, path: '/guide/release-status/'}] : [])]
+  const home = readJson<FeedItem>(join(siteDir, 'src/content/feed-item-home-en-GB.json'));
+  if (!validDay(firstDate) || !validDay(developers.date) || !validDay(home.date)) throw new Error('Invalid or future feed date');
+  const items: FeedItem[] = [home, developers, ...(firstDate ? [{...first, date: firstDate, path: '/guide/release-status/'}] : [])]
     .sort((a, b) => b.date.localeCompare(a.date));
   const newest = new Date(`${items[0].date}T00:00:00Z`).toUTCString();
   const rss = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Waylock guide updates</title><link>${host}/feed/</link><description>Dated changes to Waylock's public guides and release status.</description><language>en-GB</language><lastBuildDate>${newest}</lastBuildDate><atom:link href="${host}/feed.xml" rel="self" type="application/rss+xml"/>${items.map(feedItemXml).join('')}</channel></rss>\n`;

@@ -1,7 +1,7 @@
 ---
 id: route-controls
 title: How are Waylock routes meant to work?
-description: Planned stop locks, distance ranges and wrong-turn choices, with the current release limits.
+description: "How Waylock's planned route controls are meant to work: hold a delivery stop, find a trip stop within a distance range, and choose after a wrong turn."
 sidebar_label: Route controls
 sidebar_position: 2
 slug: /route-controls

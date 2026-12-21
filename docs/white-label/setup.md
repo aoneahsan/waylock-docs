@@ -1,7 +1,7 @@
 ---
 id: setup
 title: From payment to launch
-description: The order of work after a Waylock white-label payment is confirmed, from branding and domain to your Play listing and deployment.
+description: "The order of work after a Waylock white-label payment is confirmed, from branding and your domain to your own Google Play listing and the deployment."
 sidebar_label: From payment to launch
 sidebar_position: 3
 slug: /white-label/setup

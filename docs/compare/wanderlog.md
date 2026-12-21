@@ -1,7 +1,7 @@
 ---
 id: wanderlog
 title: Moving from Wanderlog to Waylock
-description: How Wanderlog and Waylock differ, and where to start in Waylock if you use Wanderlog today.
+description: "Moving from Wanderlog? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Wanderlog
 sidebar_position: 14
 slug: /compare/wanderlog

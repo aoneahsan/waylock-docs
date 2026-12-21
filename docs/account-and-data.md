@@ -1,7 +1,7 @@
 ---
 id: account-and-data
-title: Where can I find account and data information?
-description: Waylock's Privacy Policy, Terms, signed-in account-deletion route and ordinary support contact.
+title: "Where are Waylock account and data details?"
+description: "Waylock's Privacy Policy, Terms of Service, the signed-in account-deletion route with its 7-day wait, and the support address for ordinary questions."
 sidebar_label: Account and data
 sidebar_position: 3
 slug: /account-and-data

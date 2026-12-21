@@ -1,7 +1,7 @@
 ---
 id: delivery
 title: What is delivered with a Waylock licence
-description: The Android build, the services behind it, the domain pages and the updates a Waylock white-label licence covers, and where iOS stands.
+description: "The Android build, the services behind it, the domain pages and the updates a Waylock white-label licence covers, and where iOS stands for a licensed copy."
 sidebar_label: What is delivered
 sidebar_position: 2
 slug: /white-label/delivery

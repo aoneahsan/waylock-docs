@@ -1,7 +1,7 @@
 ---
 id: maposcope
 title: Moving from Maposcope to Waylock
-description: How Maposcope and Waylock differ, and where to start in Waylock if you use Maposcope today.
+description: "Moving from Maposcope? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Maposcope
 sidebar_position: 11
 slug: /compare/maposcope

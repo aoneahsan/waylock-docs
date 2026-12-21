@@ -1,7 +1,7 @@
 ---
 id: index
 title: Running Waylock under your own brand
-description: What a Waylock white-label licence is, who it suits, and where the licence price, buyout and licence check live.
+description: "What a Waylock white-label licence is, who it suits, and where to find the licence price, the source buyout and the public licence check on the website."
 sidebar_label: Overview
 sidebar_position: 1
 slug: /white-label

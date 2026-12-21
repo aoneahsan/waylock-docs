@@ -1,7 +1,7 @@
 ---
 id: straightaway
 title: Moving from Straightaway to Waylock
-description: How Straightaway and Waylock differ, and where to start in Waylock if you use Straightaway today.
+description: "Moving from Straightaway? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Straightaway
 sidebar_position: 10
 slug: /compare/straightaway

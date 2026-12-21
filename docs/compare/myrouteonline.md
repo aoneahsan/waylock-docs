@@ -1,7 +1,7 @@
 ---
 id: myrouteonline
 title: Moving from MyRouteOnline to Waylock
-description: How MyRouteOnline and Waylock differ, and where to start in Waylock if you use MyRouteOnline today.
+description: "Moving from MyRouteOnline? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: MyRouteOnline
 sidebar_position: 9
 slug: /compare/myrouteonline

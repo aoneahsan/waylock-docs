@@ -1,6 +1,6 @@
 ---
 id: assistants
-title: Connect Claude, ChatGPT, Claude Code or Cursor to Waylock
+title: "Connect Claude or ChatGPT to Waylock"
 description: Add Waylock's MCP address to an assistant, approve what it can do on a Waylock page, confirm the deletes it asks for, and disconnect it from Other apps.
 sidebar_label: Assistants
 sidebar_position: 4

@@ -1,7 +1,7 @@
 ---
 id: index
 title: Moving to Waylock from another app
-description: Where to start in Waylock if you use another route planner or road trip app, one page per app.
+description: "Where to start in Waylock if you use another route planner or road trip app: twenty apps, one page each, with how they differ and the guide to read first."
 sidebar_label: Overview
 sidebar_position: 1
 slug: /compare

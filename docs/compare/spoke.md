@@ -1,7 +1,7 @@
 ---
 id: spoke
 title: Moving from Spoke Route Planner to Waylock
-description: How Spoke Route Planner and Waylock differ, and where to start in Waylock if you use Spoke Route Planner today.
+description: "Moving from Spoke Route Planner? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Spoke Route Planner
 sidebar_position: 2
 slug: /compare/spoke

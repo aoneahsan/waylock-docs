@@ -1,7 +1,7 @@
 ---
 id: optimoroute
 title: Moving from OptimoRoute to Waylock
-description: How OptimoRoute and Waylock differ, and where to start in Waylock if you use OptimoRoute today.
+description: "Moving from OptimoRoute? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: OptimoRoute
 sidebar_position: 7
 slug: /compare/optimoroute

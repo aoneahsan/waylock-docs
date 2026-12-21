@@ -1,7 +1,7 @@
 ---
 id: magic-earth
 title: Moving from Magic Earth to Waylock
-description: How Magic Earth and Waylock differ, and where to start in Waylock if you use Magic Earth today.
+description: "Moving from Magic Earth? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Magic Earth
 sidebar_position: 20
 slug: /compare/magic-earth

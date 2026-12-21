@@ -1,7 +1,7 @@
 ---
 id: route4me
 title: Moving from Route4Me to Waylock
-description: How Route4Me and Waylock differ, and where to start in Waylock if you use Route4Me today.
+description: "Moving from Route4Me? How it differs from Waylock, the Android planner that holds your chosen stops in place, and which Waylock guide to read first."
 sidebar_label: Route4Me
 sidebar_position: 6
 slug: /compare/route4me

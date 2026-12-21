@@ -1,7 +1,7 @@
 ---
 id: verify
 title: Checking a Waylock licence
-description: How anyone can check a Waylock white-label licence by its key or by the domain a licensed copy runs on.
+description: "How anyone can check a Waylock white-label licence, by its key or by the domain a licensed copy runs on, and what the licensing service answers with."
 sidebar_label: Checking a licence
 sidebar_position: 5
 slug: /white-label/verify
