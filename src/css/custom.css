@@ -1,5 +1,4 @@
-@font-face{font-family:Bricolage;src:url('/fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
-@font-face{font-family:DMSans;src:url('/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');font-weight:100 1000;font-display:swap}
+/* Bricolage and DMSans are declared in the page head (docusaurus.config.ts, FACES). */
 /* Infima sets --ifm-color-primary at (2,1,0); these selectors must outrank it or the palette never applies. */
 :root,html:root:not(#\#):not(#\#){--ifm-font-family-base:DMSans,Arial,sans-serif;--ifm-heading-font-family:Bricolage,Arial,sans-serif;--ifm-color-primary:#15392f;--ifm-color-primary-dark:#113026;--ifm-color-primary-darker:#0e2b22;--ifm-color-primary-darkest:#092119;--ifm-color-primary-light:#1c4d40;--ifm-color-primary-lighter:#215647;--ifm-color-primary-lightest:#286b57;--ifm-background-color:#f4f6ec;--ifm-font-color-base:#183c32;--ifm-footer-background-color:#15392f;--paper:#f4f6ec;--panel:#fffef7;--ink:#183c32;--forest:#15392f;--sun:#f5aa62;--muted:#4f675e;--line:#c9d6c8}
 html[data-theme='dark']:not(#\#):not(#\#){--ifm-color-primary:var(--sun);--ifm-color-primary-dark:#ed9545;--ifm-color-primary-darker:#e78b38;--ifm-color-primary-darkest:#c56d20;--ifm-color-primary-light:#fac083;--ifm-color-primary-lighter:#fccb98;--ifm-color-primary-lightest:#ffdfba;--ifm-background-color:#102b25;--ifm-font-color-base:var(--ink);--paper:#102b25;--panel:#1b3d34;--ink:#ecf4e7;--forest:#102b25;--muted:#b6d1bd;--line:#527364}
@@ -67,3 +66,8 @@ html:not(#\#):not(#\#) .guide-hero .lead a{color:var(--sun)}
 html:not(#\#):not(#\#) .eco-band__cards :is(h2,h3) a{color:#fff;text-decoration:underline;text-underline-offset:.2em}html:not(#\#):not(#\#) .eco-band__cards :is(h2,h3) a:hover{color:var(--sun)}
 .eco-page{max-width:1200px;margin:0 auto}.eco-page .eco-band--page{padding:clamp(1.2rem,3vw,2rem)}.eco-page .eco-band--page .eco-band__cards{margin:0}
 html:not(#\#):not(#\#) ul.eco-band__cards{padding:0;margin-inline:0}
+
+/* A page here is long, and a phone laid all of it out before showing the top. What starts below the first screens is
+   laid out as it comes near. Headings are not held back: links and the contents list aim at them. */
+html:not([data-laid-out], :has(:target)) .markdown > :nth-child(n + 14):not(h2, h3, h4) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
+html:not([data-laid-out], :has(:target)) .theme-layout-footer { content-visibility: auto; contain-intrinsic-size: auto 24rem; }

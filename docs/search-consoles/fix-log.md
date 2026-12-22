@@ -3,6 +3,21 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
+## 2026-12-23 — page speed: a lighter start
+
+Status: pushed, not deployed. `yarn publish:check` holds it for two reasons, both older than this change:
+
+- The words on `/sitemap/` changed on 21 and 22 December (the new home page, "About the developer") and differ from the
+  Story Gate 4 approval in `src/content/publication.json`. The owner has to approve them.
+- The live guides have carried no analytics since the deploy of 20 December, 14:15 (gh-pages `7e1a72b`): it and the later
+  ones were built without the IDs. The next deploy must be built with them.
+
+React has a file of its own, the code highlighter loads only on a page with code, links on screen are fetched one at a
+time, the typefaces are declared and preloaded in the head, and a long page's lower blocks are laid out as they come near.
+Start-up script: 553,351 to 442,904 bytes (174 to 141 KB compressed). A followed section link lays the whole page out
+first, so it lands on its heading: 20 links on the longest guides checked at 390 px, none off. No guide's words changed.
+Clarity waits for the reader's first touch.
+
 ## 2026-12-20 — compare pages checked again, prices added to each
 
 Status: live since 2026-12-20, commit `1e3056e`, gh-pages `7e1a72be`. Rendered at 1440 and 390; live pages match the build; IndexNow 200.

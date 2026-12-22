@@ -32,10 +32,17 @@ function startClarity(projectId: string): void {
   const vendor = window as Window & {clarity?: Queue};
   const queue: Queue = function clarity() { (queue.q ??= []).push(arguments); }; // eslint-disable-line prefer-rest-params
   vendor.clarity = queue;
-  const script = document.createElement('script');
-  script.async = true;
-  script.src = `https://www.clarity.ms/tag/${projectId}`;
-  document.head.append(script);
+  // The tag comes with the reader's first touch, key or scroll, never with the page (owner, 2026-12-21): it sets
+  // third-party cookies as it starts. The queue above keeps earlier events.
+  const events = ['pointerdown', 'keydown', 'wheel', 'touchstart'] as const;
+  const onTouch = (): void => {
+    for (const name of events) window.removeEventListener(name, onTouch, true);
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.clarity.ms/tag/${projectId}`;
+    document.head.append(script);
+  };
+  for (const name of events) window.addEventListener(name, onTouch, {capture: true, passive: true});
 }
 
 async function sendAmplitude(path: string): Promise<void> {

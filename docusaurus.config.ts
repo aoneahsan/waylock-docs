@@ -1,5 +1,7 @@
 import {readFileSync} from 'node:fs';
 import type {Config} from '@docusaurus/types';
+import noGlobalHighlighter from './src/build/no-global-highlighter';
+import reactApart from './src/build/react-apart';
 import waylockBuildPlugin from './src/build/plugin';
 import localPaths from './src/build/local-paths';
 import {OTHER_PLATFORMS} from './src/data/platforms';
@@ -19,6 +21,15 @@ const analytics = {
 const icon = (name: string) => readFileSync(new URL(`./src/icons/${name}.svg`, import.meta.url), 'utf8').trim()
   .replace('<svg ', `<svg class="theme-icon-${name}" aria-hidden="true" `);
 const themeButton = `<button type="button" class="waylock-theme-button" data-action="theme" aria-label="Appearance" aria-controls="waylock-theme-panel">${icon('moon')}${icon('sun')}</button>`;
+
+/**
+ * The two typefaces, declared in the head and not in custom.css: the bundler gives a stylesheet's font a second address,
+ * so a preloaded file would be fetched twice and the page laid out again when the late copy arrived.
+ */
+const FACES = [
+  {family: 'Bricolage', file: 'bricolage-grotesque-latin-wght-normal', weight: '200 800'},
+  {family: 'DMSans', file: 'dm-sans-latin-wght-normal', weight: '100 1000'},
+];
 
 const config: Config = {
   title: 'Waylock guides',
@@ -70,8 +81,10 @@ const config: Config = {
     ],
   ],
   customFields: {analytics},
-  clientModules: ['./src/client/legal-notice.ts', './src/client/analytics.ts', './src/client/appearance.ts'],
+  clientModules: ['./src/client/quietPrefetch.ts', './src/client/wholePageForLinks.ts', './src/client/legal-notice.ts', './src/client/analytics.ts', './src/client/appearance.ts'],
   plugins: [
+    reactApart,
+    noGlobalHighlighter,
     waylockBuildPlugin,
     localPaths,
     // The Waylock API, its OpenAPI document and the MCP server name `/docs/developers` as the docs address.
@@ -156,6 +169,15 @@ const config: Config = {
     ],
   },
   headTags: [
+    ...FACES.map(({file}) => ({
+      tagName: 'link',
+      attributes: {rel: 'preload', href: `/fonts/${file}.woff2`, as: 'font', type: 'font/woff2', crossorigin: 'anonymous'},
+    })),
+    {
+      tagName: 'style',
+      attributes: {},
+      innerHTML: FACES.map(({family, file, weight}) => `@font-face{font-family:${family};src:url('/fonts/${file}.woff2') format('woff2');font-weight:${weight};font-display:swap}`).join(''),
+    },
     // Blocking, before Docusaurus's own colour script: every appearance axis lands before first paint.
     {tagName: 'script', attributes: {src: '/appearance-prepaint.js'}},
     {
