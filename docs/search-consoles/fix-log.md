@@ -5,7 +5,7 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages d17e7233 (main 6320ab9); 15 files on the live site equal the build.
 
 SEO-33 and SEO-34 on the home page: Google's script, live for the first time since 20 December, held a slowed phone for about half a second as the page opened. Views are now queued from the first moment and the script comes at the first touch, or 8 seconds after the page has loaded. Only the path is sent. The publish check looks for the id where it now lives, and still refuses a build without it.
 
