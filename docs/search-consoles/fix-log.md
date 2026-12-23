@@ -17,13 +17,13 @@ SEO-34, blocking time on the home page. Most of the first layout went on waiting
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: superseded; it went live with the entry above (gh-pages `ed10efd9`).
 
 SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Pushed, not published: the words on `/sitemap/` wait for the owner's approval.
 
 ## 2026-12-23 — page speed: a lighter start
 
-Status: pushed, not deployed. `yarn publish:check` holds it for two reasons, both older than this change:
+Status: live since 2026-12-23 (gh-pages `ed10efd9`), after the owner approved the changed words that day. Until then: pushed, not deployed. `yarn publish:check` holds it for two reasons, both older than this change:
 
 - The words on `/sitemap/` changed on 21 and 22 December (the new home page, "About the developer") and differ from the
   Story Gate 4 approval in `src/content/publication.json`. The owner has to approve them.
@@ -78,7 +78,7 @@ Owner wording behind it: *"instead of repeating one same text … we write it fr
 
 ## waylock-website#1 (docs list) + projects-finalization-record#2 (A, B) · 2026-12-18 · commit `4385042` · not published
 
-Status: committed and pushed 2026-12-18; **publish held** at Story Gate 4. `yarn publish:check` refuses the build because the words of `/sitemap/`, `/guide/route-controls/` and `/guide/account-and-data/` changed and the owner has not approved them yet (`src/content/publication.json` still holds the approved words). Typecheck, lint, build, the SEO contract (42 pages) and the bundle local-path gate pass. Nothing below is live.
+Status: live since 2026-12-23 (gh-pages `ed10efd9`), after the owner approved the words that day. Until then: committed and pushed 2026-12-18; **publish held** at Story Gate 4. `yarn publish:check` refuses the build because the words of `/sitemap/`, `/guide/route-controls/` and `/guide/account-and-data/` changed and the owner has not approved them yet (`src/content/publication.json` still holds the approved words). Typecheck, lint, build, the SEO contract (42 pages) and the bundle local-path gate pass. Nothing below is live.
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof |
 |---|---|---|---|---|---|
