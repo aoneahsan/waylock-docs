@@ -5,6 +5,12 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 ## Lighter first load · 2026-12-23
 
+Status: pending deploy.
+
+SEO-33 and SEO-34 on the home page: Google's script, live for the first time since 20 December, held a slowed phone for about half a second as the page opened. Views are now queued from the first moment and the script comes at the first touch, or 8 seconds after the page has loaded. Only the path is sent. The publish check looks for the id where it now lives, and still refuses a build without it.
+
+## Lighter first load · 2026-12-23
+
 Status: live, gh-pages ed10efd9 (main d60dd97); 15 files on the live site equal the build.
 
 SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading. Built with the three analytics IDs from the vault, which the live guides had lacked since 20 December. The owner approved the changed words on /sitemap/, /feed/, route controls, and account and data on 23 December (publication.json); the publish check passes

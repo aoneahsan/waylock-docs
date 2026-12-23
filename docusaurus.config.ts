@@ -11,8 +11,8 @@ import removedPaths from './src/build/seo-removed-paths.json';
 const siteUrl = 'https://waylock-docs.aoneahsan.com';
 // Analytics ids come from the deploy shell (FilesHub Waylock vault); this repo is public, so none is committed.
 // `yarn publish:check` refuses a deploy whose built pages lack any of the three.
-const gaId = process.env.GA_MEASUREMENT_ID;
 const analytics = {
+  gaId: process.env.GA_MEASUREMENT_ID ?? '',
   clarityId: process.env.CLARITY_PROJECT_ID ?? '',
   amplitudeKey: process.env.AMPLITUDE_API_KEY ?? '',
 };
@@ -76,7 +76,6 @@ const config: Config = {
         // src/build/site-output.ts writes sitemap.xml from the page ledger. Plugins' postBuild hooks run concurrently, so this one would race it.
         sitemap: false,
         theme: {customCss: ['./src/css/custom.css', './src/css/appearance.css']},
-        ...(gaId ? {gtag: {trackingID: gaId, anonymizeIP: true}} : {}),
       },
     ],
   ],
