@@ -3,6 +3,12 @@
 Newest entry first. This repo has GitHub Issues off; its boxes live on waylock-website#1 (the comment with the
 waylock-docs URL list). Excluded from the docs build and the content lint.
 
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
+SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Pushed, not published: the words on `/sitemap/` wait for the owner's approval.
+
 ## 2026-12-23 — page speed: a lighter start
 
 Status: pushed, not deployed. `yarn publish:check` holds it for two reasons, both older than this change:
