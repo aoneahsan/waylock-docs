@@ -4,11 +4,11 @@
   "accountDataStoryGate4": true,
   "utilityStoryGate4": true,
   "utilityApprovedWords": {
-    "/sitemap/": "de126f222c6e8556",
-    "/feed/": "ea81492a21b03bf7"
+    "/sitemap/": "66e6e3a206e1bd5b",
+    "/feed/": "7a990009be54add0"
   },
-  "routeControlsApprovedWords": "9484ae058bd80252",
-  "accountDataApprovedWords": "8e402fbcec863150",
+  "routeControlsApprovedWords": "f2d8ba0d2b0b1800",
+  "accountDataApprovedWords": "c478493da23f6d09",
   "signedDeviceRouteProof": false,
   "hostedDeletionAndStatusProof": false,
   "websiteLegalLinksLive": true,
@@ -26,6 +26,17 @@
         "/ (docs home)"
       ],
       "note": "Owner approved publishing the fleet SEO pass words (docs home standard, ecosystem lines) in session; review live."
+    },
+    {
+      "date": "2026-12-23",
+      "approvedBy": "owner",
+      "surfaces": [
+        "/sitemap/",
+        "/feed/",
+        "/guide/route-controls/",
+        "/guide/account-and-data/"
+      ],
+      "note": "Owner approved, shown the exact words in session: the new /sitemap/ description and its About the developer card; the search descriptions of route controls, account and data and the feed; the feed item of 21 December 2026."
     }
   ]
 }

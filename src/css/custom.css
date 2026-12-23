@@ -67,6 +67,8 @@ html:not(#\#):not(#\#) .eco-band__cards :is(h2,h3) a{color:#fff;text-decoration:
 .eco-page{max-width:1200px;margin:0 auto}.eco-page .eco-band--page{padding:clamp(1.2rem,3vw,2rem)}.eco-page .eco-band--page .eco-band__cards{margin:0}
 html:not(#\#):not(#\#) ul.eco-band__cards{padding:0;margin-inline:0}
 
-/* A page here is long, and a phone laid all of it out before showing the top. What starts below the first screens is
-   laid out as it comes near. Headings are not held back: links and the contents list aim at them. */
-html:not([data-laid-out], :has(:target)) .markdown > :nth-child(n + 14):not(h2, h3, h4) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
+/* A page here is long, and a phone laid all of it out, waiting on the font of every text size, before showing the top.
+   What starts below the first screens is laid out as it comes near, or in turns once the page has loaded
+   (client/layOutInTurns.ts). */
+html:not([data-laid-out], :has(:target)) :is(.markdown > :nth-child(n + 8), .guide-home-main > section:nth-of-type(n + 4), .eco-band):not([data-laid-out]) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
+html:not([data-laid-out], :has(:target)) :is(.guide-home-main > section:nth-of-type(n + 4), .eco-band):not([data-laid-out]) { contain-intrinsic-size: auto 28rem; }

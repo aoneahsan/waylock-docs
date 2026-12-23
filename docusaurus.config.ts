@@ -81,7 +81,7 @@ const config: Config = {
     ],
   ],
   customFields: {analytics},
-  clientModules: ['./src/client/quietPrefetch.ts', './src/client/wholePageForLinks.ts', './src/client/legal-notice.ts', './src/client/analytics.ts', './src/client/appearance.ts'],
+  clientModules: ['./src/client/quietPrefetch.ts', './src/client/layOutInTurns.ts', './src/client/legal-notice.ts', './src/client/analytics.ts', './src/client/appearance.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,

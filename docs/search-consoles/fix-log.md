@@ -7,6 +7,12 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 Status: pending deploy.
 
+SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading. Built with the three analytics IDs from the vault, which the live guides had lacked since 20 December. The owner approved the changed words on /sitemap/, /feed/, route controls, and account and data on 23 December (publication.json); the publish check passes
+
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
 SEO-34, the blocking time. Code samples stay as served while a page starts; their buttons come alive one by one after the first touch, key or wheel turn, or after 8 seconds, and at once under the mouse (`src/theme/CodeBlock/`). Pushed, not published: the words on `/sitemap/` wait for the owner's approval.
 
 ## 2026-12-23 — page speed: a lighter start
