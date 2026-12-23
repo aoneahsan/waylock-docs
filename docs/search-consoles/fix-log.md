@@ -5,7 +5,7 @@ waylock-docs URL list). Excluded from the docs build and the content lint.
 
 ## Lighter first load · 2026-12-23
 
-Status: pending deploy.
+Status: live, gh-pages ed10efd9 (main d60dd97); 15 files on the live site equal the build.
 
 SEO-34, blocking time on the home page. Most of the first layout went on waiting for the font of each text size on a very long page. The lower blocks now wait: they are laid out in turns, in idle moments after the page has loaded, and a press on a section link lays out the rest first, so it lands on its heading. Built with the three analytics IDs from the vault, which the live guides had lacked since 20 December. The owner approved the changed words on /sitemap/, /feed/, route controls, and account and data on 23 December (publication.json); the publish check passes
 
