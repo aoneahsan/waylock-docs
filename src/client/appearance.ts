@@ -169,6 +169,8 @@ function build(): HTMLElement {
   foot.append(reset);
   aside.append(head, make('p', 'theme-intro', words['theme.intro']), options, foot);
   document.body.append(aside);
+  // The button names its panel only once the panel is on the page.
+  document.querySelector('[data-action=theme]')?.setAttribute('aria-controls', aside.id);
   return aside;
 }
 

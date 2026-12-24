@@ -20,7 +20,7 @@ const analytics = {
 // The one Appearance control, in the header at every width; src/client/appearance.ts opens the panel.
 const icon = (name: string) => readFileSync(new URL(`./src/icons/${name}.svg`, import.meta.url), 'utf8').trim()
   .replace('<svg ', `<svg class="theme-icon-${name}" aria-hidden="true" `);
-const themeButton = `<button type="button" class="waylock-theme-button" data-action="theme" aria-label="Appearance" aria-controls="waylock-theme-panel">${icon('moon')}${icon('sun')}</button>`;
+const themeButton = `<button type="button" class="waylock-theme-button" data-action="theme" aria-label="Appearance">${icon('moon')}${icon('sun')}</button>`;
 
 /**
  * The two typefaces, declared in the head and not in custom.css: the bundler gives a stylesheet's font a second address,
