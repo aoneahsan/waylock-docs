@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "گائیڈز کی اپ ڈیٹس",
+  "discovery.feed.description": "Waylock گائیڈز اور ریلیز کی حالت میں تاریخ وار تبدیلیاں، نئی سب سے پہلے، ہر ایک کے ساتھ اس گائیڈ کا لنک جو بدلی۔ یہی سب RSS فیڈ میں بھی ہے۔",
+  "discovery.feed.introDated": "گائیڈز کی تاریخ وار اپ ڈیٹس نیچے ہیں، نئی سب سے پہلے۔ اب کیا صورت ہے، یہ جاننے کے لیے اپ ڈیٹ کی گائیڈ کھولیں۔ ہر اپ ڈیٹ اپنی تاریخ کی تبدیلی لکھتی ہے، اور گائیڈ بعد میں بدل بھی سکتی ہے۔",
+  "discovery.feed.rss": "RSS سبسکرائب کریں",
+  "discovery.feed.home.category": "گائیڈز",
+  "discovery.feed.home.title": "گائیڈز کے پہلے صفحے پر اب سیٹ اپ، پہلے کام اور مسئلوں کا حل بھی ہے۔",
+  "discovery.feed.home.body": "خلاصے میں یہ شامل ہوا: پہلے راستے سے پہلے کیا چاہیے، ڈیلیوری کا پہلا چکر اور پہلا سفر قدم بہ قدم، راستے کے پیچھے کی سوچ، اصطلاحات، اور ایپ کے پیغاموں کا نقشہ۔",
+  "discovery.feed.developers.category": "ڈویلپرز",
+  "discovery.feed.developers.title": "آپ کے اپنے Waylock ریکارڈ کے لیے کلیدیں، API، اسسٹنٹس اور ویب ہُکس۔",
+  "discovery.feed.developers.body": "رسائی کی کلیدیں، API،\u200f Claude اور ChatGPT کے لیے MCP پتہ، دستخط شدہ ویب ہُکس اور دو مرحلہ سائن اِن 21 نومبر 2026 کو کھل گئے۔",
+  "discovery.feed.first.category": "ریلیز",
+  "discovery.feed.first.title": "Waylock کی اندرونی ٹیسٹنگ چل رہی ہے۔",
+  "discovery.feed.first.body": "عام لوگ اسے ابھی انسٹال نہیں کر سکتے۔",
+  "discovery.feed.channel.title": "Waylock گائیڈز کی اپ ڈیٹس",
+  "discovery.feed.channel.description": "Waylock کی عوامی گائیڈز اور ریلیز کی حالت میں تاریخ وار تبدیلیاں۔"
+}
