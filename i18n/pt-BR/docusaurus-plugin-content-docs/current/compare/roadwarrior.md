@@ -1,0 +1,48 @@
+---
+id: roadwarrior
+title: Do RoadWarrior para o Waylock
+description: "Vem do RoadWarrior? No que ele difere do Waylock, o planejador para Android que mantém no lugar as paradas que você escolhe, e qual guia ler primeiro."
+sidebar_label: RoadWarrior
+sidebar_position: 3
+slug: /compare/roadwarrior
+---
+
+# Do RoadWarrior para o Waylock
+
+Conferido em 20 de dezembro de 2026. Um planejador de rotas para motoristas individuais e equipes. Os detalhes estão na página do próprio <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>.
+
+## Quanto custa cada um? {/* #what-does-each-cost */}
+
+Das próprias páginas do RoadWarrior, lidas em 20 de dezembro de 2026:
+
+- Basic: $0 (Até 8 paradas)
+- Pro: $14.99 por mês (Até 120 paradas)
+- Pro: $120 por ano (Até 120 paradas)
+- Teams: $49 por mês (Preço base com um lugar de motorista; $20 por mês para cada motorista a mais; até 200 paradas)
+
+Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês e ainda não está à venda. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
+
+## No que eles diferem? {/* #how-do-they-differ */}
+
+**O RoadWarrior combina mais com você se o que importa é:**
+
+- Rotas de até 120 paradas no Pro.
+- Um plano de equipe à venda hoje, a partir de $49 por mês com um lugar de motorista.
+
+**O Waylock sai na frente em:**
+
+- Trava de parada e regras de primeira, última e antes de.
+- Uma rota que continua no mapa depois de uma curva errada.
+
+A [comparação completa](https://waylock.aoneahsan.com/compare/roadwarrior) tem os preços dos dois e todas as linhas de recursos.
+
+## Como faço a troca? {/* #how-do-i-move-across */}
+
+O Waylock ainda não importa dados de outros apps, então você começa do zero.
+
+1. O Waylock está em teste interno. A instalação pública ainda não está disponível.
+2. Entre com o Google.
+3. No Planejador de entregas, adicione suas paradas, mantenha no lugar as que não podem mudar e peça a ordem.
+4. Fique com o RoadWarrior até ter testado uma rota.
+
+Os controles do Waylock estão prontos, e os testes deles em aparelhos continuam em aberto. Quem guia continua sendo a navegação do Google. [Controles de rota](/guide/route-controls) explica cada um.

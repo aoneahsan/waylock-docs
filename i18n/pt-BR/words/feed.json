@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "Atualizações dos guias",
+  "discovery.feed.description": "Mudanças com data nos guias e na situação do lançamento do Waylock, das mais novas às mais antigas, com link para o guia que mudou. Também no feed RSS.",
+  "discovery.feed.introDated": "As atualizações dos guias aparecem abaixo com data, das mais novas às mais antigas. Abra o guia de cada uma para ver como as coisas estão agora; a atualização registra a mudança naquela data, e o guia pode mudar depois.",
+  "discovery.feed.rss": "Assinar o RSS",
+  "discovery.feed.home.category": "Guias",
+  "discovery.feed.home.title": "A página inicial dos guias agora fala de configuração, primeiras tarefas e solução de problemas.",
+  "discovery.feed.home.body": "A visão geral ganhou o que você precisa antes da primeira rota, uma primeira rodada de entregas e uma primeira viagem passo a passo, as ideias por trás de uma rota, um glossário e um mapa das mensagens que o app mostra.",
+  "discovery.feed.developers.category": "Desenvolvedores",
+  "discovery.feed.developers.title": "Chaves, uma API, assistentes e webhooks para os seus próprios registros do Waylock.",
+  "discovery.feed.developers.body": "As chaves de acesso, a API, um endereço MCP para Claude e ChatGPT, os webhooks assinados e o login em duas etapas entraram no ar em 21 de novembro de 2026.",
+  "discovery.feed.first.category": "Lançamento",
+  "discovery.feed.first.title": "O Waylock está em teste interno.",
+  "discovery.feed.first.body": "A instalação pública ainda não está disponível.",
+  "discovery.feed.channel.title": "Atualizações dos guias do Waylock",
+  "discovery.feed.channel.description": "Mudanças com data nos guias públicos e na situação do lançamento do Waylock."
+}
