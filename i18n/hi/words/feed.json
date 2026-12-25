@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "गाइड के अपडेट",
+  "discovery.feed.description": "Waylock की गाइड और रिलीज़ की स्थिति के बदलाव तारीख़ के साथ, नए सबसे पहले, और हर एक उस गाइड के लिंक के साथ जो बदली। यही सूची RSS फ़ीड में है।",
+  "discovery.feed.introDated": "गाइड के तारीख़ वाले अपडेट नीचे हैं, नए सबसे पहले। अभी की स्थिति जानने के लिए अपडेट की गाइड खोलें; हर अपडेट उस तारीख़ का बदलाव दर्ज करता है, और गाइड बाद में बदल सकती है।",
+  "discovery.feed.rss": "RSS फ़ीड लें",
+  "discovery.feed.home.category": "गाइड",
+  "discovery.feed.home.title": "गाइड के होम में अब तैयारी, पहले काम और परेशानियों के हल भी हैं।",
+  "discovery.feed.home.body": "अब वहाँ यह भी है कि पहले रूट से पहले क्या चाहिए, डिलीवरी का पहला चक्कर और पहला सफ़र कदम दर कदम, रूट के पीछे की सोच, शब्दावली, और ऐप के संदेशों का मतलब।",
+  "discovery.feed.developers.category": "डेवलपर",
+  "discovery.feed.developers.title": "आपके अपने Waylock रिकॉर्ड के लिए कुंजियाँ, API, असिस्टेंट और वेबहुक।",
+  "discovery.feed.developers.body": "एक्सेस कुंजियाँ, API, Claude और ChatGPT के लिए MCP पता, साइन किए हुए वेबहुक और दो-चरणीय साइन इन 21 नवंबर 2026 को शुरू हुए।",
+  "discovery.feed.first.category": "रिलीज़",
+  "discovery.feed.first.title": "Waylock की इंटरनल टेस्टिंग चल रही है।",
+  "discovery.feed.first.body": "आम लोगों के लिए इंस्टॉल अभी उपलब्ध नहीं है।",
+  "discovery.feed.channel.title": "Waylock की गाइड के अपडेट",
+  "discovery.feed.channel.description": "Waylock की सार्वजनिक गाइड और रिलीज़ की स्थिति के बदलाव, तारीख़ के साथ।"
+}
