@@ -8,7 +8,7 @@
     "/feed/": "7a990009be54add0"
   },
   "routeControlsApprovedWords": "f2d8ba0d2b0b1800",
-  "accountDataApprovedWords": "c478493da23f6d09",
+  "accountDataApprovedWords": "76a3f6cd96a91762",
   "signedDeviceRouteProof": false,
   "hostedDeletionAndStatusProof": false,
   "websiteLegalLinksLive": true,
@@ -37,6 +37,17 @@
         "/guide/account-and-data/"
       ],
       "note": "Owner approved, shown the exact words in session: the new /sitemap/ description and its About the developer card; the search descriptions of route controls, account and data and the feed; the feed item of 21 December 2026."
+    },
+    {
+      "date": "2026-12-25",
+      "approvedBy": "owner",
+      "surfaces": [
+        "/404",
+        "/guide/route-controls/",
+        "/guide/account-and-data/",
+        "every page with a link that opens a new tab"
+      ],
+      "note": "Owner approved List 2 (docs/plan/LIST-2-WORDS-2026-12-25.md in the project root): the 404 page, \"Find a Waylock guide\", and \"(opens in a new tab)\" on links that leave a page."
     }
   ]
 }
