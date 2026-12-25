@@ -1,25 +1,53 @@
-import React from 'react';
+import React, {useEffect, useState} from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
-import Translate, {translate} from '@docusaurus/Translate';
+import words from '@words/shared.json';
 import Heading from '@theme/Heading';
+import {useLocation} from '@docusaurus/router';
 import {discovery} from '../../../content/discovery';
+import {currentLocale} from '../../../i18n/current';
+import {LOCALES, PUBLISHED, isLocale, localeBase, type LocaleId} from '../../../i18n/locales';
 import styles from './styles.module.css';
+
+type Lines = Record<string, string>;
+
+const own: Lines = {...words, index: discovery.sitemap.title};
+
+/**
+ * The host answers every unknown address with this one page, in English. Asked for under another language's folder, it
+ * says its lines in that language (src/build/site-output.ts writes them there) and leads back to that language's pages.
+ */
+function useAskedLanguage(): {locale: LocaleId; lines: Lines} {
+  const first = useLocation().pathname.split('/')[1] ?? '';
+  const [asked, setAsked] = useState<{locale: LocaleId; lines: Lines}>({locale: currentLocale, lines: own});
+  useEffect(() => {
+    if (!isLocale(first) || first === currentLocale || !PUBLISHED.includes(first)) return undefined;
+    let left = false;
+    void fetch(`${localeBase(first)}not-found.json`).then(answer => answer.ok ? answer.json() as Promise<Lines> : Promise.reject(new Error(String(answer.status))))
+      .then(lines => {if (!left) setAsked({locale: first, lines});}).catch(() => undefined);
+    return () => {left = true;};
+  }, [first]);
+  return asked;
+}
 
 /** The page for an address these guides do not have, in the website's words: a route whose last stop is not there. */
 export default function NotFoundContent(): React.JSX.Element {
-  const title = translate({id: 'notFound.meta.title', message: 'Page not found | Waylock'});
+  const {locale, lines} = useAskedLanguage();
+  const title = lines['notFound.meta.title'];
+  // Another language is another build of the site: an ordinary link, not a route of this one.
+  const link = (className: string, path: string, text: string): React.JSX.Element =>
+    locale === currentLocale ? <Link className={className} to={path}>{text}</Link> : <a className={className} href={localeBase(locale) + path.slice(1)}>{text}</a>;
   return (
-    <main id="main" className={styles.page}>
+    <main id="main" className={styles.page} lang={LOCALES[locale].htmlLang} dir={LOCALES[locale].direction}>
       <Head><title>{title}</title><meta property="og:title" content={title}/></Head>
       <div className={styles.inner}>
         <div>
-          <p className={styles.eyebrow}><Translate id="notFound.eyebrow">404</Translate></p>
-          <Heading as="h1" className={styles.title}><Translate id="notFound.title">No stop at this address.</Translate></Heading>
-          <p className={styles.lead}><Translate id="notFound.lead">The page may have moved, or the link may have a typing mistake. Start again from home, or search every page on the site.</Translate></p>
+          <p className={styles.eyebrow}>{lines['notFound.eyebrow']}</p>
+          <Heading as="h1" className={styles.title}>{lines['notFound.title']}</Heading>
+          <p className={styles.lead}>{lines['notFound.lead']}</p>
           <div className={styles.actions}>
-            <Link className={styles.home} to="/"><Translate id="notFound.home">Go to home</Translate></Link>
-            <Link className={styles.index} to="/sitemap/">{discovery.sitemap.title}</Link>
+            {link(styles.home, '/', lines['notFound.home'])}
+            {link(styles.index, '/sitemap/', lines.index)}
           </div>
         </div>
         <svg className={styles.map} viewBox="0 0 380 300" aria-hidden="true" focusable="false">

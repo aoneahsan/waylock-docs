@@ -2,27 +2,28 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {APPS_PAGE, CURRENT_SURFACE, PLATFORMS} from '@site/src/data/platforms';
+import words from '@words/apps.json';
+import {CURRENT_SURFACE, PLATFORMS} from '@site/src/data/platforms';
 import styles from './apps.module.css';
 
 /** `/apps` — "Get {Product}": every released surface, from `src/data/platforms.ts`. */
 export default function Apps(): ReactNode {
   return (
-    <Layout title={APPS_PAGE.metaTitle} description={APPS_PAGE.description}>
+    <Layout title={words['page.metaTitle']} description={words['page.description']}>
       <main className="container margin-vert--xl">
-        <Heading as="h1">{APPS_PAGE.title}</Heading>
-        <p className={styles.lead}>{APPS_PAGE.lead}</p>
+        <Heading as="h1">{words['page.title']}</Heading>
+        <p className={styles.lead}>{words['page.lead']}</p>
         <div className={styles.grid}>
           {PLATFORMS.map((platform) => {
             const current = platform.id === CURRENT_SURFACE;
             return (
               <article key={platform.id} className={styles.card}>
-                <span className={styles.kicker}>{platform.name}</span>
-                <Heading as="h2" className={styles.title}>{platform.title}</Heading>
-                <p>{platform.text}</p>
+                <span className={styles.kicker}>{words[`${platform.id}.name`]}</span>
+                <Heading as="h2" className={styles.title}>{words[`${platform.id}.title`]}</Heading>
+                <p>{words[`${platform.id}.text`]}</p>
                 {current
-                  ? <span className={styles.here}>You're reading them</span>
-                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{platform.cta}</Link>}
+                  ? <span className={styles.here}>{words['page.here']}</span>
+                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{words[`${platform.id}.cta`]}</Link>}
               </article>
             );
           })}

@@ -1,5 +1,6 @@
-import {translate} from '@docusaurus/Translate';
+import words from '@words/shared.json';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
+import {openStorage} from './storage';
 
 const SEEN_KEY = 'legal-notice-seen';
 const VISIBLE_MS = 10_000;
@@ -20,20 +21,18 @@ function show(): void {
   bar.setAttribute('role', 'status');
   bar.setAttribute('aria-live', 'polite');
   const terms = document.createElement('p');
-  terms.append(
-    translate({id: 'notice.terms.before', message: 'By using Waylock, you agree to our '}),
-    link(translate({id: 'notice.terms.privacy', message: 'Privacy Policy'}), `${SITE}/privacy`),
-    translate({id: 'notice.terms.and', message: ' and '}),
-    link(translate({id: 'notice.terms.terms', message: 'Terms of Service'}), `${SITE}/terms`),
-    '.',
-  );
+  const links: Record<string, HTMLAnchorElement> = {
+    '{privacy}': link(words['notice.terms.privacy'], `${SITE}/privacy`),
+    '{terms}': link(words['notice.terms.terms'], `${SITE}/terms`),
+  };
+  terms.append(...words['notice.terms'].split(/(\{\w+\})/).map(part => links[part] ?? part));
   const usage = document.createElement('p');
-  usage.textContent = translate({id: 'notice.usage', message: 'We count how Waylock is used, so we can improve it.'});
+  usage.textContent = words['notice.usage'];
   const copy = document.createElement('div');
   copy.append(terms, usage);
   const okay = document.createElement('button');
   okay.type = 'button';
-  okay.textContent = translate({id: 'notice.okay', message: 'Okay'});
+  okay.textContent = words['notice.okay'];
   bar.append(copy, okay);
   wrap.append(bar);
 
@@ -65,8 +64,7 @@ function show(): void {
 /** Shows the one quiet legal bar once per browser, marked seen the moment it shows. */
 async function showLegalNoticeOnce(): Promise<void> {
   try {
-    const {defineStorage} = await import('strata-storage');
-    const storage = await defineStorage({namespace: 'waylock', keyPrefix: false, adapters: {localStorage: {}}, defaultStorages: ['localStorage']});
+    const storage = await openStorage();
     if (storage.getSync(SEEN_KEY, {storage: 'localStorage'})) return;
     storage.setSync(SEEN_KEY, true, {storage: 'localStorage'});
     show();

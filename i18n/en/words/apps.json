@@ -1,0 +1,15 @@
+{
+  "web.name": "Waylock website",
+  "web.title": "The website",
+  "web.text": "What Waylock is for, its plans, and your account.",
+  "web.cta": "Open the website",
+  "docs.name": "Guides",
+  "docs.title": "These guides",
+  "docs.text": "The planned route controls and where the Android release stands.",
+  "docs.cta": "Read the guides",
+  "page.title": "Get Waylock",
+  "page.metaTitle": "Get Waylock: the website and these guides",
+  "page.description": "Every place Waylock is released today: the website and these guides. The Android app is in Google Play internal testing, so it is not listed here yet.",
+  "page.lead": "Waylock for Android is in internal testing, so it is not listed here yet. Read about it on the website, and keep these guides a tab away.",
+  "page.here": "You're reading them"
+}

@@ -1,7 +1,7 @@
 import {readdirSync, readFileSync} from 'node:fs';
 import {join} from 'node:path';
 
-const roots = ['docs', 'src/pages', 'src/content', 'src/components', 'src/theme', 'static'];
+const roots = ['docs', 'i18n', 'src/pages', 'src/content', 'src/components', 'src/theme', 'static'];
 // Working records kept beside the guides but never built (docusaurus.config.ts excludes them): they cite decisions by number.
 const records = new Set(['docs/search-consoles', 'docs/features']);
 const badNames = /(^|\/)(?:\.env(?:\.|$)|.*\.(?:jks|keystore|pem|p8)$|.*(?:secret|credential|serviceaccount).*)/i;

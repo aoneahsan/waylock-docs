@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "Guide updates",
+  "discovery.feed.description": "Dated changes to the Waylock guides and release status, newest first, with a link to the guide each one changed. The same items are in the RSS feed.",
+  "discovery.feed.introDated": "Dated guide updates appear below, newest first. Open an update's guide for where things stand now; each update records the change on its date, and the guide may change later.",
+  "discovery.feed.rss": "Subscribe to RSS",
+  "discovery.feed.home.category": "Guides",
+  "discovery.feed.home.title": "The guide home now covers setup, first tasks and troubleshooting.",
+  "discovery.feed.home.body": "The overview gained what you need before the first route, a first delivery run and a first trip step by step, the ideas behind a route, a glossary and a map of the messages the app shows.",
+  "discovery.feed.developers.category": "Developers",
+  "discovery.feed.developers.title": "Keys, an API, assistants and webhooks for your own Waylock records.",
+  "discovery.feed.developers.body": "Access keys, the API, an MCP address for Claude and ChatGPT, signed webhooks and two-step sign-in went live on 21 November 2026.",
+  "discovery.feed.first.category": "Release",
+  "discovery.feed.first.title": "Waylock is in internal testing.",
+  "discovery.feed.first.body": "Public installation is not available yet.",
+  "discovery.feed.channel.title": "Waylock guide updates",
+  "discovery.feed.channel.description": "Dated changes to Waylock's public guides and release status."
+}

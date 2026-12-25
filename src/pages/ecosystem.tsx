@@ -2,15 +2,14 @@ import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import {ecosystemCopy, ecosystemGuides, ecosystemLine, ecosystemProducts} from '../content/ecosystem';
+import {pageUrl} from '../i18n/current';
 import {NewTabLink} from '../components/NewTabLink';
 import {PERSON_ID} from '../data/structured-data';
-
-const site = 'https://waylock-docs.aoneahsan.com';
 
 /** Every other Zaions product, with its own site and guides. Prerendered by Docusaurus; links are followed. */
 export default function Ecosystem(): React.JSX.Element {
   const list = {
-    '@context': 'https://schema.org', '@type': 'ItemList', '@id': `${site}/ecosystem/#list`, name: ecosystemCopy.pageTitle,
+    '@context': 'https://schema.org', '@type': 'ItemList', '@id': pageUrl('/ecosystem/#list'), name: ecosystemCopy.pageTitle,
     itemListElement: ecosystemProducts.map((product, index) => ({
       '@type': 'ListItem', position: index + 1,
       item: {'@type': product.category === 'portfolio' ? 'WebSite' : 'SoftwareApplication', name: product.name, url: product.url, description: ecosystemLine(product.id), creator: {'@id': PERSON_ID}},

@@ -1,5 +1,7 @@
 import {readdirSync, readFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {ledgerFile} from '../i18n/files';
+import {DEFAULT_LOCALE, PUBLISHED, localeBase} from '../i18n/locales';
 
 type Gate = {
   status?: string;
@@ -7,6 +9,7 @@ type Gate = {
   signedBuildVersion?: string | null;
   signedBuildVersionCode?: number | null;
   utilityApprovedWords?: Record<string, string>;
+  translationApprovedWords?: Record<string, Record<string, string>>;
 } & Record<string, unknown>;
 
 const required = [
@@ -53,6 +56,15 @@ export async function checkPublication({siteDir, outDir}: {siteDir: string; outD
     ['/guide/account-and-data/', 'accountDataApprovedWords'],
   ] as const) {
     if (gate[key] !== dates[path]?.words) throw new Error(`${path}: rendered words differ from exact Story Gate 4 approval`);
+  }
+  // The same four pages in every other published language: their exact words are approved one language at a time.
+  for (const locale of PUBLISHED.filter(id => id !== DEFAULT_LOCALE)) {
+    const translated = JSON.parse(readFileSync(ledgerFile(siteDir, locale), 'utf8')) as Record<string, {words: string}>;
+    for (const path of ['/sitemap/', '/feed/', '/guide/route-controls/', '/guide/account-and-data/']) {
+      if (!translated[path]?.words || gate.translationApprovedWords?.[locale]?.[path] !== translated[path].words) {
+        throw new Error(`${localeBase(locale)}${path.slice(1)}: rendered words differ from exact Story Gate 4 approval (publication.json, translationApprovedWords)`);
+      }
+    }
   }
   // The legal bar says usage is counted; a build without the ids from the deploy shell counts nothing (2026-11-08 to 11-18).
   const scripts = readdirSync(join(outDir, 'assets/js')).filter(file => file.endsWith('.js'))

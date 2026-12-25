@@ -1,19 +1,20 @@
 import React from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import Interpolate from '@docusaurus/Interpolate';
+import pageDates from '@page-dates';
+import siteWords from '@words/site.json';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {about, journeyStops, websitePath} from '../content/about-developer';
+import {formatGuideDate} from '../content/publication';
+import {currentLanguage, pageUrl} from '../i18n/current';
 import {NewTabLink} from '../components/NewTabLink';
 import {PERSON_ID} from '../data/structured-data';
 import styles from './about-developer.module.css';
 
-const site = 'https://waylock-docs.aoneahsan.com';
-const pageUrl = `${site}/about-developer/`;
-/** The day these words last changed; the page ledger (src/content/page-dates.json) carries the same date. */
-const UPDATED = '2026-12-21';
-
-const day = (iso: string): string => new Intl.DateTimeFormat('en-GB', {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(`${iso}T00:00:00Z`));
+const page = pageUrl('/about-developer/');
+const UPDATED = pageDates['/about-developer/'].updated;
 
 /** Catalogue prose with [label](/path) links: website paths become absolute links to the website, mailto stays. */
 function Rich({text}: {text: string}): React.JSX.Element {
@@ -29,11 +30,11 @@ export default function AboutDeveloper(): React.JSX.Element {
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      {'@type': 'AboutPage', '@id': `${pageUrl}#page`, url: pageUrl, name: about('meta.title'), description: about('meta.description'), inLanguage: 'en-GB',
-        dateModified: UPDATED, isPartOf: {'@id': `${site}/#website`}, about: {'@id': PERSON_ID}, mainEntity: {'@id': PERSON_ID}, breadcrumb: {'@id': `${pageUrl}#breadcrumb`}},
-      {'@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [
-        {'@type': 'ListItem', position: 1, name: 'Waylock guides', item: `${site}/`},
-        {'@type': 'ListItem', position: 2, name: about('crumb'), item: pageUrl},
+      {'@type': 'AboutPage', '@id': `${page}#page`, url: page, name: about('meta.title'), description: about('meta.description'), inLanguage: currentLanguage.htmlLang,
+        dateModified: UPDATED, isPartOf: {'@id': pageUrl('/#website')}, about: {'@id': PERSON_ID}, mainEntity: {'@id': PERSON_ID}, breadcrumb: {'@id': `${page}#breadcrumb`}},
+      {'@type': 'BreadcrumbList', '@id': `${page}#breadcrumb`, itemListElement: [
+        {'@type': 'ListItem', position: 1, name: siteWords['site.title'], item: pageUrl('/')},
+        {'@type': 'ListItem', position: 2, name: about('crumb'), item: page},
       ]},
     ],
   };
@@ -48,7 +49,7 @@ export default function AboutDeveloper(): React.JSX.Element {
           <Heading as="h1" id="page-title">{about('title')}</Heading>
           <p className={styles.lead}>{about('lead')}</p>
           <p className={styles.lead}>{about('lead2')}</p>
-          <p className={styles.updated}>By the Waylock team · Last updated: <time dateTime={UPDATED}>{day(UPDATED)}</time></p>
+          <p className={styles.updated}><Interpolate values={{date: <time dateTime={UPDATED}>{formatGuideDate(UPDATED)}</time>}}>{about('updated')}</Interpolate></p>
           <div className={styles.actions}>
             <NewTabLink href="https://aoneahsan.com/" className="button button--primary button--lg">{about('portfolio')}</NewTabLink>
             <NewTabLink href="https://zaions.com/" className={styles.secondary}>{about('zaions')}</NewTabLink>
@@ -77,7 +78,7 @@ export default function AboutDeveloper(): React.JSX.Element {
           <p>{about('journey.intro')}</p>
           <ol className={styles.route}>
             {journeyStops.map(stop => (
-              <li key={stop}><time dateTime={about(`journey.${stop}.date`)}>{day(about(`journey.${stop}.date`))}</time><p>{about(`journey.${stop}.body`)}</p></li>
+              <li key={stop.id}><time dateTime={stop.date}>{formatGuideDate(stop.date)}</time><p>{about(`journey.${stop.id}.body`)}</p></li>
             ))}
             <li className={styles.next}><span className={styles.when}>{about('journey.next.label')}</span><p><Rich text={about('journey.next.body')}/></p></li>
           </ol>

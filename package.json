@@ -5,13 +5,14 @@
   "packageManager": "yarn@4.19.0",
   "scripts": {
     "start": "docusaurus start",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && docusaurus waylock:content-policy && yarn seo:contract",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus waylock:build && node seo/finish.mjs build docs && docusaurus waylock:content-policy && yarn seo:contract",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "lint": "docusaurus waylock:lint",
     "publish:check": "docusaurus waylock:publish-check",
     "ledger": "docusaurus waylock:ledger",
-    "seo:contract": "node src/build/seo-contract.mts"
+    "words": "docusaurus waylock:words",
+    "seo:contract": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON src/build/seo-contract.mts"
   },
   "dependenciesMeta": {
     "@swc/core": {

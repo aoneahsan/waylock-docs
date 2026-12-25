@@ -7,6 +7,7 @@ import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {contentPolicy} from './content-policy.mts';
+import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, pagePath, type LocaleId} from '../i18n/locales.ts';
 
 const host = 'https://waylock-docs.aoneahsan.com';
 const siteDir = fileURLToPath(new URL('../..', import.meta.url));
@@ -76,7 +77,11 @@ function visibleText(html: string): string {
   if (hiddenDepth === 0) out += body.slice(last);
   return out.replace(/&[#\w]+;/g, ' ').replace(/\s+/g, ' ').trim();
 }
-const wordCount = (text: string) => text.split(' ').filter(word => /[a-z0-9]/i.test(word)).length;
+/** Words as the language itself counts them: Chinese and Japanese put no spaces between theirs. */
+const wordCount = (text: string, locale: LocaleId = DEFAULT_LOCALE) => locale === DEFAULT_LOCALE
+  ? text.split(' ').filter(word => /[a-z0-9]/i.test(word)).length
+  : [...new Intl.Segmenter(locale, {granularity: 'word'}).segment(text)].filter(part => part.isWordLike).length;
+const words = (locale: LocaleId, file: string) => JSON.parse(readFileSync(join(siteDir, 'i18n', locale, 'words', `${file}.json`), 'utf8')) as Record<string, string>;
 
 function jsonLd(html: string, where: string): Node[] {
   const nodes: Node[] = [];
@@ -101,30 +106,33 @@ function checkLinks(html: string, where: string): void {
   }
 }
 
-function checkHome(html: string, nodes: Node[]): void {
+function checkHome(html: string, nodes: Node[], locale: LocaleId): void {
+  const where = localeBase(locale);
+  const home = words(locale, 'home');
   const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
   const text = visibleText(`<body>${main}</body>`);
-  if (wordCount(text) < 500) fail('/', `the docs home shows ${wordCount(text)} visible words in its main content (needs 500)`);
+  if (wordCount(text, locale) < 500) fail(where, `the docs home shows ${wordCount(text, locale)} visible words in its main content (needs 500)`);
   const intro = main.match(/<div\b[^>]*\bid=(?:"home-intro"|home-intro)[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? '';
-  const introWords = wordCount(visibleText(`<body>${intro}</body>`));
-  if (introWords < 150 || introWords > 250) fail('/', `the intro is ${introWords} words (150-250)`);
-  for (const phrase of ['Start here', 'Popular guides', 'Last updated', 'Questions']) if (!text.includes(phrase)) fail('/', `"${phrase}" is not visible`);
+  const introWords = wordCount(visibleText(`<body>${intro}</body>`), locale);
+  // Another language says the same in more or fewer words; the words check holds it to the English text, so only the floor differs.
+  const [least, most] = locale === DEFAULT_LOCALE ? [150, 250] : [100, 400];
+  if (introWords < least || introWords > most) fail(where, `the intro is ${introWords} words (${least}-${most})`);
+  for (const phrase of [home['home.start.heading'], home['home.popular.heading'], words(locale, 'shared')['guide.byline'].split('{date}')[0].trim(), home['home.questions.heading']]) if (!text.includes(phrase)) fail(where, `"${phrase}" is not visible`);
   const steps = main.match(/<ol\b[^>]*\bid=(?:"start-here-steps"|start-here-steps)[\s\S]*?<\/ol>/)?.[0] ?? '';
   const stepCount = (steps.match(/<li\b/g) ?? []).length;
-  if (stepCount < 3 || stepCount > 5) fail('/', `"Start here" has ${stepCount} steps (3-5)`);
+  if (stepCount < 3 || stepCount > 5) fail(where, `"Start here" has ${stepCount} steps (3-5)`);
   const guides = main.match(/<ul\b[^>]*\bid=(?:"popular-guides"|popular-guides)[\s\S]*?<\/ul>/)?.[0] ?? '';
   const guideCount = (guides.match(/<li\b/g) ?? []).length;
-  if (guideCount < 8 || guideCount > 12) fail('/', `"Popular guides" has ${guideCount} links (8-12)`);
+  if (guideCount < 8 || guideCount > 12) fail(where, `"Popular guides" has ${guideCount} links (8-12)`);
   const faq = nodes.find(node => node['@type'] === 'FAQPage');
   const questions = (faq?.mainEntity as Array<{name: string}> | undefined) ?? [];
-  if (questions.length < 4 || questions.length > 6) fail('/', `FAQPage has ${questions.length} questions (4-6)`);
-  for (const {name} of questions) if (!text.includes(name)) fail('/', `FAQ question not visible on the page: ${name}`);
-  for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail('/', `the body does not link the website's ${path}`);
+  if (questions.length < 4 || questions.length > 6) fail(where, `FAQPage has ${questions.length} questions (4-6)`);
+  for (const {name} of questions) if (!text.includes(name)) fail(where, `FAQ question not visible on the page: ${name}`);
+  for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail(where, `the body does not link the website's ${path}`);
 }
 
 /** /about-developer/: an AboutPage about the publisher, the followed portfolio button, and only real, past dates in order. */
-function checkAbout(html: string, nodes: Node[]): void {
-  const where = '/about-developer/';
+function checkAbout(html: string, nodes: Node[], where: string): void {
   const page = nodes.find(node => node['@type'] === 'AboutPage');
   if (!page || (page.mainEntity as {'@id'?: string} | undefined)?.['@id'] !== 'https://aoneahsan.com/#person') fail(where, 'no AboutPage whose mainEntity is the publisher Person');
   if (!nodes.some(node => node['@type'] === 'BreadcrumbList')) fail(where, 'no BreadcrumbList');
@@ -140,6 +148,39 @@ function checkAbout(html: string, nodes: Node[]): void {
   if ([...stops].sort().join() !== stops.join()) fail(where, 'journey stops are out of date order');
 }
 
+/** What makes a page one language's: its own lang and direction, and the same page named in every published language. */
+function checkLanguage(html: string, head: string, route: string, locale: LocaleId): void {
+  const {htmlLang, direction} = LOCALES[locale];
+  const root = attributes(tags(html, 'html')[0] ?? '<html>');
+  if (root.lang !== htmlLang || root.dir !== direction) fail(route, `html is lang=${root.lang} dir=${root.dir}, needs ${htmlLang} ${direction}`);
+  const alternates = tags(head, 'link').map(attributes).filter(({rel, hreflang}) => rel === 'alternate' && hreflang).map(({hreflang, href}) => `${hreflang} ${href}`).sort();
+  const wanted = [...PUBLISHED.map(id => [LOCALES[id].htmlLang, id] as const), ['x-default', DEFAULT_LOCALE] as const]
+    .map(([lang, id]) => `${lang} ${host}${localeBase(id)}${pagePath(route).slice(1)}`).sort();
+  if (alternates.join() !== wanted.join()) fail(route, `hreflang must name exactly ${wanted.join(', ')}`);
+  const og = tags(head, 'meta').map(attributes).find(({property}) => property === 'og:locale')?.content;
+  if (og !== htmlLang.replace('-', '_')) fail(route, `og:locale is ${og}`);
+  for (const [, language] of html.matchAll(/"inLanguage":"([^"]+)"/g)) if (language !== htmlLang) fail(route, `JSON-LD says inLanguage ${language}`);
+}
+
+/** Every language holds the same pages, the feed names its language, and seo/finish.mjs is told of the same list. */
+function checkLanguages(canonicals: ReadonlySet<string>, titles: Map<string, string>): void {
+  const paths = (id: LocaleId): string[] => [...canonicals].map(url => url.slice(host.length)).filter(path => id === DEFAULT_LOCALE ? pagePath(path) === path : path.startsWith(localeBase(id))).map(pagePath).sort();
+  const english = paths(DEFAULT_LOCALE);
+  for (const id of PUBLISHED) {
+    if (paths(id).join() !== english.join()) fail(localeBase(id), 'does not hold the same pages as English');
+    const feed = join(outDir, localeBase(id), 'feed.xml');
+    if (!existsSync(feed) || !readFileSync(feed, 'utf8').includes(`<language>${LOCALES[id].htmlLang}</language>`)) fail(`${localeBase(id)}feed.xml`, 'is missing or names another language');
+    if (id !== DEFAULT_LOCALE) for (const path of english) {
+      const own = titles.get(localeBase(id) + path.slice(1));
+      if (own !== undefined && own === titles.get(path)) fail(localeBase(id) + path.slice(1), `has the English title and description: ${own.slice(0, 80)}`);
+    }
+  }
+  for (const id of Object.keys(LOCALES) as LocaleId[]) if (!PUBLISHED.includes(id) && existsSync(join(outDir, id))) fail(localeBase(id), 'is built but not published');
+  const facts = (JSON.parse(readFileSync(join(siteDir, 'seo/project.seo.json'), 'utf8')) as {locales: string[]}).locales;
+  const list = PUBLISHED.map(id => id === DEFAULT_LOCALE ? LOCALES[id].htmlLang : id);
+  if (facts.join() !== list.join()) fail('seo/project.seo.json', `"locales" must be ${JSON.stringify(list)}, the published list`);
+}
+
 function run(): void {
   if (!existsSync(join(outDir, 'index.html'))) throw new Error(`No build at ${outDir}; run docusaurus build first`);
   const config = readFileSync(join(siteDir, 'docusaurus.config.ts'), 'utf8');
@@ -148,6 +189,7 @@ function run(): void {
   const sitemap = readFileSync(join(outDir, 'sitemap.xml'), 'utf8');
   const listed = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc));
   const canonicals = new Set<string>();
+  const titles = new Map<string, string>();
   for (const file of htmlFiles(outDir)) {
     const rel = relative(outDir, file).replaceAll('\\', '/');
     const html = readFileSync(file, 'utf8');
@@ -156,24 +198,28 @@ function run(): void {
     const policy = head.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/);
     if (policy?.[1] !== contentPolicy(html)) fail(rel, 'the Content-Security-Policy tag is missing or does not match the inline scripts');
     else if (head.search(/<(?:script|style|link)\b/i) < (policy.index ?? 0)) fail(rel, 'something loads before the Content-Security-Policy tag');
-    if (rel === '404.html') {
+    const locale = PUBLISHED.find(id => id !== DEFAULT_LOCALE && rel.startsWith(`${id}/`)) ?? DEFAULT_LOCALE;
+    if (rel === '404.html' || rel === `${locale}/404.html`) {
       if (!/noindex/.test(robots)) fail('/404', 'the 404 page is not noindex');
       continue;
     }
     if (!rel.endsWith('index.html')) {fail(rel, 'a flat .html page makes a second, slashless URL (trailingSlash: true writes x/index.html)'); continue;}
     const route = `/${rel.slice(0, -'index.html'.length)}`;
     if (/<meta[^>]*http-equiv=(?:"refresh"|refresh)/i.test(head)) continue;
-    if (route === searchRoute) {
+    const page = pagePath(route);
+    if (page === searchRoute) {
       if (!/noindex/.test(robots)) fail(route, 'internal search results should be noindex');
       continue;
     }
     if (/noindex/i.test(robots) || /noindex/i.test(head)) fail(route, 'noindex on a public page');
-    if (route.startsWith('/guide/tags/')) fail(route, 'a tag page is built again (tags are retired, SA-P32)');
+    if (page.startsWith('/guide/tags/')) fail(route, 'a tag page is built again (tags are retired, SA-P32)');
     if ((head.match(/<title\b/g) ?? []).length !== 1) fail(route, 'needs exactly one <title>');
     if (tags(head, 'meta').map(attributes).filter(found => found.name === 'description').length !== 1) fail(route, 'needs exactly one meta description');
     const canonical = tags(head, 'link').map(attributes).filter(found => found.rel === 'canonical').map(found => found.href);
     if (canonical.length !== 1 || canonical[0] !== `${host}${route}`) fail(route, `canonical must be exactly ${host}${route}, found ${canonical.join(', ') || 'none'}`);
     canonicals.add(`${host}${route}`);
+    checkLanguage(html, head, route, locale);
+    titles.set(route, `${head.match(/<title[^>]*>([^<]*)/)?.[1] ?? ''} | ${tags(head, 'meta').map(attributes).find(found => found.name === 'description')?.content ?? ''}`);
     const nodes = jsonLd(html, route);
     if (nodes.some(node => JSON.stringify(node).includes('SearchAction'))) fail(route, 'SearchAction in JSON-LD');
     const person = nodes.find(node => node['@id'] === 'https://aoneahsan.com/#person');
@@ -189,14 +235,15 @@ function run(): void {
     if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
     const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
     // 'raise indexing odds', part 3: the aoneahsan.com project page, followed (the link-law check above refuses nofollow).
-    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', '/ecosystem/', '/about-developer/', 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
+    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', `${localeBase(locale)}ecosystem/`, `${localeBase(locale)}about-developer/`, 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
       if (!tags(footer, 'a').some(a => attributes(a).href === target)) fail(route, `the footer does not link ${target}`);
     }
-    if (!visibleText(footer).includes('Waylock — developed with love by the Zaions team')) fail(route, 'the footer credit is missing');
+    if (!visibleText(footer).includes(words(locale, 'site')['footer.credit'])) fail(route, 'the footer credit is missing');
     checkLinks(html, route);
-    if (route === '/') checkHome(html, nodes);
-    if (route === '/about-developer/') checkAbout(html, nodes);
+    if (page === '/') checkHome(html, nodes, locale);
+    if (page === '/about-developer/') checkAbout(html, nodes, route);
   }
+  checkLanguages(canonicals, titles);
   for (const loc of listed) if (!canonicals.has(loc)) fail('sitemap.xml', `${loc} is not a built, indexable, self-canonical page`);
   for (const canonical of canonicals) if (!listed.has(canonical)) fail('sitemap.xml', `${canonical} is missing`);
   const removed = JSON.parse(readFileSync(join(siteDir, 'src/build/seo-removed-paths.json'), 'utf8')) as {paths: string[]};
@@ -211,7 +258,7 @@ function run(): void {
     process.stderr.write(`SEO contract failed (${failures.length}):\n${failures.map(line => `  - ${line}`).join('\n')}\n`);
     process.exit(1);
   }
-  process.stdout.write(`SEO contract passed: ${canonicals.size} indexable pages, sitemap equal to canonicals.\n`);
+  process.stdout.write(`SEO contract passed: ${canonicals.size} indexable pages in ${PUBLISHED.length} language${PUBLISHED.length === 1 ? '' : 's'}, sitemap equal to canonicals.\n`);
 }
 
 run();

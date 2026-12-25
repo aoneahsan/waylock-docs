@@ -1,0 +1,88 @@
+/* The language control, after the header drawn for the website, and what each script needs. */
+html:not(#\#):not(#\#) .language{position:relative}
+html:not(#\#):not(#\#) .language__button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-width:44px;min-height:44px;padding:.4rem .6rem;border:1px solid color-mix(in oklch,#fff 25%,transparent);border-radius:var(--control-radius);background:transparent;color:#fff;font:inherit;font-size:1rem;font-weight:750;cursor:pointer}
+html:not(#\#):not(#\#) .language__button:hover{border-color:var(--sun)}
+html:not(#\#):not(#\#) .language__button svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--sun);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html:not(#\#):not(#\#) .language__button .language__chevron{width:.95rem;height:.95rem;stroke:currentColor}
+html:not(#\#):not(#\#) .language__button[aria-expanded=true] .language__chevron{transform:rotate(180deg)}
+html:not(#\#):not(#\#) .language__panel{position:absolute;z-index:30;inset-block-start:calc(100% + .5rem);inset-inline-end:0;width:min(19rem,calc(100vw - 2rem));max-height:calc(100dvh - 6rem);overflow:auto;padding:.6rem;border:1px solid var(--line);border-radius:var(--panel-radius);background:var(--panel);color:var(--ink);box-shadow:var(--shadow);text-align:start}
+html:not(#\#):not(#\#) .language__panel[hidden]{display:none}
+html:not(#\#):not(#\#) .language--footer .language__panel{inset-block:auto calc(100% + .5rem);inset-inline:0 auto}
+html:not(#\#):not(#\#) .language__title{margin:.3rem .7rem .5rem;color:var(--muted);font-size:1rem;font-weight:600}
+html:not(#\#):not(#\#) .language__list{display:grid;grid-template-columns:1fr 1fr;gap:.15rem;margin:0;padding:0;list-style:none}
+html:not(#\#):not(#\#) .language__list a{display:flex;align-items:center;min-height:44px;padding:.4rem .7rem;border-radius:var(--control-radius);color:var(--ink);text-decoration:none;line-height:1.5}
+html:not(#\#):not(#\#) .language__list :is(a:hover,a[aria-current]){background:var(--panel-muted)}
+html:not(#\#):not(#\#) .language__list a[aria-current]{border-inline-start:3px solid var(--sun-strong);font-weight:750}
+html:not(#\#):not(#\#) .language__list a:focus-visible{outline:3px solid var(--sun-strong);outline-offset:-3px}
+/* Every name starts at the same edge, whichever way it is written. */
+html[dir=ltr]:not(#\#):not(#\#) .language__list a[dir=rtl],html[dir=rtl]:not(#\#):not(#\#) .language__list a[dir=ltr]{justify-content:flex-end}
+html:not(#\#):not(#\#) .language--menu{margin-top:1rem;padding-top:.6rem;border-top:1px solid var(--line)}
+/* Infima hides header items under 997px; the globe stays, as the Appearance button does. */
+html:not(#\#):not(#\#) .navbar__items--right>.navbar__item.language-item:not(#\#):not(#\#){display:flex;align-items:center;padding:0 .25rem}
+html:not(#\#):not(#\#) .footer__last-line{display:flex;flex-direction:column;align-items:center;gap:1rem}
+@media(max-width:519.98px){
+  html:not(#\#):not(#\#) .language--header .language__name{display:none}
+  html:not(#\#):not(#\#) .language--header{position:static}
+  /* Menu, mark, globe, Appearance and search stand in one row from 320: the search field gives up the width. */
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) [class*=searchBarContainer_]{margin-inline:8px 0}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .waylock-theme-item button{margin-inline:0}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input{width:clamp(72px,calc(100vw - 244px),9rem)}
+  html:not(#\#):not(#\#) .language--header .language__panel{inset-inline:1rem;inset-block-start:calc(100% + .25rem);width:auto}
+}
+/* The narrowest phones show the magnifier alone, and the field takes the globe's place while someone types. */
+@media(max-width:359.98px){
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input::placeholder{color:transparent}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item):has(.navbar__search-input:focus) .language-item:not(#\#):not(#\#){display:none}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:124px}
+}
+@media(min-width:701px){
+  html:not(#\#):not(#\#) .footer__last-line{flex-direction:row;justify-content:space-between}
+  html:not(#\#):not(#\#) .language__title{font-size:.8rem}
+}
+/* The full menu starts at 997px; until there is room for it all, the mark stands for the name and labels keep to one line. */
+@media(min-width:997px) and (max-width:1279.98px){
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__title{display:none}
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__link{white-space:nowrap}
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__item.navbar__link{padding-inline:.5rem}
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__search-input{width:8.5rem}
+}
+
+/* A sign that points onward points the other way where the text runs from the right. */
+[dir=rtl] .go{display:inline-block;transform:scaleX(-1)}
+/* The search box is marked left to right by its plugin: one magnifier, before the words, and the clear button after them. */
+.search-box{display:contents}
+[dir=rtl] .search-box .navbar__search-input:not(#\#):not(#\#){background-image:none}
+html[dir=rtl] .search-box [class*=searchClearButton_]:not(#\#){inset-inline:.8rem auto}
+
+/* The two typefaces draw Latin letters; each script brings its own beside them, loaded only in its language. */
+html:lang(zh-Hans){--script-face:'Noto Sans SC'}
+html:lang(hi){--script-face:'Noto Sans Devanagari'}
+html:lang(ar){--script-face:'Noto Sans Arabic'}
+html:lang(ja){--script-face:'Noto Sans JP';word-break:auto-phrase}
+html:lang(ur){--script-face:'Noto Nastaliq Urdu'}
+/* Joined and full-width letters take no letter-spacing, and stand taller than the Latin headings allow. */
+html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)) :not(#\#):not(#\#):not(pre *){letter-spacing:0!important}
+html:is(:lang(zh-Hans),:lang(ja)) :is(h1,h2,h3,h4){line-height:1.25!important}
+html:is(:lang(hi),:lang(ar)) :is(h1,h2,h3,h4){line-height:1.4!important}
+html:lang(ur) :is(h1,h2,h3,h4){line-height:2.2!important}
+/* Nastaliq climbs far above its line: the largest title is set smaller and starts lower. */
+html:lang(ur):not(#\#):not(#\#) .guide-shell h1{font-size:clamp(2.1rem,4.4vw,3.4rem)!important;padding-block-start:.35em}
+html:lang(ur) :is(p,li,dt,dd,td,th,a,button,label,summary,span,small,b):not(pre *){line-height:2.1!important}
+/* Labels this small are drawn for Latin capitals; these scripts need more height to be read. */
+@media(min-width:701px){
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-home-sidebar .side-heading,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-home-sidebar .side-status,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-shell .eyebrow,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-shell .breadcrumbs,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-shell .group-index,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-shell .notice-label,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-group .group-heading>span,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .guide-cards b,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .eco-band__kicker,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .theme-panel .theme-card,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .theme-panel .theme-kicker,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .theme-panel .theme-intro,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) .theme-panel .theme-axis h3,
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) [class*=kicker_],
+  html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)):not(#\#):not(#\#) [class*=eyebrow_]{font-size:.86rem}
+}

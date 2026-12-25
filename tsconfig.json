@@ -21,6 +21,12 @@
     "paths": {
       "@site/*": [
         "./*"
+      ],
+      "@words/*": [
+        "./i18n/en/words/*"
+      ],
+      "@page-dates": [
+        "./src/content/page-dates.json"
       ]
     }
   },

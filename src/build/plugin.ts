@@ -2,14 +2,24 @@ import type {LoadContext, Plugin} from '@docusaurus/types';
 import {writeContentPolicy} from './content-policy.mts';
 import {findContentFailures} from './content-lint';
 import {checkPublication} from './publish-check';
-import {printLedger, verifyAndWriteSiteOutput} from './site-output';
+import {updateLedger, verifyAndWriteSiteOutput} from './site-output';
+import {buildLanguages} from './build-languages';
+import {checkWords, countWords} from './words-check';
+import {DEFAULT_LOCALE, LOCALES, isLocale, type LocaleId} from '../i18n/locales';
+
+/** The languages a command was asked for: the one named, or every one but English. */
+function asked(name?: string): LocaleId[] {
+  if (name === undefined) return (Object.keys(LOCALES) as LocaleId[]).filter(id => id !== DEFAULT_LOCALE);
+  if (!isLocale(name)) throw new Error(`${name} is not one of: ${Object.keys(LOCALES).join(', ')}`);
+  return [name];
+}
 
 /** The site's own build steps: page-ledger checks and generated files after a build, plus the lint and deploy-gate commands. */
-export default function waylockBuildPlugin({siteDir, outDir}: LoadContext): Plugin {
+export default function waylockBuildPlugin({siteDir, outDir, i18n}: LoadContext): Plugin {
   return {
     name: 'waylock-build',
     postBuild() {
-      verifyAndWriteSiteOutput({siteDir, outDir});
+      verifyAndWriteSiteOutput({siteDir, outDir, locale: i18n.currentLocale as LocaleId});
     },
     extendCli(cli) {
       cli.command('waylock:lint').description('Refuse editorial markers, forbidden files and credential-like text in shipped sources.').action(() => {
@@ -28,8 +38,21 @@ export default function waylockBuildPlugin({siteDir, outDir}: LoadContext): Plug
       cli.command('waylock:content-policy').description('Write the Content-Security-Policy tag into every built page.').action(() => {
         process.stdout.write(`Content policy written to ${writeContentPolicy(outDir)} pages.\n`);
       });
-      cli.command('waylock:ledger').description('Print the page ledger the current build/ needs.').action(() => {
-        printLedger({siteDir, outDir});
+      cli.command('waylock:ledger [locale] [day]').description('Print the page ledger the English build needs, or record another language\'s pages under a day.').action((locale: string = DEFAULT_LOCALE, day?: string) => {
+        process.stdout.write(updateLedger({siteDir, outDir, locale: asked(locale)[0], day}));
+      });
+      cli.command('waylock:build').description('Build every published language, English first.').action(() => {
+        buildLanguages(siteDir);
+      });
+      cli.command('waylock:words [locale]').description('Hold one language, or all of them, to the English words and guides.').action((locale?: string) => {
+        const {catalogues, guides, files} = countWords(siteDir);
+        const total = guides + Object.values(catalogues).reduce((sum, count) => sum + count, 0);
+        process.stdout.write(`One language is ${Object.keys(catalogues).length} words files and ${files} guides, about ${total} words.\n`);
+        for (const id of asked(locale)) {
+          const failures = checkWords(siteDir, id);
+          process.stdout.write(`${id}: ${failures.length ? `${failures.length} to fix\n${failures.join('\n')}` : 'every key and guide is in place'}\n`);
+          if (failures.length) process.exitCode = 1;
+        }
       });
     },
   };

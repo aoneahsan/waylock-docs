@@ -1,9 +1,10 @@
 import publication from './publication.json';
-import pageDates from './page-dates.json';
+import pageDates from '@page-dates';
+import {currentLanguage} from '../i18n/current';
 
 /** Formats a stored YYYY-MM-DD day the way every Waylock guide prints a date. */
 export function formatGuideDate(day: string): string {
-  return new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'})
+  return new Intl.DateTimeFormat(currentLanguage.format, {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'})
     .format(new Date(`${day}T00:00:00Z`));
 }
 

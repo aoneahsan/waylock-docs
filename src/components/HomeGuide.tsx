@@ -1,9 +1,8 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import words from '@words/home.json';
 import {concepts, firstDelivery, firstRun, firstTrip, glossary, onTheRoad, setup, type GuideStep, type GuideTerm} from '../content/home-guide';
 import {aboutGuides, plansInPractice, troubleshooting} from '../content/home-help';
-
-const slug = (text: string): string => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 
 /** A numbered section heading in the home's existing group style. */
 function Heading({id, index, title, lead}: {id: string; index: string; title: string; lead?: React.ReactNode}): React.JSX.Element {
@@ -12,7 +11,7 @@ function Heading({id, index, title, lead}: {id: string; index: string; title: st
 
 /** Numbered task cards, the same markup as "Start here". */
 function Steps({id, steps}: {id: string; steps: GuideStep[]}): React.JSX.Element {
-  return <ol>{steps.map(step => <li key={step.title}><h3 id={`${id}-${slug(step.title)}`}>{step.title}</h3><p>{step.text}</p></li>)}</ol>;
+  return <ol>{steps.map(step => <li key={step.id}><h3 id={`${id}-${step.id}`}>{step.title}</h3><p>{step.text}</p></li>)}</ol>;
 }
 
 /** Terms and their meanings, in the questions list style. */
@@ -25,14 +24,14 @@ export function HomeGettingStarted(): React.JSX.Element {
   return <>
     <section id="setup" className="guide-about" aria-labelledby="setup-title">
       <Heading id="setup" index={setup.index} title={setup.heading}/>
-      {setup.paragraphs.map(text => <p key={text.slice(0, 24)}>{text}</p>)}
+      {setup.paragraphs.map(text => <p key={text}>{text}</p>)}
     </section>
     <section id="first-run" className="guide-group guide-steps" aria-labelledby="first-run-title">
       <Heading id="first-run" index={firstRun.index} title={firstRun.heading} lead={firstRun.intro}/>
       <Steps id="first-run" steps={firstRun.steps}/>
     </section>
     <section id="first-delivery" className="guide-group guide-steps" aria-labelledby="first-delivery-title">
-      <Heading id="first-delivery" index={firstDelivery.index} title={firstDelivery.heading} lead={<>{firstDelivery.intro} <Link to="/guide/route-controls/">Route controls</Link></>}/>
+      <Heading id="first-delivery" index={firstDelivery.index} title={firstDelivery.heading} lead={<>{firstDelivery.intro} <Link to="/guide/route-controls/">{words['home.link.routeControls']}</Link></>}/>
       <Steps id="first-delivery" steps={firstDelivery.steps}/>
     </section>
     <section id="first-trip" className="guide-group guide-steps" aria-labelledby="first-trip-title">
@@ -53,7 +52,7 @@ export function HomeReference(): React.JSX.Element {
   return <>
     <section id="concepts" className="guide-questions" aria-labelledby="concepts-title">
       <h2 id="concepts-title">{concepts.heading}</h2>
-      {concepts.items.map(item => <React.Fragment key={item.term}><h3 id={`concepts-${slug(item.term)}`}>{item.term}</h3><p>{item.text}</p></React.Fragment>)}
+      {concepts.items.map(item => <React.Fragment key={item.id}><h3 id={`concepts-${item.id}`}>{item.term}</h3><p>{item.text}</p></React.Fragment>)}
     </section>
     <section id="glossary" className="guide-questions" aria-labelledby="glossary-title">
       <h2 id="glossary-title">{glossary.heading}</h2>
@@ -62,18 +61,18 @@ export function HomeReference(): React.JSX.Element {
     <section id="troubleshooting" className="guide-questions" aria-labelledby="troubleshooting-title">
       <h2 id="troubleshooting-title">{troubleshooting.heading}</h2>
       <p>{troubleshooting.intro}</p>
-      {troubleshooting.groups.map(group => <React.Fragment key={group.heading}><h3 id={`troubleshooting-${slug(group.heading)}`}>{group.heading}</h3><Terms rows={group.rows}/></React.Fragment>)}
-      <p>{troubleshooting.support} <Link to="/guide/account-and-data/">Account and data</Link></p>
+      {troubleshooting.groups.map(group => <React.Fragment key={group.id}><h3 id={`troubleshooting-${group.id}`}>{group.heading}</h3><Terms rows={group.rows}/></React.Fragment>)}
+      <p>{troubleshooting.support} <Link to="/guide/account-and-data/">{words['home.link.account']}</Link></p>
     </section>
     <section id="plans-in-practice" className="guide-about" aria-labelledby="plans-in-practice-title">
       <h2 id="plans-in-practice-title">{plansInPractice.heading}</h2>
-      {plansInPractice.paragraphs.map(text => <p key={text.slice(0, 24)}>{text}</p>)}
-      <p className="link-alone"><a href="https://waylock.aoneahsan.com/plans">Plans and prices on the website</a></p>
+      {plansInPractice.paragraphs.map(text => <p key={text}>{text}</p>)}
+      <p className="link-alone"><a href="https://waylock.aoneahsan.com/plans">{words['home.link.plans']}</a></p>
     </section>
     <section id="these-guides" className="guide-about" aria-labelledby="these-guides-title">
       <h2 id="these-guides-title">{aboutGuides.heading}</h2>
-      {aboutGuides.paragraphs.map(text => <p key={text.slice(0, 24)}>{text}</p>)}
-      <p><Link to="/guide/release-status/">Release status</Link> · <Link to="/feed/">Updates</Link> · <Link to="/sitemap/">Every guide</Link></p>
+      {aboutGuides.paragraphs.map(text => <p key={text}>{text}</p>)}
+      <p><Link to="/guide/release-status/">{words['home.link.release']}</Link> · <Link to="/feed/">{words['home.link.updates']}</Link> · <Link to="/sitemap/">{words['home.link.every']}</Link></p>
     </section>
   </>;
 }

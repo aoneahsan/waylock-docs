@@ -1,64 +1,21 @@
-import {translate} from '@docusaurus/Translate';
+import words from '@words/shared.json';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 
 import {holdPage} from './holdPage';
+import {openStorage} from './storage';
 
 /**
  * The one Appearance control for the guides (D-102): the Waylock website's panel, axes and words, opened from the
  * header button in docusaurus.config.ts. static/appearance-prepaint.js applies the saved choices before paint.
  */
 type Axis = {key: string; attr: string; def: string; values: string[]};
-type Storage = {setSync: (key: string, value: unknown, options: {storage: 'localStorage'}) => void};
-
-const words: Record<string, string> = {
-  'theme.title': translate({id: 'theme.title', message: 'Appearance'}),
-  'theme.intro': translate({id: 'theme.intro', message: 'Choose how these guides look on this device.'}),
-  'theme.yourView': translate({id: 'theme.yourView', message: 'Your view'}),
-  'theme.close': translate({id: 'theme.close', message: 'Close appearance panel'}),
-  'theme.reset': translate({id: 'theme.reset', message: 'Reset appearance'}),
-  'theme.axis.appearance': translate({id: 'theme.axis.appearance', message: 'Appearance'}),
-  'theme.axis.palette': translate({id: 'theme.axis.palette', message: 'Colour treatment'}),
-  'theme.axis.radius': translate({id: 'theme.axis.radius', message: 'Corner shape'}),
-  'theme.axis.density': translate({id: 'theme.axis.density', message: 'Density'}),
-  'theme.axis.type-scale': translate({id: 'theme.axis.type-scale', message: 'Text size'}),
-  'theme.axis.font': translate({id: 'theme.axis.font', message: 'Typeface'}),
-  'theme.axis.surface-style': translate({id: 'theme.axis.surface-style', message: 'Panel background'}),
-  'theme.axis.motion': translate({id: 'theme.axis.motion', message: 'Motion'}),
-  'theme.axis.sound': translate({id: 'theme.axis.sound', message: 'Sound'}),
-  'theme.appearance-system': translate({id: 'theme.appearance-system', message: 'System'}),
-  'theme.appearance-light': translate({id: 'theme.appearance-light', message: 'Light'}),
-  'theme.appearance-dark': translate({id: 'theme.appearance-dark', message: 'Dark'}),
-  'theme.palette-atlas': translate({id: 'theme.palette-atlas', message: 'Atlas · warm route'}),
-  'theme.palette-tide': translate({id: 'theme.palette-tide', message: 'Tide · cool blue'}),
-  'theme.palette-orchid': translate({id: 'theme.palette-orchid', message: 'Orchid · violet'}),
-  'theme.radius-none': translate({id: 'theme.radius-none', message: 'Square'}),
-  'theme.radius-small': translate({id: 'theme.radius-small', message: 'Small'}),
-  'theme.radius-medium': translate({id: 'theme.radius-medium', message: 'Medium'}),
-  'theme.radius-large': translate({id: 'theme.radius-large', message: 'Large'}),
-  'theme.radius-full': translate({id: 'theme.radius-full', message: 'Round'}),
-  'theme.density-compact': translate({id: 'theme.density-compact', message: 'Compact'}),
-  'theme.density-comfortable': translate({id: 'theme.density-comfortable', message: 'Comfortable'}),
-  'theme.density-spacious': translate({id: 'theme.density-spacious', message: 'Spacious'}),
-  'theme.type-scale-small': translate({id: 'theme.type-scale-small', message: 'Small'}),
-  'theme.type-scale-medium': translate({id: 'theme.type-scale-medium', message: 'Medium'}),
-  'theme.type-scale-large': translate({id: 'theme.type-scale-large', message: 'Large'}),
-  'theme.font-bricolage': translate({id: 'theme.font-bricolage', message: 'Bricolage'}),
-  'theme.font-dm-sans': translate({id: 'theme.font-dm-sans', message: 'DM Sans'}),
-  'theme.surface-style-solid': translate({id: 'theme.surface-style-solid', message: 'Solid'}),
-  'theme.surface-style-translucent': translate({id: 'theme.surface-style-translucent', message: 'Translucent'}),
-  'theme.motion-system': translate({id: 'theme.motion-system', message: 'System'}),
-  'theme.motion-full': translate({id: 'theme.motion-full', message: 'Full'}),
-  'theme.motion-reduced': translate({id: 'theme.motion-reduced', message: 'Reduced'}),
-  'theme.sound-off': translate({id: 'theme.sound-off', message: 'Off'}),
-  'theme.sound-on': translate({id: 'theme.sound-on', message: 'On'}),
-};
 
 let panel: HTMLElement | null = null;
 /** Gives the page back after the panel covered it. */
 let release: (() => void) | null = null;
 let audio: AudioContext | null = null;
-let storage: Promise<Storage> | null = null;
 
+const text = (key: string): string => (words as Record<string, string>)[key];
 const root = (): HTMLElement => document.documentElement;
 const axes = (): Axis[] => (window as Window & {WAYLOCK_AXES?: Axis[]}).WAYLOCK_AXES ?? [];
 const resolve = (value: string): string =>
@@ -73,9 +30,7 @@ function make<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', tex
 
 /** Saved through strata-storage under the website's keys (waylock:pref:<axis>), which the pre-paint script reads. */
 function save(key: string, value: string): void {
-  storage ??= import('strata-storage').then(({defineStorage}) =>
-    defineStorage({namespace: 'waylock', keyPrefix: false, adapters: {localStorage: {}}, defaultStorages: ['localStorage']}) as unknown as Storage);
-  void storage.then(store => store.setSync(`pref:${key}`, value, {storage: 'localStorage'})).catch(() => undefined);
+  void openStorage().then(store => store.setSync(`pref:${key}`, value, {storage: 'localStorage'})).catch(() => undefined);
 }
 
 function showResolved(preference: string): void {
@@ -150,7 +105,7 @@ function build(): HTMLElement {
   const options = make('div', 'theme-options');
   for (const axis of axes()) {
     const field = make('section', 'theme-axis');
-    const heading = make('h3', '', words[`theme.axis.${axis.key}`]);
+    const heading = make('h3', '', text(`theme.axis.${axis.key}`));
     heading.id = `axis-${axis.key}`;
     const cards = make('div', 'theme-cards');
     cards.setAttribute('role', 'radiogroup');
@@ -162,7 +117,7 @@ function build(): HTMLElement {
       card.dataset.value = value;
       card.setAttribute('role', 'radio');
       preview(axis, value, card);
-      card.append(make('span', '', words[`theme.${axis.key}-${value}`]));
+      card.append(make('span', '', text(`theme.${axis.key}-${value}`)));
       card.addEventListener('click', () => applyAxis(axis, value));
       cards.append(card);
     }

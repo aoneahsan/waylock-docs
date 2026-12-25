@@ -1,5 +1,5 @@
 import React from 'react';
-import {translate} from '@docusaurus/Translate';
+import words from '@words/shared.json';
 
 type NewTabLinkProps = React.ComponentProps<'a'>;
 
@@ -8,7 +8,7 @@ export function NewTabLink({children, rel = 'noopener', ...props}: NewTabLinkPro
   return (
     <a {...props} target="_blank" rel={rel}>
       {children}
-      <span className="sr-only"> {translate({id: 'link.newTab', message: '(opens in a new tab)'})}</span>
+      <span className="sr-only"> {words['link.newTab']}</span>
     </a>
   );
 }
