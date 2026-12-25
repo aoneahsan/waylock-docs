@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "ガイドの更新情報",
+  "discovery.feed.description": "Waylock のガイドと公開状況の変更を、日付付きで新しい順に載せています。変わったガイドへのリンクもあります。同じ内容を RSS フィードでも配信しています。",
+  "discovery.feed.introDated": "下に、ガイドの更新を新しい順に並べています。今の状況は、それぞれのガイドを開いて確かめてください。更新情報はその日の変更を記録したもので、ガイドはそのあとも変わることがあります。",
+  "discovery.feed.rss": "RSS を購読",
+  "discovery.feed.home.category": "ガイド",
+  "discovery.feed.home.title": "ガイドのホームに、準備、最初の作業、困ったときの対処を加えました。",
+  "discovery.feed.home.body": "最初のルートの前に必要なもの、初めての配達と旅程の手順、ルートの考え方、用語集、アプリに出るメッセージの一覧を、概要に加えました。",
+  "discovery.feed.developers.category": "開発者",
+  "discovery.feed.developers.title": "自分の Waylock の記録に使える、キー、API、アシスタント、Webhook。",
+  "discovery.feed.developers.body": "アクセスキー、API、Claude と ChatGPT 用の MCP アドレス、署名付き Webhook、2段階ログインを、2026年11月21日に公開しました。",
+  "discovery.feed.first.category": "リリース",
+  "discovery.feed.first.title": "Waylock は内部テスト中です。",
+  "discovery.feed.first.body": "一般向けのインストールはまだできません。",
+  "discovery.feed.channel.title": "Waylock ガイドの更新情報",
+  "discovery.feed.channel.description": "Waylock の公開ガイドと公開状況の、日付付きの変更。"
+}

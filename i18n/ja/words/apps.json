@@ -1,0 +1,15 @@
+{
+  "web.name": "Waylock ウェブサイト",
+  "web.title": "ウェブサイト",
+  "web.text": "Waylock でできること、プラン、アカウント。",
+  "web.cta": "ウェブサイトを開く",
+  "docs.name": "ガイド",
+  "docs.title": "このガイド",
+  "docs.text": "計画中のルート操作と、Android 版の公開状況。",
+  "docs.cta": "ガイドを読む",
+  "page.title": "Waylock を入手",
+  "page.metaTitle": "Waylock を入手: ウェブサイトとこのガイド",
+  "page.description": "今 Waylock が公開されている場所は、ウェブサイトとこのガイドです。Android アプリは Google Play で内部テスト中のため、まだここには載せていません。",
+  "page.lead": "Android 版 Waylock は内部テスト中のため、まだここには載せていません。ウェブサイトで内容を読み、このガイドも別のタブに開いておいてください。",
+  "page.here": "今読んでいるページです"
+}
