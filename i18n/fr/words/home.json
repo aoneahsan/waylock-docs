@@ -231,7 +231,7 @@
   "home.aboutGuides.heading": "Comment ces guides sont écrits et tenus à jour",
   "home.aboutGuides.p1": "Chaque guide décrit ici la version Android en test interne. Les écrans et les messages viennent de l’application elle-même, mais aucune des commandes d’itinéraire n’a encore réussi les vérifications sur appareil nécessaires pour annoncer une version : lisez donc les étapes comme la façon dont l’application est conçue pour se comporter.",
   "home.aboutGuides.p2": "Chaque page montre la date de son dernier changement, et un changement daté apparaît aussi sur la page Mises à jour et dans le flux RSS. Quand l’état de la version bouge, le guide sur l’état de la version change d’abord, et le reste suit.",
-  "home.aboutGuides.p3": "Les guides sont d’abord écrits en anglais, avec l’orthographe britannique, comme l’application et le site web. Waylock est créé par Ahsan Mahmood sous le nom Zaions, et l’équipe répond à l’adresse d’assistance ci-dessous.",
+  "home.aboutGuides.p3": "Les guides existent en dix langues, comme l’application et le site web. Waylock est créé par Ahsan Mahmood sous le nom Zaions, et l’équipe répond à l’adresse d’assistance ci-dessous.",
   "home.link.routeControls": "Commandes d’itinéraire",
   "home.link.account": "Compte et données",
   "home.link.plans": "Formules et prix sur le site web",

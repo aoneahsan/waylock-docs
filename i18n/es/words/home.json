@@ -231,7 +231,7 @@
   "home.aboutGuides.heading": "Cómo se escriben y se mantienen estas guías",
   "home.aboutGuides.p1": "Todas las guías de aquí describen la versión para Android en pruebas internas. Las pantallas y los mensajes salen de la propia app, pero ningún control de ruta ha superado las pruebas en dispositivos que hacen falta para darlo por publicado, así que lee los pasos como la forma en que la app debe comportarse.",
   "home.aboutGuides.p2": "Cada página muestra la fecha de su último cambio, y un cambio con fecha también aparece en la página de Novedades y en el canal RSS. Cuando se mueve el estado del lanzamiento, primero cambia esa guía y después las demás.",
-  "home.aboutGuides.p3": "El texto original de las guías está en inglés, con ortografía británica, igual que el de la app y el sitio web. Waylock lo hace Ahsan Mahmood con el nombre Zaions, y el equipo responde en la dirección de soporte de abajo.",
+  "home.aboutGuides.p3": "Las guías están en diez idiomas, igual que la app y el sitio web. Waylock lo hace Ahsan Mahmood con el nombre Zaions, y el equipo responde en la dirección de soporte de abajo.",
   "home.link.routeControls": "Controles de ruta",
   "home.link.account": "Cuenta y datos",
   "home.link.plans": "Planes y precios en el sitio web",

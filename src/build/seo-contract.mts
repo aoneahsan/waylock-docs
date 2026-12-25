@@ -117,7 +117,9 @@ function checkHome(html: string, nodes: Node[], locale: LocaleId): void {
   // Another language says the same in more or fewer words; the words check holds it to the English text, so only the floor differs.
   const [least, most] = locale === DEFAULT_LOCALE ? [150, 250] : [100, 400];
   if (introWords < least || introWords > most) fail(where, `the intro is ${introWords} words (${least}-${most})`);
-  for (const phrase of [home['home.start.heading'], home['home.popular.heading'], words(locale, 'shared')['guide.byline'].split('{date}')[0].trim(), home['home.questions.heading']]) if (!text.includes(phrase)) fail(where, `"${phrase}" is not visible`);
+  // The page's text has every space folded to a plain one; French writes narrow no-break ones, so the words are folded alike.
+  const shows = (phrase: string) => text.includes(phrase.replace(/\s+/g, ' ').trim());
+  for (const phrase of [home['home.start.heading'], home['home.popular.heading'], words(locale, 'shared')['guide.byline'].split('{date}')[0].trim(), home['home.questions.heading']]) if (!shows(phrase)) fail(where, `"${phrase}" is not visible`);
   const steps = main.match(/<ol\b[^>]*\bid=(?:"start-here-steps"|start-here-steps)[\s\S]*?<\/ol>/)?.[0] ?? '';
   const stepCount = (steps.match(/<li\b/g) ?? []).length;
   if (stepCount < 3 || stepCount > 5) fail(where, `"Start here" has ${stepCount} steps (3-5)`);
@@ -127,7 +129,7 @@ function checkHome(html: string, nodes: Node[], locale: LocaleId): void {
   const faq = nodes.find(node => node['@type'] === 'FAQPage');
   const questions = (faq?.mainEntity as Array<{name: string}> | undefined) ?? [];
   if (questions.length < 4 || questions.length > 6) fail(where, `FAQPage has ${questions.length} questions (4-6)`);
-  for (const {name} of questions) if (!text.includes(name)) fail(where, `FAQ question not visible on the page: ${name}`);
+  for (const {name} of questions) if (!shows(name)) fail(where, `FAQ question not visible on the page: ${name}`);
   for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail(where, `the body does not link the website's ${path}`);
 }
 

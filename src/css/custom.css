@@ -124,9 +124,10 @@ html:not(#\#):not(#\#) .guide-popular li a,
 html:not(#\#):not(#\#) .link-alone > a,
 html:not(#\#):not(#\#) .button { display: inline-flex; align-items: center; min-width: var(--waylock-target); min-height: var(--waylock-target); }
 html:not(#\#):not(#\#) .waylock-index-card h2 a,
-html:not(#\#):not(#\#) .navbar__items .navbar__link,
 html:not(#\#):not(#\#) .table-of-contents__link { display: inline-flex; align-items: center; min-width: var(--waylock-target); min-height: var(--waylock-target); }
 html:not(#\#):not(#\#) .table-of-contents li { margin-block: 0; }
+/* Only where the theme shows the header's links: under 997px it hides them, and a display set here would bring them back over the header. */
+@media (min-width: 997px) { html:not(#\#):not(#\#) .navbar__items .navbar__link { display: inline-flex; align-items: center; min-width: var(--waylock-target); min-height: var(--waylock-target); } }
 /* A found word is marked inside its link, so this one stays ordinary text: a flex box would drop the spaces round the mark. */
 html:not(#\#):not(#\#) [class*=searchResultItem_] h2 a { display: inline-block; min-width: var(--waylock-target); min-height: var(--waylock-target); padding-block: .5rem; }
 html:not(#\#):not(#\#) [class*=searchQueryInput_] { min-height: var(--waylock-target); }

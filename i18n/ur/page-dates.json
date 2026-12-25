@@ -1,0 +1,217 @@
+{
+  "/": {
+    "updated": "2026-12-25",
+    "words": "d7b09e2d8321e710",
+    "source": "8d9084e494590e22"
+  },
+  "/guide/release-status/": {
+    "updated": "2026-12-25",
+    "words": "424c19a9470b4402",
+    "source": "faac7041e48bef0d"
+  },
+  "/guide/route-controls/": {
+    "updated": "2026-12-25",
+    "words": "ea4b34bbdc4ffb22",
+    "source": "f2d8ba0d2b0b1800"
+  },
+  "/guide/account-and-data/": {
+    "updated": "2026-12-25",
+    "words": "2a25ccf92d3f80f0",
+    "source": "76a3f6cd96a91762"
+  },
+  "/sitemap/": {
+    "updated": "2026-12-25",
+    "words": "cf31787dc38a107c",
+    "source": "66e6e3a206e1bd5b"
+  },
+  "/feed/": {
+    "updated": "2026-12-25",
+    "words": "92d38f15e1e688f9",
+    "source": "7a990009be54add0"
+  },
+  "/apps/": {
+    "updated": "2026-12-25",
+    "words": "737842fe252d18ce",
+    "source": "7b9c60e629f1e117"
+  },
+  "/ecosystem/": {
+    "updated": "2026-12-25",
+    "words": "f80f9979e71bb0d7",
+    "source": "0b683adc73d72dd1"
+  },
+  "/about-developer/": {
+    "updated": "2026-12-25",
+    "words": "c29ecdcbedb553a0",
+    "source": "c2758ed21a362809"
+  },
+  "/guide/white-label/": {
+    "updated": "2026-12-25",
+    "words": "53bb66fb395fee26",
+    "source": "bb06700cc63012fa"
+  },
+  "/guide/white-label/delivery/": {
+    "updated": "2026-12-25",
+    "words": "93bcb23ee0852e38",
+    "source": "af27a5cacb5d5ab8"
+  },
+  "/guide/white-label/faq/": {
+    "updated": "2026-12-25",
+    "words": "305a3dec20d371f7",
+    "source": "13eb781ae6a9818c"
+  },
+  "/guide/white-label/setup/": {
+    "updated": "2026-12-25",
+    "words": "3e19bdcd2d11c584",
+    "source": "c892b91caad5d0af"
+  },
+  "/guide/white-label/updates/": {
+    "updated": "2026-12-25",
+    "words": "92c5081ffdd6582d",
+    "source": "c5a9339a787d93c1"
+  },
+  "/guide/white-label/verify/": {
+    "updated": "2026-12-25",
+    "words": "5ccfccd19e77bf61",
+    "source": "558f3d438b84d6fd"
+  },
+  "/guide/developers/": {
+    "updated": "2026-12-25",
+    "words": "9041368683eccb53",
+    "source": "f84a8bf1b4176991"
+  },
+  "/guide/developers/access-keys/": {
+    "updated": "2026-12-25",
+    "words": "75bc204c5a055ec9",
+    "source": "c949f9be991c481c"
+  },
+  "/guide/developers/api/": {
+    "updated": "2026-12-25",
+    "words": "431e8271a9e1ea4b",
+    "source": "ddc136dd748c84c6"
+  },
+  "/guide/developers/assistants/": {
+    "updated": "2026-12-25",
+    "words": "c66560df6d9c83e4",
+    "source": "f529078ee30ed77c"
+  },
+  "/guide/developers/changelog/": {
+    "updated": "2026-12-25",
+    "words": "9c957fa6e037f026",
+    "source": "0fc276c0a3daffa3"
+  },
+  "/guide/developers/two-step-sign-in/": {
+    "updated": "2026-12-25",
+    "words": "ff7e7428b4c9a78a",
+    "source": "be01c0843bc0300a"
+  },
+  "/guide/developers/webhooks/": {
+    "updated": "2026-12-25",
+    "words": "670a0d892bb8add8",
+    "source": "a64e6f310672f5e1"
+  },
+  "/guide/compare/": {
+    "updated": "2026-12-25",
+    "words": "ff3db24b98f0b7a2",
+    "source": "d1601783c17981e3"
+  },
+  "/guide/compare/furkot/": {
+    "updated": "2026-12-25",
+    "words": "521520b7a15e2b36",
+    "source": "204ff527fd8216e3"
+  },
+  "/guide/compare/google-maps/": {
+    "updated": "2026-12-25",
+    "words": "aff085a25a0cbc0c",
+    "source": "1e07fa714fc4a194"
+  },
+  "/guide/compare/inroute/": {
+    "updated": "2026-12-25",
+    "words": "78b5552d234e429e",
+    "source": "04500c8102bced5a"
+  },
+  "/guide/compare/magic-earth/": {
+    "updated": "2026-12-25",
+    "words": "c346cc16dea243a0",
+    "source": "9cd3fd0f99e4983a"
+  },
+  "/guide/compare/maposcope/": {
+    "updated": "2026-12-25",
+    "words": "542d53939641b356",
+    "source": "eb32663dbd3576ff"
+  },
+  "/guide/compare/myrouteonline/": {
+    "updated": "2026-12-25",
+    "words": "abb006729a1291b0",
+    "source": "e97fbae21e2c1636"
+  },
+  "/guide/compare/optimoroute/": {
+    "updated": "2026-12-25",
+    "words": "d6b3765a4309ef5c",
+    "source": "5135e51bb0faa5e4"
+  },
+  "/guide/compare/organic-maps/": {
+    "updated": "2026-12-25",
+    "words": "57b8cafc70ca088b",
+    "source": "fae2f3294e703a0c"
+  },
+  "/guide/compare/osmand/": {
+    "updated": "2026-12-25",
+    "words": "beca6d167b8d874a",
+    "source": "b1a4048181a2bf54"
+  },
+  "/guide/compare/roadtrippers/": {
+    "updated": "2026-12-25",
+    "words": "8b245f16a4ffa99d",
+    "source": "e0067e374bc6a2df"
+  },
+  "/guide/compare/roadwarrior/": {
+    "updated": "2026-12-25",
+    "words": "84615c1369e42ff3",
+    "source": "14ef49611a4a277a"
+  },
+  "/guide/compare/route4me/": {
+    "updated": "2026-12-25",
+    "words": "251e962cbc4abeee",
+    "source": "fa6b39e28346dc03"
+  },
+  "/guide/compare/routific/": {
+    "updated": "2026-12-25",
+    "words": "95274a58d1cd82eb",
+    "source": "0e5ba4a1c2a8ca8e"
+  },
+  "/guide/compare/spoke/": {
+    "updated": "2026-12-25",
+    "words": "61ba1180a627b537",
+    "source": "0ec000514c3488f9"
+  },
+  "/guide/compare/straightaway/": {
+    "updated": "2026-12-25",
+    "words": "0e9e9780fd5142b7",
+    "source": "c12641768ffad35f"
+  },
+  "/guide/compare/sygic/": {
+    "updated": "2026-12-25",
+    "words": "3505dbfba976f04e",
+    "source": "7d1d25e13aeff466"
+  },
+  "/guide/compare/upper/": {
+    "updated": "2026-12-25",
+    "words": "61080e2a25f06c3d",
+    "source": "313d790dabcea45e"
+  },
+  "/guide/compare/wanderlog/": {
+    "updated": "2026-12-25",
+    "words": "afe72d61446888c0",
+    "source": "c7c588f079673331"
+  },
+  "/guide/compare/waze/": {
+    "updated": "2026-12-25",
+    "words": "67155aa5adb8c43f",
+    "source": "1e1de59c6a44ebb3"
+  },
+  "/guide/compare/zeo/": {
+    "updated": "2026-12-25",
+    "words": "04010117a8c07d57",
+    "source": "caa4627a4b66a6e5"
+  }
+}

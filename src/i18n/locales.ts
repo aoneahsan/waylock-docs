@@ -36,7 +36,7 @@ export const LOCALES: Record<LocaleId, LocaleRow> = {
 export const DEFAULT_LOCALE: LocaleId = 'en';
 
 /** The languages a reader can open, English first. */
-export const PUBLISHED: readonly LocaleId[] = ['en'];
+export const PUBLISHED: readonly LocaleId[] = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'];
 
 export const isLocale = (value: string): value is LocaleId => value in LOCALES;
 

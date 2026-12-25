@@ -142,7 +142,16 @@
     "/referral"
   ],
   "locales": [
-    "en-GB"
+    "en-GB",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
   ],
   "socials": [],
   "sites": {

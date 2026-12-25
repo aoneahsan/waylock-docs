@@ -48,6 +48,71 @@
         "every page with a link that opens a new tab"
       ],
       "note": "Owner approved List 2 (docs/plan/LIST-2-WORDS-2026-12-25.md in the project root): the 404 page, \"Find a Waylock guide\", and \"(opens in a new tab)\" on links that leave a page."
+    },
+    {
+      "date": "2026-12-25",
+      "approvedBy": "owner",
+      "surfaces": [
+        "every page in zh-Hans, hi, es, ar, fr, pt-BR, ru, ja and ur",
+        "/"
+      ],
+      "note": "Owner approved publishing the guides in ten languages and the home line \"The guides come in ten languages, the same as the app and the website.\" The four gated pages' words in each language are recorded in translationApprovedWords."
     }
-  ]
+  ],
+  "translationApprovedWords": {
+    "zh-Hans": {
+      "/sitemap/": "7b4b60f31c89e1ef",
+      "/feed/": "14190ca5b1ef4a4b",
+      "/guide/route-controls/": "125079bdcc6dfc6d",
+      "/guide/account-and-data/": "7a2eed3e62f98455"
+    },
+    "hi": {
+      "/sitemap/": "649aad068dc750ad",
+      "/feed/": "60033650a70ecc64",
+      "/guide/route-controls/": "476ee673eed12df8",
+      "/guide/account-and-data/": "6e58842ddbde2da1"
+    },
+    "es": {
+      "/sitemap/": "88919885634bce3f",
+      "/feed/": "69b1cf66205f387b",
+      "/guide/route-controls/": "895e78c2b5248ddd",
+      "/guide/account-and-data/": "157fd0daf89260d5"
+    },
+    "ar": {
+      "/sitemap/": "98f780584d2d6033",
+      "/feed/": "999b2b70cf31b9cb",
+      "/guide/route-controls/": "145899b5247bd429",
+      "/guide/account-and-data/": "eb38cf9bd43641dc"
+    },
+    "fr": {
+      "/sitemap/": "ef2b59512056c328",
+      "/feed/": "06a8eda8d669994c",
+      "/guide/route-controls/": "2decee9fded0804d",
+      "/guide/account-and-data/": "af36fd96c02ada53"
+    },
+    "pt-BR": {
+      "/sitemap/": "34cc3febc1ddda2b",
+      "/feed/": "bebbc5d86400b30c",
+      "/guide/route-controls/": "e88267696105fc08",
+      "/guide/account-and-data/": "f17f380fa35426a8"
+    },
+    "ru": {
+      "/sitemap/": "0a55b4a03cd98c75",
+      "/feed/": "4b229631403c18b3",
+      "/guide/route-controls/": "4f2479d05265f5b1",
+      "/guide/account-and-data/": "0e376194ad4cfce6"
+    },
+    "ja": {
+      "/sitemap/": "edcb391c1f79f294",
+      "/feed/": "dd06c5dad0ac920c",
+      "/guide/route-controls/": "1a03eae087ac7cfa",
+      "/guide/account-and-data/": "e84dc50ea8a67889"
+    },
+    "ur": {
+      "/sitemap/": "cf31787dc38a107c",
+      "/feed/": "92d38f15e1e688f9",
+      "/guide/route-controls/": "ea4b34bbdc4ffb22",
+      "/guide/account-and-data/": "2a25ccf92d3f80f0"
+    }
+  }
 }

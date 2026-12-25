@@ -231,7 +231,7 @@
   "home.aboutGuides.heading": "How these guides are written and kept",
   "home.aboutGuides.p1": "Every guide here describes the Android build in internal testing. The screens and messages are taken from the app itself, but none of the route controls has passed the device checks a release claim needs, so read the steps as how the app is designed to behave.",
   "home.aboutGuides.p2": "Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow.",
-  "home.aboutGuides.p3": "The guides are written in English with British spelling, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below.",
+  "home.aboutGuides.p3": "The guides come in ten languages, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below.",
   "home.link.routeControls": "Route controls",
   "home.link.account": "Account and data",
   "home.link.plans": "Plans and prices on the website",
