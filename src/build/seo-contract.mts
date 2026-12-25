@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 const host = 'https://waylock-docs.aoneahsan.com';
 const siteDir = fileURLToPath(new URL('../..', import.meta.url));
 const outDir = process.argv[2] ?? join(siteDir, 'build');
-const ownedHost = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com)$/;
+const ownedHost = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com|lifewellapp\.com|playrentparty\.com|nativeupdate\.com|emporacommerce\.com)$/;
 // Waylock's own API host (the developer guides link its OpenAPI document) is ours, so it stays followed.
 const ownedApi = /^tmaycqghtpbonstmonjd\.supabase\.co$/;
 const ownedPath = /^https:\/\/(www\.)?(github\.com\/aoneahsan|linkedin\.com\/in\/aoneahsan|npmjs\.com\/(~aoneahsan|package\/(strata-storage|capacitor-auth-manager)))(\/|$)/;

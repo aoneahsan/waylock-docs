@@ -9,8 +9,8 @@
     {
       "id": "rentparty",
       "name": "Rent Party",
-      "url": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "url": "https://playrentparty.com",
+      "docsUrl": "https://docs.playrentparty.com",
       "category": "web-app",
       "logo": "/img/ecosystem/rentparty.svg",
       "featured": true
@@ -18,8 +18,8 @@
     {
       "id": "lifewell",
       "name": "LifeWell",
-      "url": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "url": "https://lifewellapp.com",
+      "docsUrl": "https://docs.lifewellapp.com",
       "category": "web-app",
       "logo": "/img/ecosystem/lifewell.svg",
       "featured": true
