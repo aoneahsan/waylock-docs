@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "تحديثات الأدلة",
+  "discovery.feed.description": "تغييرات مؤرّخة في أدلة Waylock وحالة الإصدار، الأحدث أولًا، مع رابط إلى الدليل الذي غيّره كل منها. والعناصر نفسها في خلاصة RSS.",
+  "discovery.feed.introDated": "تظهر تحديثات الأدلة المؤرّخة أدناه، الأحدث أولًا. افتح دليل التحديث لتعرف الوضع الآن. كل تحديث يسجّل التغيير في تاريخه، وقد يتغيّر الدليل بعد ذلك.",
+  "discovery.feed.rss": "الاشتراك عبر RSS",
+  "discovery.feed.home.category": "الأدلة",
+  "discovery.feed.home.title": "صفحة الأدلة الرئيسية تغطي الآن الإعداد والمهام الأولى وحل المشكلات.",
+  "discovery.feed.home.body": "أُضيف إلى النظرة العامة ما تحتاج إليه قبل المسار الأول، وأول جولة توصيل وأول رحلة خطوة بخطوة، والأفكار وراء المسار، ومسرد مصطلحات، وخريطة للرسائل التي يعرضها التطبيق.",
+  "discovery.feed.developers.category": "المطوّرون",
+  "discovery.feed.developers.title": "مفاتيح وAPI ومساعدون ورسائل webhook لسجلاتك أنت في Waylock.",
+  "discovery.feed.developers.body": "بدأ في 21 نوفمبر 2026 تشغيل مفاتيح الوصول، وAPI، وعنوان MCP لـClaude وChatGPT، ورسائل webhook الموقّعة، وتسجيل الدخول بخطوتين.",
+  "discovery.feed.first.category": "الإصدار",
+  "discovery.feed.first.title": "Waylock في مرحلة الاختبار الداخلي.",
+  "discovery.feed.first.body": "التثبيت العام غير متاح بعد.",
+  "discovery.feed.channel.title": "تحديثات أدلة Waylock",
+  "discovery.feed.channel.description": "تغييرات مؤرّخة في أدلة Waylock العامة وحالة الإصدار."
+}

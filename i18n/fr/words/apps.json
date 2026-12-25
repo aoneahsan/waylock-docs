@@ -1,0 +1,15 @@
+{
+  "web.name": "Site web de Waylock",
+  "web.title": "Le site web",
+  "web.text": "À quoi sert Waylock, ses formules et votre compte.",
+  "web.cta": "Ouvrir le site web",
+  "docs.name": "Guides",
+  "docs.title": "Ces guides",
+  "docs.text": "Les commandes d’itinéraire prévues et où en est la version Android.",
+  "docs.cta": "Lire les guides",
+  "page.title": "Obtenir Waylock",
+  "page.metaTitle": "Obtenir Waylock : le site web et ces guides",
+  "page.description": "Où Waylock est publié aujourd’hui : le site web et ces guides. L’application Android est en test interne sur Google Play, elle n’est donc pas encore ici.",
+  "page.lead": "Waylock pour Android est en test interne, il n’est donc pas encore listé ici. Découvrez-le sur le site web, et gardez ces guides dans un onglet à côté.",
+  "page.here": "Vous y êtes"
+}
