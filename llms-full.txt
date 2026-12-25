@@ -7,7 +7,7 @@
 Source: https://waylock-docs.aoneahsan.com/
 
 Guides / Overview
-The Waylock field guide By the Waylock team · Last updated: 21 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website · All apps
+The Waylock field guide By the Waylock team · Last updated: 25 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website · All apps
 Check release status ↗
 03 · HELD
 
@@ -286,7 +286,7 @@ Free costs nothing. It plans a run on your phone with held stops and First and L
 
 ## How these guides are written and kept
 
-Every guide here describes the Android build in internal testing. The screens and messages are taken from the app itself, but none of the route controls has passed the device checks a release claim needs, so read the steps as how the app is designed to behave. Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow. The guides are written in English with British spelling, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below. Release status · Updates · Every guide
+Every guide here describes the Android build in internal testing. The screens and messages are taken from the app itself, but none of the route controls has passed the device checks a release claim needs, so read the steps as how the app is designed to behave. Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow. The guides come in ten languages, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below. Release status · Updates · Every guide
 
 ## Questions people ask first
 
