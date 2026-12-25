@@ -9,7 +9,7 @@ slug: /compare/inroute
 
 # Moving from inRoute to Waylock
 
-Checked on 20 December 2026. A route planner for iPhone and iPad that factors in weather, elevation and curves. See <a href="https://apps.apple.com/app/id703796787" target="_blank" rel="noopener noreferrer nofollow">inRoute</a> for its own details.
+Checked on 20 December 2026. A route planner for iPhone and iPad that factors in weather, elevation and curves. See <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> for its own details.
 
 ## What does each cost?
 

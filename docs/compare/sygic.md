@@ -9,7 +9,7 @@ slug: /compare/sygic
 
 # Moving from Sygic GPS Navigation to Waylock
 
-Checked on 20 December 2026. A GPS navigation app that works offline. See <a href="https://www.sygic.com/gps-navigation" target="_blank" rel="noopener noreferrer nofollow">Sygic GPS Navigation</a> for its own details.
+Checked on 20 December 2026. A GPS navigation app that works offline. See <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> for its own details.
 
 ## What does each cost?
 

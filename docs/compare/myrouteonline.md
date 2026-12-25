@@ -9,7 +9,7 @@ slug: /compare/myrouteonline
 
 # Moving from MyRouteOnline to Waylock
 
-Checked on 20 December 2026. Web route planning paid for by address credits. See <a href="https://www.myrouteonline.com" target="_blank" rel="noopener noreferrer nofollow">MyRouteOnline</a> for its own details.
+Checked on 20 December 2026. Web route planning paid for by address credits. See <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> for its own details.
 
 ## What does each cost?
 

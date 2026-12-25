@@ -134,12 +134,10 @@ The person opens the link, sees what it asked to delete, and chooses **Delete it
 
 The labels and pins you saved, newest first. `kind` is always `custom`, a place you saved yourself. `source` is `manual` for a pin (send `latitude` and `longitude`) or `google_place` (send `place_id`).
 
-| | |
-|---|---|
-| Addresses | `GET /places` · `POST /places` · `GET`, `PATCH`, `DELETE /places/{id}` |
-| Sort | `-created_at` (default), `created_at` |
-| Fields | `id`, `kind`, `label`, `source`, `place_id`, `latitude`, `longitude`, `created_at`, `updated_at` |
-| You send | `label` (up to 120 characters) and `source`, both required; `place_id`, `latitude`, `longitude` |
+- **Addresses:** `GET /places` · `POST /places` · `GET`, `PATCH`, `DELETE /places/{id}`
+- **Sort:** `-created_at` (default), `created_at`
+- **Fields:** `id`, `kind`, `label`, `source`, `place_id`, `latitude`, `longitude`, `created_at`, `updated_at`
+- **You send:** `label` (up to 120 characters) and `source`, both required; `place_id`, `latitude`, `longitude`
 
 ```bash
 curl -X POST "$WAYLOCK_API/places" \
@@ -151,13 +149,11 @@ curl -X POST "$WAYLOCK_API/places" \
 
 Delivery runs, trips and simple routes, newest first. `kind` is `simple`, `delivery` or `trip`, and a plan keeps its kind. `status` moves one way: `draft` → `active` (started) → `completed` (finished), and any of them → `archived`. A new plan starts as `draft` or `active`. Start and end points change only while the plan is a draft. `settings` holds the plan's settings as the app saved them; read a plan you made in the app before you write one. `optimisation_version` counts how many times the order was optimised.
 
-| | |
-|---|---|
-| Addresses | `GET /routes` · `POST /routes` · `GET`, `PATCH`, `DELETE /routes/{id}` |
-| Filter | `status.eq` |
-| Sort | `-created_at` (default), `created_at` |
-| Fields | `id`, `kind`, `status`, `origin`, `destination`, `settings`, `optimisation_version`, `created_at`, `updated_at` |
-| You send | `kind` and `origin`, both required; `status`, `destination` (leave it out when the run ends at its last stop), `settings` |
+- **Addresses:** `GET /routes` · `POST /routes` · `GET`, `PATCH`, `DELETE /routes/{id}`
+- **Filter:** `status.eq`
+- **Sort:** `-created_at` (default), `created_at`
+- **Fields:** `id`, `kind`, `status`, `origin`, `destination`, `settings`, `optimisation_version`, `created_at`, `updated_at`
+- **You send:** `kind` and `origin`, both required; `status`, `destination` (leave it out when the run ends at its last stop), `settings`
 
 ```bash
 curl "$WAYLOCK_API/routes?status.eq=active" -H "Authorization: Bearer $WAYLOCK_KEY"
@@ -195,13 +191,11 @@ curl -X PATCH "$WAYLOCK_API/routes/6a1f0d3e-2b4c-4e8a-9f7d-c5b3a1e09d24" \
 
 Stops on your plans. `seq` is a stop's number on its plan, from 0, set by Waylock. A new stop goes at the end of a draft or started plan, as `pending`; a plan holds at most 100. `constraints` holds held positions and time windows as the app saved them. An outcome is set once, from `pending` to `delivered`, `failed` or `skipped`, and `completed_at` records when. A stop with an outcome is final: it can't change, move or be deleted. A stop stays on its plan; to move one, delete it and add it to the other plan. Deleting a pending stop closes the gap in the numbers.
 
-| | |
-|---|---|
-| Addresses | `GET /stops` · `POST /stops` · `GET`, `PATCH`, `DELETE /stops/{id}` |
-| Filter | `plan_id.eq` |
-| Sort | `seq`, `-seq`, `created_at`, `-created_at` |
-| Fields | `id`, `plan_id`, `seq`, `place_snapshot`, `constraints`, `status`, `completed_at`, `created_at`, `updated_at` |
-| You send | `plan_id` and `place_snapshot`, both required; `constraints`; `status` to set the outcome |
+- **Addresses:** `GET /stops` · `POST /stops` · `GET`, `PATCH`, `DELETE /stops/{id}`
+- **Filter:** `plan_id.eq`
+- **Sort:** `seq`, `-seq`, `created_at`, `-created_at`
+- **Fields:** `id`, `plan_id`, `seq`, `place_snapshot`, `constraints`, `status`, `completed_at`, `created_at`, `updated_at`
+- **You send:** `plan_id` and `place_snapshot`, both required; `constraints`; `status` to set the outcome
 
 Add a drop to the end of a run:
 
@@ -223,13 +217,11 @@ curl -X PATCH "$WAYLOCK_API/stops/c3e8b1a0-7d2f-4a59-8b6e-0f1d9c2a4e37" \
 
 Stops you asked for along a trip, such as fuel between 50 and 60 km out, oldest first. `anchor` says where the range is measured from: `origin`, the start of the trip, or `previous_stop`. `chosen_place` is the place picked for the request, once one is.
 
-| | |
-|---|---|
-| Addresses | `GET /trip_requests` · `POST /trip_requests` · `GET`, `PATCH`, `DELETE /trip_requests/{id}` |
-| Filter | `plan_id.eq` |
-| Sort | `created_at` (default), `-created_at` |
-| Fields | `id`, `plan_id`, `seq`, `query`, `range_start_meters`, `range_end_meters`, `anchor`, `chosen_place`, `created_at`, `updated_at` |
-| You send | `plan_id`, `seq` (0 to 99), `query` (up to 120 characters), `range_start_meters`, `range_end_meters` and `anchor`, all required; `chosen_place` |
+- **Addresses:** `GET /trip_requests` · `POST /trip_requests` · `GET`, `PATCH`, `DELETE /trip_requests/{id}`
+- **Filter:** `plan_id.eq`
+- **Sort:** `created_at` (default), `-created_at`
+- **Fields:** `id`, `plan_id`, `seq`, `query`, `range_start_meters`, `range_end_meters`, `anchor`, `chosen_place`, `created_at`, `updated_at`
+- **You send:** `plan_id`, `seq` (0 to 99), `query` (up to 120 characters), `range_start_meters`, `range_end_meters` and `anchor`, all required; `chosen_place`
 
 ```bash
 curl -X POST "$WAYLOCK_API/trip_requests" \

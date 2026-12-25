@@ -9,7 +9,7 @@ slug: /compare/maposcope
 
 # Moving from Maposcope to Waylock
 
-Checked on 20 December 2026. A multi-stop route app for couriers, on Apple devices in its App Store listing. See <a href="https://apps.apple.com/app/id1502155614" target="_blank" rel="noopener noreferrer nofollow">Maposcope</a> for its own details.
+Checked on 20 December 2026. A multi-stop route app for couriers, on Apple devices in its App Store listing. See <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> for its own details.
 
 ## What does each cost?
 

@@ -5,7 +5,7 @@
   "packageManager": "yarn@4.19.0",
   "scripts": {
     "start": "docusaurus start",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && yarn seo:contract",
+    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && docusaurus waylock:content-policy && yarn seo:contract",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "lint": "docusaurus waylock:lint",

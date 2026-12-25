@@ -9,7 +9,7 @@ slug: /compare/optimoroute
 
 # Moving from OptimoRoute to Waylock
 
-Checked on 20 December 2026. Route and schedule planning for fleets, priced per driver. See <a href="https://optimoroute.com" target="_blank" rel="noopener noreferrer nofollow">OptimoRoute</a> for its own details.
+Checked on 20 December 2026. Route and schedule planning for fleets, priced per driver. See <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> for its own details.
 
 ## What does each cost?
 

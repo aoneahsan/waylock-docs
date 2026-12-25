@@ -9,7 +9,7 @@ slug: /compare/roadtrippers
 
 # Moving from Roadtrippers to Waylock
 
-Checked on 20 December 2026. A road-trip planner that recommends things to see along your route. See <a href="https://roadtrippers.com" target="_blank" rel="noopener noreferrer nofollow">Roadtrippers</a> for its own details.
+Checked on 20 December 2026. A road-trip planner that recommends things to see along your route. See <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> for its own details.
 
 ## What does each cost?
 

@@ -9,7 +9,7 @@ slug: /compare/route4me
 
 # Moving from Route4Me to Waylock
 
-Checked on 20 December 2026. Route planning software for businesses, with a separate driver app. See <a href="https://route4me.com" target="_blank" rel="noopener noreferrer nofollow">Route4Me</a> for its own details.
+Checked on 20 December 2026. Route planning software for businesses, with a separate driver app. See <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> for its own details.
 
 ## What does each cost?
 

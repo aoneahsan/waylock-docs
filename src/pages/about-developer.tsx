@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {about, journeyStops, websitePath} from '../content/about-developer';
+import {NewTabLink} from '../components/NewTabLink';
 import {PERSON_ID} from '../data/structured-data';
 import styles from './about-developer.module.css';
 
@@ -14,17 +15,12 @@ const UPDATED = '2026-12-21';
 
 const day = (iso: string): string => new Intl.DateTimeFormat('en-GB', {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(`${iso}T00:00:00Z`));
 
-/** A link to one of our own sites: followed (rel="noopener" only), new tab, and it says so to a screen reader. */
-function Ours({href, className, children}: {href: string; className?: string; children: React.ReactNode}): React.JSX.Element {
-  return <a className={className} href={href} target="_blank" rel="noopener">{children}<span className={styles.srOnly}> (opens in a new tab)</span></a>;
-}
-
 /** Catalogue prose with [label](/path) links: website paths become absolute links to the website, mailto stays. */
 function Rich({text}: {text: string}): React.JSX.Element {
   return <>{text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, index) => {
     const anchor = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (!anchor) return <React.Fragment key={index}>{part}</React.Fragment>;
-    return anchor[2].startsWith('mailto:') ? <a key={index} href={anchor[2]}>{anchor[1]}</a> : <Ours key={index} href={websitePath(anchor[2])}>{anchor[1]}</Ours>;
+    return anchor[2].startsWith('mailto:') ? <a key={index} href={anchor[2]}>{anchor[1]}</a> : <NewTabLink key={index} href={websitePath(anchor[2])}>{anchor[1]}</NewTabLink>;
   })}</>;
 }
 
@@ -54,8 +50,8 @@ export default function AboutDeveloper(): React.JSX.Element {
           <p className={styles.lead}>{about('lead2')}</p>
           <p className={styles.updated}>By the Waylock team · Last updated: <time dateTime={UPDATED}>{day(UPDATED)}</time></p>
           <div className={styles.actions}>
-            <Ours href="https://aoneahsan.com/" className="button button--primary button--lg">{about('portfolio')}</Ours>
-            <Ours href="https://zaions.com/" className={styles.secondary}>{about('zaions')}</Ours>
+            <NewTabLink href="https://aoneahsan.com/" className="button button--primary button--lg">{about('portfolio')}</NewTabLink>
+            <NewTabLink href="https://zaions.com/" className={styles.secondary}>{about('zaions')}</NewTabLink>
           </div>
         </section>
 
@@ -98,7 +94,7 @@ export default function AboutDeveloper(): React.JSX.Element {
           <Heading as="h2" id="more">{about('more.title')}</Heading>
           <ul className={styles.more}>
             {more.map(([id, href]) => (
-              <li key={id}>{href.startsWith('/') ? <Link to={href}>{about(`more.${id}.label`)}</Link> : <Ours href={href}>{about(`more.${id}.label`)}</Ours>}<span>{about(`more.${id}.line`)}</span></li>
+              <li key={id}>{href.startsWith('/') ? <Link to={href}>{about(`more.${id}.label`)}</Link> : <NewTabLink href={href}>{about(`more.${id}.label`)}</NewTabLink>}<span>{about(`more.${id}.line`)}</span></li>
             ))}
           </ul>
         </section>

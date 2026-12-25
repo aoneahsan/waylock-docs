@@ -9,7 +9,7 @@ slug: /compare/furkot
 
 # Moving from Furkot to Waylock
 
-Checked on 20 December 2026. A road-trip planner that suggests overnight stops from your daily limits. See <a href="https://trips.furkot.com" target="_blank" rel="noopener noreferrer nofollow">Furkot</a> for its own details.
+Checked on 20 December 2026. A road-trip planner that suggests overnight stops from your daily limits. See <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> for its own details.
 
 ## What does each cost?
 

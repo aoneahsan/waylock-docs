@@ -9,7 +9,7 @@ slug: /compare/roadwarrior
 
 # Moving from RoadWarrior to Waylock
 
-Checked on 20 December 2026. A route planner for individual drivers and teams. See <a href="https://roadwarrior.app" target="_blank" rel="noopener noreferrer nofollow">RoadWarrior</a> for its own details.
+Checked on 20 December 2026. A route planner for individual drivers and teams. See <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> for its own details.
 
 ## What does each cost?
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import {ecosystemCopy, ecosystemGuides, ecosystemLine, featuredProducts} from '../content/ecosystem';
+import {NewTabLink} from './NewTabLink';
 
 /** "More from Zaions" before the footer on every guide page: ten featured products, followed links, and the full list. */
 export function EcosystemBand(): React.JSX.Element {
@@ -14,9 +15,9 @@ export function EcosystemBand(): React.JSX.Element {
           {featuredProducts.map(product => (
             <li key={product.id}>
               <img src={product.logo} alt="" width={40} height={40} loading="lazy"/>
-              <h3><a href={product.url} target="_blank" rel="noopener">{product.name}</a></h3>
+              <h3><NewTabLink href={product.url}>{product.name}</NewTabLink></h3>
               <p>{ecosystemLine(product.id)}</p>
-              {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.visitName ?? product.name)}</a> : null}
+              {product.docsUrl ? <NewTabLink className="eco-band__guides" href={product.docsUrl}>{ecosystemGuides(product.visitName ?? product.name)}</NewTabLink> : null}
             </li>
           ))}
         </ul>

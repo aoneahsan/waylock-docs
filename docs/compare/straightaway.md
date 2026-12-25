@@ -9,7 +9,7 @@ slug: /compare/straightaway
 
 # Moving from Straightaway to Waylock
 
-Checked on 20 December 2026. A route planner app for drivers. See <a href="https://www.getstraightaway.com" target="_blank" rel="noopener noreferrer nofollow">Straightaway</a> for its own details.
+Checked on 20 December 2026. A route planner app for drivers. See <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> for its own details.
 
 ## What does each cost?
 

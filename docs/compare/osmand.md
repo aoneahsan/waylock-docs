@@ -9,7 +9,7 @@ slug: /compare/osmand
 
 # Moving from OsmAnd to Waylock
 
-Checked on 20 December 2026. An offline map and navigation app built on OpenStreetMap. See <a href="https://osmand.net" target="_blank" rel="noopener noreferrer nofollow">OsmAnd</a> for its own details.
+Checked on 20 December 2026. An offline map and navigation app built on OpenStreetMap. See <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink> for its own details.
 
 ## What does each cost?
 

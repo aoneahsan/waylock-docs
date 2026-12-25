@@ -1,4 +1,5 @@
 import {readFileSync} from 'node:fs';
+import {themes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import noGlobalHighlighter from './src/build/no-global-highlighter';
 import reactApart from './src/build/react-apart';
@@ -20,7 +21,7 @@ const analytics = {
 // The one Appearance control, in the header at every width; src/client/appearance.ts opens the panel.
 const icon = (name: string) => readFileSync(new URL(`./src/icons/${name}.svg`, import.meta.url), 'utf8').trim()
   .replace('<svg ', `<svg class="theme-icon-${name}" aria-hidden="true" `);
-const themeButton = `<button type="button" class="waylock-theme-button" data-action="theme" aria-label="Appearance">${icon('moon')}${icon('sun')}</button>`;
+const themeButton = `<button type="button" class="waylock-theme-button" data-action="theme" aria-label="Appearance" aria-expanded="false">${icon('moon')}${icon('sun')}</button>`;
 
 /**
  * The two typefaces, declared in the head and not in custom.css: the bundler gives a stylesheet's font a second address,
@@ -102,6 +103,9 @@ const config: Config = {
         language: ['en'],
         highlightSearchTermsOnTargetPage: true,
         searchResultLimits: 12,
+        // Ctrl+K could not be changed by the reader, so the box has no shortcut and shows no hint of one.
+        searchBarShortcut: false,
+        searchBarShortcutHint: false,
       },
     ],
   ],
@@ -110,6 +114,8 @@ const config: Config = {
     // Docusaurus keeps reading the stored theme the pre-paint script writes; its own toggle renders nothing
     // (src/theme/ColorModeToggle), so the Appearance button stays the one control.
     colorMode: {defaultMode: 'light', disableSwitch: false, respectPrefersColorScheme: false},
+    // The theme's default colours, with the two that were too dim on their ground (comments 2.8:1, booleans 4.48:1) made lighter.
+    prism: {theme: {...themes.palenight, styles: [...themes.palenight.styles, {types: ['comment'], style: {color: '#9aa3c7'}}, {types: ['boolean'], style: {color: '#ff7a90'}}]}},
     navbar: {
       title: 'WAYLOCK · GUIDES',
       logo: {alt: 'Waylock', src: 'img/favicon.svg', width: 32, height: 32},

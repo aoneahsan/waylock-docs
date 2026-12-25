@@ -2,6 +2,7 @@ import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import {ecosystemCopy, ecosystemGuides, ecosystemLine, ecosystemProducts} from '../content/ecosystem';
+import {NewTabLink} from '../components/NewTabLink';
 import {PERSON_ID} from '../data/structured-data';
 
 const site = 'https://waylock-docs.aoneahsan.com';
@@ -27,9 +28,9 @@ export default function Ecosystem(): React.JSX.Element {
             {ecosystemProducts.map(product => (
               <li key={product.id}>
                 <img src={product.logo} alt="" width={40} height={40} loading="lazy"/>
-                <h2><a href={product.url} target="_blank" rel="noopener">{product.name}</a></h2>
+                <h2><NewTabLink href={product.url}>{product.name}</NewTabLink></h2>
                 <p>{ecosystemLine(product.id)}</p>
-                {product.docsUrl ? <a className="eco-band__guides" href={product.docsUrl} target="_blank" rel="noopener">{ecosystemGuides(product.visitName ?? product.name)}</a> : null}
+                {product.docsUrl ? <NewTabLink className="eco-band__guides" href={product.docsUrl}>{ecosystemGuides(product.visitName ?? product.name)}</NewTabLink> : null}
               </li>
             ))}
           </ul>

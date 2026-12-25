@@ -68,7 +68,7 @@ export function HomeReference(): React.JSX.Element {
     <section id="plans-in-practice" className="guide-about" aria-labelledby="plans-in-practice-title">
       <h2 id="plans-in-practice-title">{plansInPractice.heading}</h2>
       {plansInPractice.paragraphs.map(text => <p key={text.slice(0, 24)}>{text}</p>)}
-      <p><a href="https://waylock.aoneahsan.com/plans">Plans and prices on the website</a></p>
+      <p className="link-alone"><a href="https://waylock.aoneahsan.com/plans">Plans and prices on the website</a></p>
     </section>
     <section id="these-guides" className="guide-about" aria-labelledby="these-guides-title">
       <h2 id="these-guides-title">{aboutGuides.heading}</h2>

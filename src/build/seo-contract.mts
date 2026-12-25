@@ -6,6 +6,7 @@
 import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {contentPolicy} from './content-policy.mts';
 
 const host = 'https://waylock-docs.aoneahsan.com';
 const siteDir = fileURLToPath(new URL('../..', import.meta.url));
@@ -152,6 +153,9 @@ function run(): void {
     const html = readFileSync(file, 'utf8');
     const head = html.match(/<head>([\s\S]*?)<\/head>/i)?.[1] ?? '';
     const robots = tags(head, 'meta').map(attributes).find(found => found.name === 'robots')?.content ?? '';
+    const policy = head.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/);
+    if (policy?.[1] !== contentPolicy(html)) fail(rel, 'the Content-Security-Policy tag is missing or does not match the inline scripts');
+    else if (head.search(/<(?:script|style|link)\b/i) < (policy.index ?? 0)) fail(rel, 'something loads before the Content-Security-Policy tag');
     if (rel === '404.html') {
       if (!/noindex/.test(robots)) fail('/404', 'the 404 page is not noindex');
       continue;

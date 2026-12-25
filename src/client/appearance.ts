@@ -1,6 +1,8 @@
 import {translate} from '@docusaurus/Translate';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 
+import {holdPage} from './holdPage';
+
 /**
  * The one Appearance control for the guides (D-102): the Waylock website's panel, axes and words, opened from the
  * header button in docusaurus.config.ts. static/appearance-prepaint.js applies the saved choices before paint.
@@ -52,6 +54,8 @@ const words: Record<string, string> = {
 };
 
 let panel: HTMLElement | null = null;
+/** Gives the page back after the panel covered it. */
+let release: (() => void) | null = null;
 let audio: AudioContext | null = null;
 let storage: Promise<Storage> | null = null;
 
@@ -96,9 +100,22 @@ function applyAxis(axis: Axis, value: string): void {
   sync();
 }
 
+/** Under 640px the open panel fills the screen: nothing behind it takes focus, a press or a screen reader until it closes. */
+function cover(on: boolean): void {
+  if (!panel) return;
+  const full = on && window.innerWidth < 640;
+  panel.setAttribute('aria-modal', String(full));
+  if (!full) {
+    release?.();
+    release = null;
+  } else release ??= holdPage(panel);
+  document.querySelector('[data-action=theme]')?.setAttribute('aria-expanded', String(on));
+}
+
 function close(returnFocus = true): void {
   if (!panel || panel.hidden) return;
   panel.hidden = true;
+  cover(false);
   if (returnFocus) document.querySelector<HTMLElement>('[data-action=theme]')?.focus();
 }
 
@@ -178,11 +195,14 @@ function click(event: MouseEvent): void {
   const target = event.target as Element | null;
   if (target?.closest?.('[data-action=theme]')) {
     panel ??= build();
-    panel.hidden = !panel.hidden;
     if (!panel.hidden) {
-      sync();
-      panel.querySelector<HTMLElement>('.theme-close')?.focus();
+      close();
+      return;
     }
+    panel.hidden = false;
+    sync();
+    cover(true);
+    panel.querySelector<HTMLElement>('.theme-close')?.focus();
     return;
   }
   if (root().dataset.sound === 'on' && target?.closest?.('button')) {
@@ -209,7 +229,13 @@ if (ExecutionEnvironment.canUseDOM) {
     const target = event.target as Element | null;
     if (panel && !panel.hidden && !panel.contains(target) && !target?.closest?.('[data-action=theme]')) close(false);
   });
+  window.addEventListener('resize', () => { if (panel && !panel.hidden) cover(true); });
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
     if (root().getAttribute('data-theme-preference') === 'system') showResolved('system');
   });
+}
+
+/** Another page opens uncovered: the panel closes with the page it was opened on. */
+export function onRouteDidUpdate({location, previousLocation}: {location: Location; previousLocation: Location | null}): void {
+  if (previousLocation && previousLocation.pathname !== location.pathname) close(false);
 }

@@ -9,7 +9,7 @@ slug: /compare/waze
 
 # Moving from Waze to Waylock
 
-Checked on 20 December 2026. A community-reported driving app. See <a href="https://www.waze.com" target="_blank" rel="noopener noreferrer nofollow">Waze</a> for its own details.
+Checked on 20 December 2026. A community-reported driving app. See <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> for its own details.
 
 ## What does each cost?
 

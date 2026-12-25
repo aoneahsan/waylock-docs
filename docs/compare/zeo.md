@@ -9,7 +9,7 @@ slug: /compare/zeo
 
 # Moving from Zeo Route Planner to Waylock
 
-Checked on 20 December 2026. A driver app with a fleet dashboard. See <a href="https://zeorouteplanner.com" target="_blank" rel="noopener noreferrer nofollow">Zeo Route Planner</a> for its own details.
+Checked on 20 December 2026. A driver app with a fleet dashboard. See <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 

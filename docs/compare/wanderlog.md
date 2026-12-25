@@ -9,7 +9,7 @@ slug: /compare/wanderlog
 
 # Moving from Wanderlog to Waylock
 
-Checked on 20 December 2026. A trip itinerary app with routes, stops, lodging and budgets. See <a href="https://wanderlog.com/road-trip-planner" target="_blank" rel="noopener noreferrer nofollow">Wanderlog</a> for its own details.
+Checked on 20 December 2026. A trip itinerary app with routes, stops, lodging and budgets. See <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> for its own details.
 
 ## What does each cost?
 

@@ -1,0 +1,20 @@
+/* The home's forest panel and map drawing. Phone first: the wider layout adds the second column.
+   Infima's heading and link rules carry a boosted specificity in this build, so those few lines need !important. */
+.page { flex: 1 0 auto; display: grid; align-items: center; width: 100%; padding: 2.5rem 1.25rem; background: var(--forest); color: #fff; }
+.inner { display: grid; gap: 2rem; width: 100%; max-width: 1100px; margin: 0 auto; }
+.eyebrow { margin: 0; color: var(--sun); font-size: 1rem; font-weight: 900; letter-spacing: .15em; }
+.title { max-width: 11ch; margin: .6rem 0 1.1rem !important; color: #fff; font-size: clamp(2.6rem, 13vw, 4.5rem) !important; line-height: 1.02 !important; letter-spacing: -.05em; }
+.lead { max-width: 32em; margin: 0; color: #e0ecdc; font-size: 1.13rem; line-height: 1.6; }
+.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+.actions a { display: inline-flex; align-items: center; min-height: 50px; padding: .7rem 1.2rem; border-radius: var(--control-radius); font-weight: 800; text-decoration: none; }
+.actions .home { background: var(--sun); color: var(--forest) !important; }
+.actions .index { border: 1px solid #99b099; color: #fff !important; }
+.actions .index:hover { border-color: var(--sun); }
+.map { display: block; width: 100%; height: auto; border: 1px solid #99b099; border-radius: 1.3rem; background: var(--panel-muted); }
+.streets { fill: none; stroke: var(--line); stroke-width: 12; }
+.driven, .missing { fill: none; stroke: #d56e33; stroke-width: 9; stroke-linecap: round; }
+.missing { stroke-width: 5; stroke-dasharray: 2 15; }
+.stop { fill: #d56e33; stroke: var(--panel); stroke-width: 4; }
+.empty { fill: var(--panel-muted); stroke: #d56e33; stroke-width: 5; stroke-dasharray: 9 7; }
+@media (min-width: 701px) { .page { padding: clamp(3rem, 6vw, 6rem) clamp(1.2rem, 5vw, 5rem); } .title { font-size: clamp(3rem, 6vw, 5.4rem) !important; } }
+@media (min-width: 901px) { .inner { grid-template-columns: 1fr .8fr; align-items: center; gap: 3rem; } }

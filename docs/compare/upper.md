@@ -9,7 +9,7 @@ slug: /compare/upper
 
 # Moving from Upper Route Planner to Waylock
 
-Checked on 20 December 2026. Route planning for delivery teams, priced per user. See <a href="https://www.upperinc.com" target="_blank" rel="noopener noreferrer nofollow">Upper Route Planner</a> for its own details.
+Checked on 20 December 2026. Route planning for delivery teams, priced per user. See <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 

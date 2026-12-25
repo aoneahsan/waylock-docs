@@ -9,7 +9,7 @@ slug: /compare/magic-earth
 
 # Moving from Magic Earth to Waylock
 
-Checked on 20 December 2026. A navigation app with offline use and a paid Premium licence. See <a href="https://www.magicearth.com" target="_blank" rel="noopener noreferrer nofollow">Magic Earth</a> for its own details.
+Checked on 20 December 2026. A navigation app with offline use and a paid Premium licence. See <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> for its own details.
 
 ## What does each cost?
 

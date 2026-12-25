@@ -9,7 +9,7 @@ slug: /compare/spoke
 
 # Moving from Spoke Route Planner to Waylock
 
-Checked on 20 December 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <a href="https://spoke.com/route-planner" target="_blank" rel="noopener noreferrer nofollow">Spoke Route Planner</a> for its own details.
+Checked on 20 December 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 

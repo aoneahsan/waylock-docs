@@ -33,16 +33,16 @@ html[data-theme='dark'] .waylock-theme-button .theme-icon-sun{display:block}
 html[data-theme='dark'] .waylock-theme-button .theme-icon-moon{display:none}
 /* The panel: the website's rules, raised to the specificity Infima carries in this build. */
 html:not(#\#):not(#\#) .theme-panel[hidden]{display:none}
-html:not(#\#):not(#\#) .theme-panel{position:fixed;z-index:100;top:74px;right:1rem;width:min(430px,calc(100vw - 2rem));max-height:calc(100dvh - 86px);display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--panel-radius,23px);background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
-html:not(#\#):not(#\#) .theme-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:1.1rem 1.1rem .5rem}
+html:not(#\#):not(#\#) .theme-panel{position:fixed;z-index:100;inset:0 0 0 auto;width:min(100vw,430px);max-height:100dvh;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:0;background:var(--panel);color:var(--ink);box-shadow:var(--shadow)}
+html:not(#\#):not(#\#) .theme-panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:calc(1rem + env(safe-area-inset-top)) 1.1rem .5rem}
 html:not(#\#):not(#\#) .theme-panel-head h2{margin:.2rem 0 0;font:750 1.7rem/1.05 Bricolage,Arial,sans-serif;letter-spacing:-.05em}
 html:not(#\#):not(#\#) .theme-close{width:44px;height:44px;flex:none;border:1px solid var(--line);background:var(--panel-muted);color:var(--ink);font-size:1.4rem}
-html:not(#\#):not(#\#) .theme-intro{margin:0;padding:0 1.1rem .9rem;color:var(--muted);font-size:.78rem}
+html:not(#\#):not(#\#) .theme-intro{margin:0;padding:0 1.1rem .9rem;color:var(--muted);font-size:1rem}
 html:not(#\#):not(#\#) .theme-options{overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem 1rem}
 html:not(#\#):not(#\#) .theme-axis{padding:.8rem 0;border-top:1px solid var(--line)}
-html:not(#\#):not(#\#) .theme-axis h3{margin:0 0 .55rem;font-size:.78rem;font-weight:800}
-html:not(#\#):not(#\#) .theme-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:.4rem}
-html:not(#\#):not(#\#) .theme-card{min-height:52px;display:flex;align-items:center;justify-content:center;gap:.35rem;flex-direction:column;padding:.4rem;border:1px solid var(--line);border-radius:var(--control-radius,13px);background:var(--panel);color:var(--ink);font-size:.68rem;font-weight:750;text-align:center}
+html:not(#\#):not(#\#) .theme-axis h3{margin:0 0 .55rem;font-size:1rem;font-weight:800}
+html:not(#\#):not(#\#) .theme-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:.4rem}
+html:not(#\#):not(#\#) .theme-card{min-height:52px;display:flex;align-items:center;justify-content:center;gap:.35rem;flex-direction:column;padding:.4rem;border:1px solid var(--line);border-radius:var(--control-radius,13px);background:var(--panel);color:var(--ink);font-size:1rem;font-weight:750;text-align:center}
 html:not(#\#):not(#\#) .theme-card[aria-checked=true]{border:2px solid var(--sun-strong);background:color-mix(in oklch,var(--sun) 15%,var(--panel))}
 html:not(#\#):not(#\#) .theme-card:hover{background:var(--panel-muted)}
 html:not(#\#):not(#\#) .theme-swatch{width:100%;height:20px;border-radius:5px;border:1px solid var(--line);background:linear-gradient(100deg,#e9eee2 0 33%,#f2a338 33% 67%,#183b30 67%)}
@@ -62,11 +62,11 @@ html:not(#\#):not(#\#) .theme-type-large{font-size:1.45rem}
 html:not(#\#):not(#\#) .theme-type-dm-sans{font-family:DMSans,Arial,sans-serif}
 html:not(#\#):not(#\#) .theme-type-bricolage{font-family:Bricolage,Arial,sans-serif}
 html:not(#\#):not(#\#) .theme-surface-translucent{opacity:.55}
-html:not(#\#):not(#\#) .theme-panel-foot{padding:.8rem 1.1rem;border-top:1px solid var(--line)}
+html:not(#\#):not(#\#) .theme-panel-foot{padding:.8rem 1.1rem calc(.8rem + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 html:not(#\#):not(#\#) .theme-panel-foot button{width:100%;min-height:44px}
 html:not(#\#):not(#\#) .theme-panel a:focus-visible,html:not(#\#):not(#\#) .theme-panel button:focus-visible{outline:3px solid var(--sun-strong);outline-offset:2px}
-@media(max-width:639px){html:not(#\#):not(#\#) .theme-panel{inset:0 0 0 auto;width:min(100vw,430px);max-height:100dvh;border-radius:0}html:not(#\#):not(#\#) .theme-panel-head{padding-top:calc(1rem + env(safe-area-inset-top))}html:not(#\#):not(#\#) .theme-panel-foot{padding-bottom:calc(.8rem + env(safe-area-inset-bottom))}}
-html:not(#\#):not(#\#) .theme-kicker{margin:0;color:var(--muted);font-size:.68rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+@media(min-width:640px){html:not(#\#):not(#\#) .theme-panel{inset:74px 1rem auto auto;width:min(430px,calc(100vw - 2rem));max-height:calc(100dvh - 86px);border-radius:var(--panel-radius,23px)}html:not(#\#):not(#\#) .theme-panel-head{padding-top:1.1rem}html:not(#\#):not(#\#) .theme-panel-foot{padding-bottom:.8rem}}
+html:not(#\#):not(#\#) .theme-kicker{margin:0;color:var(--muted);font-size:1rem;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
 html:not(#\#):not(#\#) .theme-icon{width:1rem;height:1rem;flex:none}
 html:not(#\#):not(#\#) .theme-icon-sun{display:none}
 html:not(#\#):not(#\#)[data-appearance=dark] .theme-icon-sun{display:block}
@@ -77,14 +77,17 @@ html:not(#\#):not(#\#) .theme-home{display:grid;gap:.6rem;justify-items:start}
 html:not(#\#):not(#\#) .theme-home[hidden]{display:none}
 html:not(#\#):not(#\#) .theme-home-body{margin:0;color:var(--muted)}
 /* Infima hides navbar items under 997px; the Appearance button stays in the header at every width. */
-@media(max-width:996px){html:not(#\#):not(#\#) .navbar__items--right>.navbar__item.waylock-theme-item:not(#\#):not(#\#){display:flex}html:not(#\#):not(#\#) .menu__list-item.waylock-theme-item:not(#\#):not(#\#){display:none}}
+html:not(#\#):not(#\#) .navbar__items--right>.navbar__item.waylock-theme-item:not(#\#):not(#\#){display:flex}html:not(#\#):not(#\#) .menu__list-item.waylock-theme-item:not(#\#):not(#\#){display:none}
 html:not(#\#):not(#\#) .navbar__item.waylock-theme-item{display:flex;align-items:center;padding:0 .25rem}
 html:not(#\#):not(#\#) .theme-panel .button-outline{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:var(--control-radius,13px);background:transparent;color:var(--ink);font-weight:800;cursor:pointer}
 html:not(#\#):not(#\#) .theme-panel .button-outline:hover{background:var(--panel-muted)}
 html:not(#\#):not(#\#) .theme-panel .button-outline:active{transform:translateY(1px)}
 html:not(#\#):not(#\#) .theme-panel button{font-family:inherit}
+html:not(#\#):not(#\#) .theme-panel-foot button{font-size:1rem}
+@media(min-width:640px){html:not(#\#):not(#\#) .theme-kicker{font-size:.68rem;letter-spacing:.12em}html:not(#\#):not(#\#) .theme-intro,html:not(#\#):not(#\#) .theme-axis h3{font-size:.78rem}html:not(#\#):not(#\#) .theme-cards{grid-template-columns:repeat(auto-fit,minmax(86px,1fr))}html:not(#\#):not(#\#) .theme-card{font-size:.68rem}html:not(#\#):not(#\#) .theme-panel-foot button{font-size:.8333rem}}
 
 /* Phones: Docusaurus floats the search box over the right edge; put it back in the row beside the button. */
-@media(max-width:996px){html:not(#\#):not(#\#) [class*=navbarSearchContainer_]{position:static;padding:0}}
+html:not(#\#):not(#\#) [class*=navbarSearchContainer_]{position:static;padding:0}
+@media(min-width:997px){html:not(#\#):not(#\#) [class*=navbarSearchContainer_]{padding:0 var(--ifm-navbar-item-padding-horizontal)}}
 /* Docusaurus's navbar sits at z-index 200; the panel and its phone sheet go above it, close button included. */
 html:not(#\#):not(#\#) .theme-panel{z-index:var(--ifm-z-index-overlay,400)}

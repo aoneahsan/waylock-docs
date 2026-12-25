@@ -9,7 +9,7 @@ slug: /compare/routific
 
 # Moving from Routific to Waylock
 
-Checked on 20 December 2026. Route planning for delivery businesses, priced by orders. See <a href="https://www.routific.com" target="_blank" rel="noopener noreferrer nofollow">Routific</a> for its own details.
+Checked on 20 December 2026. Route planning for delivery businesses, priced by orders. See <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> for its own details.
 
 ## What does each cost?
 

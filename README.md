@@ -19,7 +19,7 @@ The build produces `build/` with prerendered pages, `sitemap.xml`, `feed.xml`, `
 
 - Start page: `src/pages/index.tsx`; approved visual reference: the separate Waylock click dummy's `docs-home.html`.
 - Task guides: `docs/` and `sidebars.ts`. Keep claims tied to observed app behaviour and the release-status page.
-- Site config, SEO and host: `docusaurus.config.ts`, `src/build/` (a local plugin: page-ledger checks, `sitemap.xml`, `feed.xml`, 404 and the `waylock:*` commands), `static/robots.txt`, and `static/CNAME`.
+- Site config, SEO and host: `docusaurus.config.ts`, `src/build/` (a local plugin: page-ledger checks, `sitemap.xml`, `feed.xml`, 404, the Content-Security-Policy tag and the `waylock:*` commands), `static/robots.txt`, and `static/CNAME`.
 - Public links to Waylock's Privacy Policy, Terms and deletion page point to the marketing host. Verify those pages are live before publishing this site.
 - Story Gate 4 covers every page here. `yarn publish:check` requires the approved release facts and live website links. Device and deletion proof later determine when cautious wording can change. The public guides do not link to an APK while Waylock is in Play internal testing.
 - After a words change, `yarn build` names the page that moved; `yarn ledger` prints the fingerprints for `src/content/page-dates.json`.

@@ -4,40 +4,40 @@
 .hero { padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
 /* Infima's heading rules carry a boosted specificity in this build, so the hero size needs !important, as in custom.css. */
 .hero h1 { max-width: 15ch; margin: .4rem 0 1rem !important; font-size: clamp(2.4rem, 6vw, 4.6rem) !important; line-height: 1 !important; letter-spacing: -.055em; }
-.kicker { margin: 0; color: var(--forest); font-size: .72rem; font-weight: 900; letter-spacing: .15em; }
+.kicker { margin: 0; color: var(--forest); font-size: 1rem; font-weight: 900; letter-spacing: .06em; }
 [data-theme='dark'] .kicker { color: var(--sun); }
-.lead { max-width: 62ch; margin: 0 0 .8rem; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.18rem); line-height: 1.6; }
-.updated { margin: 0; font-size: .88rem; font-weight: 700; }
+.lead { max-width: var(--waylock-measure); margin: 0 0 .8rem; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.18rem); line-height: 1.6; }
+.updated { margin: 0; font-size: 1rem; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin-top: 1.5rem; }
 .secondary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; text-decoration: underline; text-underline-offset: .2em; }
 .block { padding-block: clamp(2rem, 5vw, 3.2rem); border-bottom: 1px solid var(--line); }
 .block:last-child { border-bottom: 0; }
-.block > p { max-width: 64ch; line-height: 1.6; }
-.drivers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; padding: 0; list-style: none; }
+.block > p { max-width: var(--waylock-measure); line-height: 1.6; }
+.drivers { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; padding: 0; list-style: none; }
 .drivers li { display: flex; flex-direction: column; gap: .45rem; padding: 1.3rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--panel); }
 .drivers h3 { margin: .3rem 0 0; font-size: 1.15rem; }
 .drivers p { margin: 0; color: var(--muted); line-height: 1.55; }
 .stop { width: 2.1rem; height: 2.1rem; display: grid; place-items: center; border-radius: 50%; background: var(--forest); color: #fff; font-weight: 850; }
 [data-theme='dark'] .stop { background: var(--sun); color: var(--forest); }
-.turn { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.5rem); margin-top: 1.5rem; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1.2rem; background: var(--panel); }
+.turn { display: grid; grid-template-columns: 1fr; gap: clamp(1rem, 3vw, 2.5rem); margin-top: 1.5rem; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1.2rem; background: var(--panel); }
 .turn h3 { margin: 0 0 .5rem; }
 .turn p { margin: 0; line-height: 1.6; }
 .lines { display: grid; gap: .9rem; margin: 0; padding: 0; list-style: none; }
-.lines li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: .9rem; align-items: center; font-weight: 750; line-height: 1.35; }
+.lines li { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: .9rem; align-items: center; font-weight: 750; line-height: 1.35; }
 .line { height: 0; border-top: 5px solid var(--sun); }
 .line_back { border-top-style: dashed; border-top-color: oklch(.6 .12 218); }
 .line_now { border-top-style: dotted; border-top-color: oklch(.62 .12 158); }
 [data-theme='dark'] .line_back { border-top-color: oklch(.76 .1 218); }
 [data-theme='dark'] .line_now { border-top-color: oklch(.76 .11 158); }
-.note { margin-top: 1.2rem; padding: .9rem 1.1rem; border-inline-start: 4px solid var(--sun); background: var(--panel); font-size: .92rem; }
+.note { margin-top: 1.2rem; padding: .9rem 1.1rem; border-inline-start: 4px solid var(--sun); background: var(--panel); font-size: 1rem; }
 .route { display: grid; margin: 1.6rem 0 0; padding: 0; padding-inline-start: 1.4rem; border-inline-start: 3px solid var(--sun); list-style: none; }
-.route li { position: relative; display: grid; grid-template-columns: minmax(8rem, 11rem) minmax(0, 1fr); gap: .3rem 1.2rem; align-items: baseline; margin: 0; padding: .85rem 0; border-bottom: 1px solid var(--line); }
+.route li { position: relative; display: grid; grid-template-columns: 1fr; gap: .3rem 1.2rem; align-items: baseline; margin: 0; padding: .85rem 0; border-bottom: 1px solid var(--line); }
 .route li::before { content: ''; position: absolute; inset-inline-start: calc(-1.4rem - 9px); top: 1.15rem; width: .9rem; height: .9rem; border: 3px solid var(--sun); border-radius: 50%; background: var(--paper); }
 .route time, .when { font-weight: 800; font-variant-numeric: tabular-nums; }
-.route p { max-width: 62ch; margin: 0; line-height: 1.5; }
+.route p { max-width: var(--waylock-measure); margin: 0; line-height: 1.5; }
 .next { color: var(--muted); border-bottom: 0 !important; }
 .next::before { border-style: dashed !important; background: transparent !important; }
-.built { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.4rem 0 0; }
+.built { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.4rem 0 0; }
 .built div { padding: 1.3rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--panel); }
 .built dt { margin-bottom: .4rem; font-size: 1.1rem; font-weight: 800; }
 .built dd { margin: 0; color: var(--muted); line-height: 1.6; }
@@ -45,7 +45,8 @@
 .more li { display: flex; flex-direction: column; gap: .2rem; padding: .9rem 1rem; border-top: 3px solid var(--forest); }
 [data-theme='dark'] .more li { border-top-color: var(--sun); }
 .more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; text-decoration: underline; text-underline-offset: .2em; }
-.more span { color: var(--muted); font-size: .92rem; line-height: 1.45; }
-.srOnly { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-@media (max-width: 900px) { .drivers, .turn { grid-template-columns: 1fr; } }
-@media (max-width: 640px) { .built { grid-template-columns: 1fr; } .route li { grid-template-columns: 1fr; } .lines li { grid-template-columns: 3rem minmax(0, 1fr); } }
+.more li > span { color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.block :is(p, dd) a { text-decoration: underline !important; }
+/* Phone first: the rules above are the phone's, and each width below adds to them. */
+@media (min-width: 641px) { .kicker { font-size: .72rem; letter-spacing: .15em; } .updated { font-size: .88rem; } .note, .more li > span { font-size: .92rem; } .built { grid-template-columns: repeat(2, minmax(0, 1fr)); } .route li { grid-template-columns: minmax(8rem, 11rem) minmax(0, 1fr); } .lines li { grid-template-columns: 4rem minmax(0, 1fr); } }
+@media (min-width: 901px) { .drivers { grid-template-columns: repeat(3, minmax(0, 1fr)); } .turn { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
