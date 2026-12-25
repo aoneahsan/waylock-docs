@@ -1,0 +1,17 @@
+{
+  "discovery.feed.title": "指南更新动态",
+  "discovery.feed.description": "Waylock 指南和发布状态的更改，都带日期，最新的在前，并附上所改指南的链接。RSS 订阅里也是同样的内容。",
+  "discovery.feed.introDated": "下面是带日期的指南更新，最新的在前。想知道现在的情况，请打开对应的指南；每条更新只记录当天的更改，指南之后可能还会变。",
+  "discovery.feed.rss": "订阅 RSS",
+  "discovery.feed.home.category": "指南",
+  "discovery.feed.home.title": "指南首页现在包含设置、最初的任务和故障排查。",
+  "discovery.feed.home.body": "概览新增了这些内容：第一条路线之前要准备什么、第一次配送和第一次行程的具体步骤、路线背后的思路、术语表，以及应用提示信息的对照说明。",
+  "discovery.feed.developers.category": "开发者",
+  "discovery.feed.developers.title": "密钥、API、助手和 Webhook，用于你自己的 Waylock 记录。",
+  "discovery.feed.developers.body": "访问密钥、API、供 Claude 和 ChatGPT 使用的 MCP 地址、带签名的 Webhook 和两步登录，已于 2026 年 11 月 21 日上线。",
+  "discovery.feed.first.category": "发布",
+  "discovery.feed.first.title": "Waylock 正在内部测试。",
+  "discovery.feed.first.body": "目前还不能公开安装。",
+  "discovery.feed.channel.title": "Waylock 指南更新动态",
+  "discovery.feed.channel.description": "Waylock 公开指南和发布状态的更改，都带日期。"
+}

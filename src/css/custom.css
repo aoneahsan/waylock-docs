@@ -133,3 +133,5 @@ html:not(#\#):not(#\#) [class*=searchQueryInput_] { min-height: var(--waylock-ta
 /* The search word in its box reads at 4.5:1 or more. The open phone menu covers the box's magnifier, which sat on top of it. */
 html:not(#\#):not(#\#) .navbar { --ifm-navbar-search-input-placeholder-color: var(--ifm-color-emphasis-700); }
 html:not(#\#):not(#\#) .navbar-sidebar { z-index: 2; }
+/* The Appearance panel sets the dark theme itself, so the page can hold the light picture alone: show it, it is the same mark. */
+html:not(#\#):not(#\#)[data-theme='dark'] .navbar__logo img:only-child { display: block; }
