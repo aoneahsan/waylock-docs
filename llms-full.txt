@@ -1541,7 +1541,7 @@ Waylock's controls are built, and their device checks are still open. Google's n
 
 Source: https://waylock-docs.aoneahsan.com/guide/developers/
 
-By the Waylock team · Last updated: 21 December 2026
+By the Waylock team · Last updated: 26 December 2026
 
 Your saved places, route plans, stops and trip stop requests can be read and changed from outside Waylock, by tools you connect yourself. A depot spreadsheet with an access key, an assistant such as Claude planning with your routes, or your dispatch system hearing the moment a stop is marked delivered. You set each one up on Other apps : on the website under Account → Other apps (opens in a new tab) , or in the Android app under Settings → Other apps . Both show the same list, so removing something in one place removes it in both.
 
@@ -1581,13 +1581,13 @@ No address in the API reaches these, whatever a key is ticked for.
 
 ## The addresses
 
-Address API base https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1 OpenAPI document …/api/v1/openapi.json (opens in a new tab) , also as Markdown (opens in a new tab) . No key needed MCP, for assistants https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp Confirming an assistant's delete https://waylock.aoneahsan.com/developers/confirm/<id>
+What it is for Address API base https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1 OpenAPI document …/api/v1/openapi.json (opens in a new tab) , also as Markdown (opens in a new tab) . No key needed MCP, for assistants https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp Confirming an assistant's delete https://waylock.aoneahsan.com/developers/confirm/<id>
 
 The addresses sit on Waylock's own Supabase project, which is why they don't carry the waylock.aoneahsan.com name.
 
 ## Limits on each plan
 
-Free Pro Family Access keys at once 5 25 50 API and assistant requests a day 5,000 50,000 100,000 Webhook addresses at once 3 20 40 Connected assistants at once 3 10 25
+Limit Free Pro Family Access keys at once 5 25 50 API and assistant requests a day 5,000 50,000 100,000 Webhook addresses at once 3 20 40 Connected assistants at once 3 10 25
 
 Requests a day count every key and assistant of yours together, and the day starts again at midnight UTC. Each key or assistant is also held to 120 requests a minute, so a runaway script stops early. Other apps shows where you stand under Against your plan . For more room, see plans (opens in a new tab) .
 
