@@ -20,31 +20,45 @@ html:not(#\#):not(#\#) .language--menu{margin-top:1rem;padding-top:.6rem;border-
 /* Infima hides header items under 997px; the globe stays, as the Appearance button does. */
 html:not(#\#):not(#\#) .navbar__items--right>.navbar__item.language-item:not(#\#):not(#\#){display:flex;align-items:center;padding:0 .25rem}
 html:not(#\#):not(#\#) .footer__last-line{display:flex;flex-direction:column;align-items:center;gap:1rem}
-@media(max-width:519.98px){
-  html:not(#\#):not(#\#) .language--header .language__name{display:none}
-  html:not(#\#):not(#\#) .language--header{position:static}
-  /* Menu, mark, globe, Appearance and search stand in one row from 320: the search field gives up the width. */
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) [class*=searchBarContainer_]{margin-inline:8px 0}
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .waylock-theme-item button{margin-inline:0}
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input{width:clamp(72px,calc(100vw - 244px),9rem)}
-  html:not(#\#):not(#\#) .language--header .language__panel{inset-inline:1rem;inset-block-start:calc(100% + .25rem);width:auto}
-}
+/* Phone first. Menu, mark, globe, Appearance and search stand in one row from 320: the search field gives up the width. */
+html:not(#\#):not(#\#) .language--header{position:static}
+html:not(#\#):not(#\#) .language--header .language__name{display:none}
+html:not(#\#):not(#\#) .language--header .language__panel{inset-inline:1rem;inset-block-start:calc(100% + .25rem);width:auto}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) [class*=searchBarContainer_]{margin-inline:8px 0}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .waylock-theme-item button{margin-inline:0}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input{width:clamp(72px,calc(100vw - 244px),9rem)}
 /* The narrowest phones show the magnifier alone, and the field takes the globe's place while someone types. */
-@media(max-width:359.98px){
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input::placeholder{color:transparent}
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item):has(.navbar__search-input:focus) .language-item:not(#\#):not(#\#){display:none}
-  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:124px}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input::placeholder{color:transparent}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item):has(.navbar__search-input:focus) .language-item:not(#\#):not(#\#){display:none}
+html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:124px}
+@media(min-width:360px){
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input::placeholder{color:var(--ifm-navbar-search-input-placeholder-color)}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item):has(.navbar__search-input:focus) .language-item:not(#\#):not(#\#){display:flex}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:clamp(72px,calc(100vw - 244px),9rem)}
+}
+@media(min-width:520px){
+  html:not(#\#):not(#\#) .language--header{position:relative}
+  html:not(#\#):not(#\#) .language--header .language__name{display:inline}
+  html:not(#\#):not(#\#) .language--header .language__panel{inset-inline:auto 0;inset-block-start:calc(100% + .5rem);width:min(19rem,calc(100vw - 2rem))}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) [class*=searchBarContainer_]{margin-inline:16px 0}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .waylock-theme-item button{margin-inline:.5rem 0}
 }
 @media(min-width:701px){
   html:not(#\#):not(#\#) .footer__last-line{flex-direction:row;justify-content:space-between}
   html:not(#\#):not(#\#) .language__title{font-size:.8rem}
 }
 /* The full menu starts at 997px; until there is room for it all, the mark stands for the name and labels keep to one line. */
-@media(min-width:997px) and (max-width:1279.98px){
+@media(min-width:997px){
   html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__title{display:none}
   html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__link{white-space:nowrap}
   html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__item.navbar__link{padding-inline:.5rem}
-  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__search-input{width:8.5rem}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input,html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:8.5rem}
+}
+@media(min-width:1280px){
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__title{display:block}
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__link{white-space:normal}
+  html:not(#\#):not(#\#) .navbar__inner:has(.language-item) .navbar__item.navbar__link{padding-inline:var(--ifm-navbar-item-padding-horizontal)}
+  html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input,html:not(#\#):not(#\#) .navbar__items--right:has(.language-item) .navbar__search-input:focus{width:12.5rem}
 }
 
 /* A sign that points onward points the other way where the text runs from the right. */
