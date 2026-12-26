@@ -158,3 +158,16 @@ curl -s https://waylock-docs.aoneahsan.com/sitemap.xml | grep -c '<loc>'   # exp
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-26 · seo-submit · docs
+
+- IndexNow: failed: fetch failed
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-26 · guides published (gh-pages f888296)
+
+- The developer guide was 456 to 563 px wide on a 390 px phone in every language, and the Russian "About the developer" page 458 px. Both fit now; 430 page views at 390 and 129 at 320 found none too wide.
+- Two empty table corners in the developer guide have names, in ten languages.
+- Live gates after the publish, with Lighthouse: SEO 0 open, AEO 0 open.
