@@ -445,6 +445,7 @@ ZTools guides (opens in a new tab)
 ## windowsweep (opens in a new tab)
 
 A Windows cleanup that names each path first and offers a dry run that removes nothing.
+windowsweep guides (opens in a new tab)
 -
 
 ## AchatAI (opens in a new tab)
