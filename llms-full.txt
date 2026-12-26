@@ -7,7 +7,7 @@
 Source: https://waylock-docs.aoneahsan.com/
 
 Guides / Overview
-The Waylock field guide By the Waylock team · Last updated: 25 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website · All apps
+The Waylock field guide By the Waylock team · Last updated: 26 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website (opens in a new tab) · All apps
 Check release status ↗
 03 · HELD
 
@@ -39,12 +39,12 @@ The release-status guide lists what is left before a public Google Play listing.
 Stop lock, distance range and the locked route after a wrong turn, with their limits.
 -
 
-### Compare the plans on the website
+### Compare the plans on the website (opens in a new tab)
 
 Free costs nothing. Pro is $9.99 a month or $99.90 a year, bought through Polar on the website.
 -
 
-### See where Waylock can be installed
+### See where Waylock can be installed (opens in a new tab)
 
 The download page links to Google Play once open testing begins. For now, only invited testers can install.
 
@@ -89,8 +89,8 @@ The controls still need device and released-app verification. Check an estimated
 
 ## Where are account and data details?
 
-Account and data links to Waylock's Privacy Policy , Terms of Service and account deletion page . The deletion flow requires you to sign in and confirm with Google again, whether you use the website after uninstalling or the Android app. A requested deletion waits 7 days, and you can cancel it during that wait. Both paths still need live verification. Plans are bought on the website through Polar, not in the app.
-Privacy Policy ↗ Terms of Service ↗ Account deletion ↗
+Account and data links to Waylock's Privacy Policy (opens in a new tab) , Terms of Service (opens in a new tab) and account deletion page (opens in a new tab) . The deletion flow requires you to sign in and confirm with Google again, whether you use the website after uninstalling or the Android app. A requested deletion waits 7 days, and you can cancel it during that wait. Both paths still need live verification. Plans are bought on the website (opens in a new tab) through Polar, not in the app.
+Privacy Policy ↗ (opens in a new tab) Terms of Service ↗ (opens in a new tab) Account deletion ↗ (opens in a new tab)
 
 05 / Setup
 
@@ -250,7 +250,7 @@ New route The dotted line that continues from where you are instead of returning
 Distance range A from and to distance along the road where a trip stop should fall, in kilometres or miles.
 Stop outcome What happened at a stop: Delivered, Could not deliver or Skipped. Outcomes are saved with the trip.
 Leg One part of a long saved trip, started on its own after a fresh route check.
-Your own AI key An Anthropic or OpenAI key you add in Settings. It is encrypted on the phone, lifts only Waylock's daily AI cap, and your provider may charge you for its use.
+Your own AI key An Anthropic or OpenAI key you can save in Settings, encrypted on the phone. Using it is not switched on yet, so no request carries it today.
 
 ## Troubleshooting map: what a message means
 
@@ -282,7 +282,7 @@ Still stuck? Email the code, your phone model, your Android version and the step
 
 ## What your plan changes in these guides
 
-Free costs nothing. It plans a run on your phone with held stops and First and Last, then opens the estimated order in Google Maps for the driving. Place searches inside Waylock are not included on Free, so stops come from map pins. Pro is $9.99 a month or $99.90 a year, for one driver. It adds place search inside the app, the Trip planner, guidance inside Waylock with the locked route on top, and the off-route choices. Family, from $26.97 a month for three seats at $8.99 a seat, is Pro for a household and is not on sale yet. Plans are bought on the website after signing in with Google, through Polar's checkout. Polar's billing portal is where you cancel or change your card. The app itself sells nothing. Plans and prices on the website
+Free costs nothing. It plans a run on your phone with held stops and First and Last, then opens the estimated order in Google Maps for the driving. Place searches inside Waylock are not included on Free, so stops come from map pins. Pro is $9.99 a month or $99.90 a year, for one driver. It adds place search inside the app, the Trip planner, guidance inside Waylock with the locked route on top, and the off-route choices. Family, from $26.97 a month for three seats at $8.99 a seat, is Pro for a household and is not on sale yet. Plans are bought on the website after signing in with Google, through Polar's checkout. Polar's billing portal is where you cancel or change your card. The app itself sells nothing. Plans and prices on the website (opens in a new tab)
 
 ## How these guides are written and kept
 
@@ -306,7 +306,7 @@ For an ordinary product, account or legal question, email aoneahsan@gmail.com . 
 
 Source: https://waylock-docs.aoneahsan.com/about-developer/
 
-ABOUT THE DEVELOPER Ahsan Mahmood (aoneahsan) started Waylock while planning a road trip for a holiday. He wanted to ask for a petrol station within the next 5 km and keep the route he had already chosen. Google Maps is good, and it doesn't do that. If you are reading these guides to decide whether to rely on a planned control, this page says who is behind Waylock and what has actually happened so far, by date. By the Waylock team · Last updated: 21 December 2026 Visit Ahsan's portfolio (opens in a new tab) Zaions, where he publishes his products (opens in a new tab)
+ABOUT THE DEVELOPER Ahsan Mahmood (aoneahsan) started Waylock while planning a road trip for a holiday. He wanted to ask for a petrol station within the next 5 km and keep the route he had already chosen. Google Maps is good, and it doesn't do that. If you are reading these guides to decide whether to rely on a planned control, this page says who is behind Waylock and what has actually happened so far, by date. By the Waylock team · Last updated: 26 December 2026 Visit Ahsan's portfolio (opens in a new tab) Zaions, where he publishes his products (opens in a new tab)
 
 ## Why Waylock exists
 
@@ -351,6 +351,7 @@ Each date below comes from a commit in one of Waylock's repositories or from a d
 - 17 November 2026 The Waylock website can be added to a phone's home screen. Nothing is cached for offline use.
 - 19 November 2026 Version 1.5.0 (code 5) is built, with a fix for signed builds that crashed when the map opened.
 - 21 November 2026 Developer access goes live: access keys, an API, a connection for assistants such as Claude and ChatGPT, signed webhooks and two-step sign-in.
+- 25 December 2026 Version 1.6.0 (code 6) is built, in ten languages.
 - Not dated yet Open testing on Google Play. The availability page (opens in a new tab) will link to it when it begins.
 
 ## How Waylock is built
@@ -2358,11 +2359,11 @@ Free holds 3 webhook addresses at once, Pro 20 and Family 40.
 
 Source: https://waylock-docs.aoneahsan.com/guide/release-status/
 
-By the Waylock team · Last updated: 21 December 2026
+By the Waylock team · Last updated: 26 December 2026
 
 Waylock is in internal testing. Public installation is not available yet. Invited testers install through Google Play using the private opt-in link. This page will link to Google Play when open testing or production begins. Plans are bought on the website (opens in a new tab) through Polar, not in the app.
 
-The current Android build identifies itself as version 1.2.0 (code 2), but its route controls still need device checks before these guides can give steps, and Play submission remains open. These guides describe intended controls, not instructions proven on a device.
+The current Android build identifies itself as version 1.6.0 (code 6), but its route controls still need device checks before these guides can give steps, and Play submission remains open. These guides describe intended controls, not instructions proven on a device.
 
 ## Where can I check again?
 
