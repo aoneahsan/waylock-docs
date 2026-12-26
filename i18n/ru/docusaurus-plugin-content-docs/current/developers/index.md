@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## Адреса {/* #the-addresses */}
 
-| | Адрес |
+| Для чего | Адрес |
 |---|---|
 | Базовый адрес API | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | Документ OpenAPI | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), а также в [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). Ключ не нужен |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## Лимиты по тарифам {/* #limits-on-each-plan */}
 
-| | Бесплатный | Pro | Семейный |
+| Лимит | Бесплатный | Pro | Семейный |
 |---|---|---|---|
 | Ключи доступа одновременно | 5 | 25 | 50 |
 | Запросы API и ассистентов в день | 5 000 | 50 000 | 100 000 |

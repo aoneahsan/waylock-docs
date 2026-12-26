@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## पते {/* #the-addresses */}
 
-| | पता |
+| किस काम के लिए | पता |
 |---|---|
 | API का मूल पता | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | OpenAPI दस्तावेज़ | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md) में भी। कुंजी नहीं चाहिए |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## हर प्लान की सीमाएँ {/* #limits-on-each-plan */}
 
-| | मुफ़्त | Pro | परिवार |
+| सीमा | मुफ़्त | Pro | परिवार |
 |---|---|---|---|
 | एक साथ एक्सेस कुंजियाँ | 5 | 25 | 50 |
 | रोज़ API और असिस्टेंट के अनुरोध | 5,000 | 50,000 | 100,000 |

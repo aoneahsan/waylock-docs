@@ -80,7 +80,8 @@ html:not([data-laid-out], :has(:target)) .eco-band:not([data-laid-out]) { contai
 /* Words for a screen reader only, such as "(opens in a new tab)". */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 /* A guide's table scrolls inside its own box (components/TableRegion.tsx). */
-.table-region { margin-bottom: var(--ifm-spacing-vertical); overflow-x: auto; }
+/* Positioned, so a link's screen-reader words (.sr-only) scroll with the table; without it they widen the page. */
+.table-region { position: relative; margin-bottom: var(--ifm-spacing-vertical); overflow-x: auto; }
 html:not(#\#):not(#\#) .table-region > table { display: table; margin: 0; }
 /* Phone text: nothing meant for reading is under 16px. The smaller labels and notes come back where the screen is wider. */
 html:root:not(#\#):not(#\#) { --ifm-code-font-size: 100% }

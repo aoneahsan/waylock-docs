@@ -56,7 +56,7 @@ Nenhum endereço da API chega a isso, seja o que for que a chave tenha marcado.
 
 ## Os endereços {/* #the-addresses */}
 
-| | Endereço |
+| Para que serve | Endereço |
 |---|---|
 | Base da API | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | Documento OpenAPI | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), também em [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). Não precisa de chave |
@@ -67,7 +67,7 @@ Os endereços ficam no projeto Supabase do próprio Waylock, por isso não levam
 
 ## Limites de cada plano {/* #limits-on-each-plan */}
 
-| | Grátis | Pro | Família |
+| Limite | Grátis | Pro | Família |
 |---|---|---|---|
 | Chaves de acesso ao mesmo tempo | 5 | 25 | 50 |
 | Requisições da API e de assistentes por dia | 5.000 | 50.000 | 100.000 |

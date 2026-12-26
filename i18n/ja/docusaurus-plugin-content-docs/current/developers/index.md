@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## アドレス {/* #the-addresses */}
 
-| | アドレス |
+| 用途 | アドレス |
 |---|---|
 | API のベース | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | OpenAPI ドキュメント | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json)。[Markdown 版](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md)もあります。キーは不要です |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## プランごとの上限 {/* #limits-on-each-plan */}
 
-| | 無料 | Pro | ファミリー |
+| 上限 | 無料 | Pro | ファミリー |
 |---|---|---|---|
 | 同時に持てるアクセスキー | 5 | 25 | 50 |
 | API とアシスタントのリクエスト（1日） | 5,000 | 50,000 | 100,000 |

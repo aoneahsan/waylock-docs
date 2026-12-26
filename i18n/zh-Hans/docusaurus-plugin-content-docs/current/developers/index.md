@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## 地址 {/* #the-addresses */}
 
-| | 地址 |
+| 用途 | 地址 |
 |---|---|
 | API 基础地址 | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | OpenAPI 文档 | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json)，也有 [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md) 版本。不需要密钥 |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## 各套餐的上限 {/* #limits-on-each-plan */}
 
-| | 免费版 | Pro | 家庭版 |
+| 限额 | 免费版 | Pro | 家庭版 |
 |---|---|---|---|
 | 同时拥有的访问密钥 | 5 | 25 | 50 |
 | 每天的 API 和助手请求 | 5,000 | 50,000 | 100,000 |

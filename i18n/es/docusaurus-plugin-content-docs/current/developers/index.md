@@ -56,7 +56,7 @@ Ninguna dirección de la API llega a esto, sean cuales sean las casillas marcada
 
 ## Las direcciones {/* #the-addresses */}
 
-| | Dirección |
+| Para qué sirve | Dirección |
 |---|---|
 | Base de la API | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | Documento OpenAPI | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), también en [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). No hace falta una clave |
@@ -67,7 +67,7 @@ Las direcciones están en el propio proyecto de Supabase de Waylock; por eso no 
 
 ## Límites de cada plan {/* #limits-on-each-plan */}
 
-| | Gratis | Pro | Familia |
+| Límite | Gratis | Pro | Familia |
 |---|---|---|---|
 | Claves de acceso a la vez | 5 | 25 | 50 |
 | Pedidos de la API y de asistentes por día | 5,000 | 50,000 | 100,000 |

@@ -56,7 +56,7 @@ No address in the API reaches these, whatever a key is ticked for.
 
 ## The addresses
 
-| | Address |
+| What it is for | Address |
 |---|---|
 | API base | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | OpenAPI document | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), also as [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). No key needed |
@@ -67,7 +67,7 @@ The addresses sit on Waylock's own Supabase project, which is why they don't car
 
 ## Limits on each plan
 
-| | Free | Pro | Family |
+| Limit | Free | Pro | Family |
 |---|---|---|---|
 | Access keys at once | 5 | 25 | 50 |
 | API and assistant requests a day | 5,000 | 50,000 | 100,000 |

@@ -9,6 +9,8 @@
 .lead { max-width: var(--waylock-measure); margin: 0 0 .8rem; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.18rem); line-height: 1.6; }
 .updated { margin: 0; font-size: 1rem; font-weight: 700; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin-top: 1.5rem; }
+/* A long label wraps on a phone; Infima keeps a button on one line, with the boosted weight noted above. */
+.actions :global(.button) { white-space: normal !important; }
 .secondary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; text-decoration: underline; text-underline-offset: .2em; }
 .block { padding-block: clamp(2rem, 5vw, 3.2rem); border-bottom: 1px solid var(--line); }
 .block:last-child { border-bottom: 0; }

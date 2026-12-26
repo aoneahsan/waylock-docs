@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## پتے {/* #the-addresses */}
 
-| | پتہ |
+| کس کام کے لیے | پتہ |
 |---|---|
 | API کا بنیادی پتہ | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | OpenAPI دستاویز | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json)، اور [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md) میں بھی۔ کلید کی ضرورت نہیں |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## ہر پلان کی حدیں {/* #limits-on-each-plan */}
 
-| | مفت | Pro | فیملی |
+| حد | مفت | Pro | فیملی |
 |---|---|---|---|
 | ایک وقت میں رسائی کی کلیدیں | 5 | 25 | 50 |
 | روزانہ API اور اسسٹنٹ کی درخواستیں | 5,000 | 50,000 | 100,000 |

@@ -56,7 +56,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## العناوين {/* #the-addresses */}
 
-| | العنوان |
+| الغرض منه | العنوان |
 |---|---|
 | عنوان API الأساسي | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | مستند OpenAPI | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json)، ومتاح أيضًا بصيغة [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). لا يحتاج إلى مفتاح |
@@ -67,7 +67,7 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## حدود كل باقة {/* #limits-on-each-plan */}
 
-| | المجانية | Pro | العائلية |
+| الحد | المجانية | Pro | العائلية |
 |---|---|---|---|
 | مفاتيح الوصول في الوقت نفسه | 5 | 25 | 50 |
 | طلبات API والمساعدين في اليوم | 5,000 | 50,000 | 100,000 |

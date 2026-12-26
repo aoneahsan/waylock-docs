@@ -56,7 +56,7 @@ Aucune adresse de l’API n’y mène, quelles que soient les cases cochées pou
 
 ## Les adresses {/* #the-addresses */}
 
-| | Adresse |
+| À quoi cela sert | Adresse |
 |---|---|
 | Base de l’API | `https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1` |
 | Document OpenAPI | [`…/api/v1/openapi.json`](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json), aussi en [Markdown](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.md). Aucune clé nécessaire |
@@ -67,7 +67,7 @@ Ces adresses se trouvent sur le projet Supabase de Waylock, c’est pourquoi ell
 
 ## Les limites de chaque formule {/* #limits-on-each-plan */}
 
-| | Gratuit | Pro | Famille |
+| Limite | Gratuit | Pro | Famille |
 |---|---|---|---|
 | Clés d’accès à la fois | 5 | 25 | 50 |
 | Requêtes d’API et d’assistant par jour | 5 000 | 50 000 | 100 000 |
