@@ -13,8 +13,8 @@
   "hostedDeletionAndStatusProof": false,
   "websiteLegalLinksLive": true,
   "firstFeedPublicationDate": "2026-11-08",
-  "signedBuildVersion": "1.2.0",
-  "signedBuildVersionCode": 2,
+  "signedBuildVersion": "1.6.0",
+  "signedBuildVersionCode": 6,
   "storyGate4ApprovalLog": [
     {
       "date": "2026-12-18",

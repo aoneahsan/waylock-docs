@@ -33,6 +33,7 @@
   "journey.8.body": "Waylock のウェブサイトを、スマホのホーム画面に追加できるようになりました。オフライン用のキャッシュは一切ありません。",
   "journey.9.body": "バージョン 1.5.0（コード 5）をビルドしました。地図を開くと署名済みビルドが落ちる問題を直しています。",
   "journey.10.body": "開発者向けの機能を公開しました。アクセスキー、API、Claude や ChatGPT などのアシスタントとの接続、署名付き Webhook、2段階ログインです。",
+  "journey.11.body": "バージョン 1.6.0（コード 6）を10の言語でビルドしました。",
   "journey.next.label": "日付は未定",
   "journey.next.body": "Google Play でのオープンテスト。始まったら、[提供状況のページ](/download)からリンクします。",
   "built.title": "Waylock の作り",

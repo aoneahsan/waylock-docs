@@ -48,3 +48,16 @@ export function pagePath(pathname: string): string {
   const [, first = ''] = pathname.split('/');
   return first !== DEFAULT_LOCALE && isLocale(first) ? pathname.slice(first.length + 1) || '/' : pathname;
 }
+
+const WEBSITE = 'https://waylock.aoneahsan.com';
+/** The website's pages with one address for every language; they open in the language their reader saved. */
+const ONE_ADDRESS = /^\/(account|checkout|auth|oauth|developers|admin|family-invitation|referral|white-label\/thank-you)(\/|$)/;
+
+/** One of the website's pages at its address in a language, so a reader crossing over keeps theirs. Any other address, and any file, stays. */
+export function websiteHref(href: string, locale: LocaleId): string {
+  if (locale === DEFAULT_LOCALE || !(href === WEBSITE || href.startsWith(`${WEBSITE}/`))) return href;
+  const rest = href.slice(WEBSITE.length);
+  const path = rest.replace(/[?#].*$/, '');
+  if (ONE_ADDRESS.test(path) || /\.[a-z\d]+$/.test(path)) return href;
+  return `${WEBSITE}/${locale}${rest === '/' ? '' : rest}`;
+}

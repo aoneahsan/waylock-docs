@@ -1,5 +1,7 @@
 import words from '@words/shared.json';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
+import {currentLocale} from '../i18n/current';
+import {websiteHref} from '../i18n/locales';
 import {openStorage} from './storage';
 
 const SEEN_KEY = 'legal-notice-seen';
@@ -8,7 +10,7 @@ const SITE = 'https://waylock.aoneahsan.com';
 
 function link(label: string, href: string): HTMLAnchorElement {
   const anchor = document.createElement('a');
-  anchor.href = href;
+  anchor.href = websiteHref(href, currentLocale);
   anchor.textContent = label;
   return anchor;
 }

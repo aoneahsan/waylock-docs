@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "Leg",
   "home.glossary.leg.text": "One part of a long saved trip, started on its own after a fresh route check.",
   "home.glossary.byok.term": "Your own AI key",
-  "home.glossary.byok.text": "An Anthropic or OpenAI key you add in Settings. It is encrypted on the phone, lifts only Waylock's daily AI cap, and your provider may charge you for its use.",
+  "home.glossary.byok.text": "An Anthropic or OpenAI key you can save in Settings, encrypted on the phone. Using it is not switched on yet, so no request carries it today.",
   "home.trouble.heading": "Troubleshooting map: what a message means",
   "home.trouble.intro": "Find the words on your screen, then the next step. Codes are worth keeping: they tell support which step stopped.",
   "home.trouble.signIn.heading": "Signing in",

@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "路段",
   "home.glossary.leg.text": "已保存的长行程中的一段，重新核对路线后单独开始。",
   "home.glossary.byok.term": "自己的 AI 密钥",
-  "home.glossary.byok.text": "你在设置中添加的 Anthropic 或 OpenAI 密钥。它在手机上加密保存，只取消 Waylock 的每日 AI 上限；服务商可能会就使用向你收费。",
+  "home.glossary.byok.text": "你可以在设置中保存的 Anthropic 或 OpenAI 密钥，在手机上加密保存。使用密钥的功能还没有开启，所以现在没有任何请求会带上它。",
   "home.trouble.heading": "故障排查：提示信息是什么意思",
   "home.trouble.intro": "找到屏幕上的那句话，再看下一步。代码值得记下来，它能告诉支持团队是哪一步停住了。",
   "home.trouble.signIn.heading": "登录",

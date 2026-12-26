@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import words from '@words/home.json';
+import {NewTabLink} from './NewTabLink';
 import {concepts, firstDelivery, firstRun, firstTrip, glossary, onTheRoad, setup, type GuideStep, type GuideTerm} from '../content/home-guide';
 import {aboutGuides, plansInPractice, troubleshooting} from '../content/home-help';
 
@@ -67,7 +68,7 @@ export function HomeReference(): React.JSX.Element {
     <section id="plans-in-practice" className="guide-about" aria-labelledby="plans-in-practice-title">
       <h2 id="plans-in-practice-title">{plansInPractice.heading}</h2>
       {plansInPractice.paragraphs.map(text => <p key={text}>{text}</p>)}
-      <p className="link-alone"><a href="https://waylock.aoneahsan.com/plans">{words['home.link.plans']}</a></p>
+      <p className="link-alone"><NewTabLink href="https://waylock.aoneahsan.com/plans">{words['home.link.plans']}</NewTabLink></p>
     </section>
     <section id="these-guides" className="guide-about" aria-labelledby="these-guides-title">
       <h2 id="these-guides-title">{aboutGuides.heading}</h2>

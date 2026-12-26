@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "区間",
   "home.glossary.leg.text": "保存した長い旅程の一部。ルートを確認し直してから、1つずつ始めます。",
   "home.glossary.byok.term": "自分の AI キー",
-  "home.glossary.byok.text": "設定で追加する Anthropic か OpenAI のキー。スマホの中で暗号化されます。外れるのは Waylock の1日の AI 上限だけで、使った分は提供元から請求されることがあります。",
+  "home.glossary.byok.text": "設定に保存できる Anthropic か OpenAI のキー。スマホの中で暗号化されます。キーを使う機能はまだ有効になっていないため、今はどのリクエストにもキーは付きません。",
   "home.trouble.heading": "困ったとき: メッセージの意味",
   "home.trouble.intro": "画面に出ている言葉を探し、次にすることを見てください。コードは控えておいてください。どこで止まったかが、サポートに伝わります。",
   "home.trouble.signIn.heading": "ログイン",

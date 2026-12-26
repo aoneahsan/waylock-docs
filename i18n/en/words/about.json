@@ -33,6 +33,7 @@
   "journey.8.body": "The Waylock website can be added to a phone's home screen. Nothing is cached for offline use.",
   "journey.9.body": "Version 1.5.0 (code 5) is built, with a fix for signed builds that crashed when the map opened.",
   "journey.10.body": "Developer access goes live: access keys, an API, a connection for assistants such as Claude and ChatGPT, signed webhooks and two-step sign-in.",
+  "journey.11.body": "Version 1.6.0 (code 6) is built, in ten languages.",
   "journey.next.label": "Not dated yet",
   "journey.next.body": "Open testing on Google Play. The [availability page](/download) will link to it when it begins.",
   "built.title": "How Waylock is built",

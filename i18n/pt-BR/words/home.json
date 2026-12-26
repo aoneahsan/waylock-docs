@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "Trecho",
   "home.glossary.leg.text": "Uma parte de uma viagem longa salva, iniciada separadamente depois de uma nova verificação da rota.",
   "home.glossary.byok.term": "Sua chave de IA própria",
-  "home.glossary.byok.text": "Uma chave da Anthropic ou da OpenAI que você adiciona nos Ajustes. Ela fica criptografada no celular, só retira o limite diário de IA do Waylock, e seu provedor pode cobrar pelo uso.",
+  "home.glossary.byok.text": "Uma chave da Anthropic ou da OpenAI que você pode salvar nos Ajustes, criptografada no celular. O uso dela ainda não está ativado, então hoje nenhum pedido a leva.",
   "home.trouble.heading": "Mapa de problemas: o que cada mensagem quer dizer",
   "home.trouble.intro": "Ache as palavras que estão na sua tela e veja o próximo passo. Vale guardar os códigos: eles dizem ao suporte em que etapa parou.",
   "home.trouble.signIn.heading": "Ao entrar na conta",

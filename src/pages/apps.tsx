@@ -3,6 +3,8 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import words from '@words/apps.json';
+import {currentLocale} from '../i18n/current';
+import {websiteHref} from '../i18n/locales';
 import {CURRENT_SURFACE, PLATFORMS} from '@site/src/data/platforms';
 import styles from './apps.module.css';
 
@@ -23,7 +25,7 @@ export default function Apps(): ReactNode {
                 <p>{words[`${platform.id}.text`]}</p>
                 {current
                   ? <span className={styles.here}>{words['page.here']}</span>
-                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{words[`${platform.id}.cta`]}</Link>}
+                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={websiteHref(platform.href, currentLocale)}>{words[`${platform.id}.cta`]}</Link>}
               </article>
             );
           })}

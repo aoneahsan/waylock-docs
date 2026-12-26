@@ -33,6 +33,7 @@
   "journey.8.body": "Le site web de Waylock peut être ajouté à l’écran d’accueil d’un téléphone. Rien n’est gardé en cache pour un usage hors ligne.",
   "journey.9.body": "La version 1.5.0 (code 5) est compilée, avec un correctif pour les versions signées qui plantaient à l’ouverture de la carte.",
   "journey.10.body": "L’accès pour développeurs est ouvert : clés d’accès, API, connexion pour des assistants comme Claude et ChatGPT, webhooks signés et connexion en deux étapes.",
+  "journey.11.body": "La version 1.6.0 (code 6) est compilée, en dix langues.",
   "journey.next.label": "Pas encore daté",
   "journey.next.body": "Le test ouvert sur Google Play. La [page de disponibilité](/download) y mènera quand il commencera.",
   "built.title": "Comment Waylock est construit",

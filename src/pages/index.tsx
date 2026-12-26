@@ -9,11 +9,12 @@ import {PRIMARY_PLATFORM} from '@site/src/data/platforms';
 import {homeCopy, homeIntro, homeQuestions, popularGuides, startSteps, type HomeLink} from '../content/home';
 import {pageUrl} from '../i18n/current';
 import {homeDefinition} from '../content/home-guide';
+import {NewTabLink} from '../components/NewTabLink';
 import {HomeGettingStarted, HomeReference} from '../components/HomeGuide';
 
 /** A followed link: a guide inside this site, or a page on Waylock's own website. */
 function GuideLink({link}: {link: HomeLink}): React.JSX.Element {
-  return link.external ? <a href={link.href}>{link.title}</a> : <Link to={link.href}>{link.title}</Link>;
+  return link.external ? <NewTabLink href={link.href}>{link.title}</NewTabLink> : <Link to={link.href}>{link.title}</Link>;
 }
 
 /** The home's own JSON-LD: its visible questions and its place in the site (the publisher graph is site-wide). */
@@ -79,7 +80,7 @@ export default function Home(): React.JSX.Element {
                 <GuideByline path="/"/>
                 <p className="lead">{homeDefinition}</p>
                 <p className="lead">{words['home.intro']}</p>
-                <p className="lead">{words['home.getWaylock']} <a href={PRIMARY_PLATFORM.href}>{words['home.website']}</a> · <Link to="/apps">{words['home.allApps']}</Link></p>
+                <p className="lead">{words['home.getWaylock']} <NewTabLink href={PRIMARY_PLATFORM.href}>{words['home.website']}</NewTabLink> · <Link to="/apps">{words['home.allApps']}</Link></p>
                 <a className="text-link" href="#availability">{words['home.checkStatus']}<span className="go" aria-hidden="true">↗</span></a>
               </div>
               <div className="route-drawing" dir="ltr" aria-hidden="true"><svg viewBox="0 0 380 300"><path className="grid" d="M30 0V300M130 0V300M270 0V300M0 50H380M0 180H380M0 250H380"/><path className="path" d="M35 248 C93 221 75 65 145 90 S225 228 345 38"/><circle cx="35" cy="248" r="12"/><circle cx="145" cy="90" r="12"/><circle cx="345" cy="38" r="12"/></svg><span className="held">03 · {words['home.held']}</span></div>
@@ -106,7 +107,7 @@ export default function Home(): React.JSX.Element {
             <div className="group-heading"><span>{homeCopy.popularIndex}</span><h2>{homeCopy.popularHeading}</h2></div>
             <ul id="popular-guides">{popularGuides.map(guide => <li key={guide.href}><GuideLink link={guide}/><span>{guide.text}</span></li>)}</ul>
           </section>
-          <section id="account" className="account-group"><div><span className="group-index">{words['home.accountIndex']}</span><h2>{words['home.accountHeading']}</h2><p><Interpolate values={{accountData: <Link to="/guide/account-and-data">{words['home.accountGuide']}</Link>, privacy: <a href="https://waylock.aoneahsan.com/privacy">{words['home.accountPrivacy']}</a>, terms: <a href="https://waylock.aoneahsan.com/terms">{words['home.accountTerms']}</a>, deletion: <a href="https://waylock.aoneahsan.com/delete-account">{words['home.accountDeletion']}</a>, plans: <a href="https://waylock.aoneahsan.com/plans">{words['home.accountPlans']}</a>}}>{words['home.accountDetail']}</Interpolate></p></div><div className="account-links"><a href="https://waylock.aoneahsan.com/privacy">{words['home.privacy']} <span className="go">↗</span></a><a href="https://waylock.aoneahsan.com/terms">{words['home.terms']} <span className="go">↗</span></a><a href="https://waylock.aoneahsan.com/delete-account">{words['home.deletion']} <span className="go">↗</span></a></div></section>
+          <section id="account" className="account-group"><div><span className="group-index">{words['home.accountIndex']}</span><h2>{words['home.accountHeading']}</h2><p><Interpolate values={{accountData: <Link to="/guide/account-and-data">{words['home.accountGuide']}</Link>, privacy: <NewTabLink href="https://waylock.aoneahsan.com/privacy">{words['home.accountPrivacy']}</NewTabLink>, terms: <NewTabLink href="https://waylock.aoneahsan.com/terms">{words['home.accountTerms']}</NewTabLink>, deletion: <NewTabLink href="https://waylock.aoneahsan.com/delete-account">{words['home.accountDeletion']}</NewTabLink>, plans: <NewTabLink href="https://waylock.aoneahsan.com/plans">{words['home.accountPlans']}</NewTabLink>}}>{words['home.accountDetail']}</Interpolate></p></div><div className="account-links"><NewTabLink href="https://waylock.aoneahsan.com/privacy">{words['home.privacy']} <span className="go">↗</span></NewTabLink><NewTabLink href="https://waylock.aoneahsan.com/terms">{words['home.terms']} <span className="go">↗</span></NewTabLink><NewTabLink href="https://waylock.aoneahsan.com/delete-account">{words['home.deletion']} <span className="go">↗</span></NewTabLink></div></section>
           <HomeGettingStarted/>
           <HomeReference/>
           <section id="questions" className="guide-questions">

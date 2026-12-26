@@ -23,6 +23,7 @@ export const journeyStops: ReadonlyArray<{id: string; date: string}> = [
   {id: '8', date: '2026-11-17'},
   {id: '9', date: '2026-11-19'},
   {id: '10', date: '2026-11-21'},
+  {id: '11', date: '2026-12-25'},
 ];
 
 /** The website pages the shared words link with a site path; on the guides they are absolute and followed. */

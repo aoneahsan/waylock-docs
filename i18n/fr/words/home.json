@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "Étape",
   "home.glossary.leg.text": "Une partie d’un long trajet enregistré, lancée à part après la recherche d’un itinéraire à jour.",
   "home.glossary.byok.term": "Votre propre clé d’IA",
-  "home.glossary.byok.text": "Une clé Anthropic ou OpenAI que vous ajoutez dans les réglages. Elle est chiffrée sur le téléphone, ne supprime que le plafond d’IA quotidien de Waylock, et votre fournisseur peut vous facturer son usage.",
+  "home.glossary.byok.text": "Une clé Anthropic ou OpenAI que vous pouvez enregistrer dans les réglages, chiffrée sur le téléphone. Son utilisation n’est pas encore activée : aujourd’hui, aucune demande ne l’emporte.",
   "home.trouble.heading": "Dépannage : ce que veut dire un message",
   "home.trouble.intro": "Trouvez les mots affichés sur votre écran, puis la marche à suivre. Gardez les codes : ils disent à l’assistance à quelle étape cela s’est arrêté.",
   "home.trouble.signIn.heading": "La connexion",

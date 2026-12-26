@@ -7,7 +7,7 @@ import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {contentPolicy} from './content-policy.mts';
-import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, pagePath, type LocaleId} from '../i18n/locales.ts';
+import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, pagePath, websiteHref, type LocaleId} from '../i18n/locales.ts';
 
 const host = 'https://waylock-docs.aoneahsan.com';
 const siteDir = fileURLToPath(new URL('../..', import.meta.url));
@@ -130,7 +130,7 @@ function checkHome(html: string, nodes: Node[], locale: LocaleId): void {
   const questions = (faq?.mainEntity as Array<{name: string}> | undefined) ?? [];
   if (questions.length < 4 || questions.length > 6) fail(where, `FAQPage has ${questions.length} questions (4-6)`);
   for (const {name} of questions) if (!shows(name)) fail(where, `FAQ question not visible on the page: ${name}`);
-  for (const path of ['/plans', '/download']) if (!main.includes(`https://waylock.aoneahsan.com${path}`)) fail(where, `the body does not link the website's ${path}`);
+  for (const path of ['/plans', '/download']) if (!main.includes(websiteHref(`https://waylock.aoneahsan.com${path}`, locale))) fail(where, `the body does not link the website's ${path}`);
 }
 
 /** /about-developer/: an AboutPage about the publisher, the followed portfolio button, and only real, past dates in order. */
@@ -237,7 +237,7 @@ function run(): void {
     if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
     const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
     // 'raise indexing odds', part 3: the aoneahsan.com project page, followed (the link-law check above refuses nofollow).
-    for (const target of ['https://waylock.aoneahsan.com/', 'https://waylock.aoneahsan.com/plans', 'https://waylock.aoneahsan.com/download', `${localeBase(locale)}ecosystem/`, `${localeBase(locale)}about-developer/`, 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
+    for (const target of [...['/', '/plans', '/download'].map(path => websiteHref(`https://waylock.aoneahsan.com${path}`, locale)), `${localeBase(locale)}ecosystem/`, `${localeBase(locale)}about-developer/`, 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
       if (!tags(footer, 'a').some(a => attributes(a).href === target)) fail(route, `the footer does not link ${target}`);
     }
     if (!visibleText(footer).includes(words(locale, 'site')['footer.credit'])) fail(route, 'the footer credit is missing');

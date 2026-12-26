@@ -33,6 +33,7 @@
   "journey.8.body": "Waylock 网站可以添加到手机主屏幕。没有任何内容会缓存供离线使用。",
   "journey.9.body": "版本 1.5.0（代码 5）构建完成，修复了签名版本在打开地图时崩溃的问题。",
   "journey.10.body": "开发者访问上线：访问密钥、API、与 Claude 和 ChatGPT 等助手的连接、带签名的 Webhook，以及两步登录。",
+  "journey.11.body": "版本 1.6.0（代码 6）构建完成，支持十种语言。",
   "journey.next.label": "日期未定",
   "journey.next.body": "在 Google Play 上公开测试。开始后，[安装页面](/download)会给出链接。",
   "built.title": "Waylock 是怎么做的",

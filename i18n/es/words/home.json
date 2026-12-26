@@ -189,7 +189,7 @@
   "home.glossary.leg.term": "Tramo",
   "home.glossary.leg.text": "Una parte de un viaje largo guardado, que se inicia por separado después de comprobar la ruta otra vez.",
   "home.glossary.byok.term": "Tu clave de IA propia",
-  "home.glossary.byok.text": "Una clave de Anthropic u OpenAI que agregas en Ajustes. Se guarda cifrada en el teléfono, solo quita el tope diario de IA de Waylock, y tu proveedor puede cobrarte por usarla.",
+  "home.glossary.byok.text": "Una clave de Anthropic u OpenAI que puedes guardar en Ajustes, cifrada en el teléfono. Su uso todavía no está activado, así que hoy ningún pedido la lleva.",
   "home.trouble.heading": "Mapa de problemas: qué significa cada mensaje",
   "home.trouble.intro": "Busca las palabras que ves en tu pantalla y luego el siguiente paso. Vale la pena guardar los códigos: le dicen a soporte en qué paso se detuvo.",
   "home.trouble.signIn.heading": "Al iniciar sesión",

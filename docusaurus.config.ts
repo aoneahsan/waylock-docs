@@ -8,7 +8,7 @@ import waylockBuildPlugin from './src/build/plugin';
 import localPaths from './src/build/local-paths';
 import wordsPlugin from './src/build/words-plugin';
 import {buildingLocale, readWords} from './src/i18n/files';
-import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase} from './src/i18n/locales';
+import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, websiteHref} from './src/i18n/locales';
 import {OTHER_PLATFORMS} from './src/data/platforms';
 import {publisherGraph} from './src/data/structured-data';
 import removedPaths from './src/build/seo-removed-paths.json';
@@ -148,7 +148,7 @@ const config: Config = {
           label: words['nav.get'],
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: platform.href})),
+            ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: websiteHref(platform.href, locale)})),
             {label: words['nav.allApps'], to: '/apps'},
           ],
         },
@@ -160,7 +160,7 @@ const config: Config = {
       style: 'dark',
       links: [
         {title: words['nav.get'], items: [
-          ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: platform.href})),
+          ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: websiteHref(platform.href, locale)})),
           {label: words['nav.allApps'], to: '/apps'},
         ]},
         {title: words['footer.guides'], items: [
@@ -172,15 +172,15 @@ const config: Config = {
           {label: words['footer.updates'], to: '/feed'},
         ]},
         {title: 'Waylock', items: [
-          {label: words['footer.home'], href: 'https://waylock.aoneahsan.com/'},
-          {label: words['footer.plans'], href: 'https://waylock.aoneahsan.com/plans'},
-          {label: words['footer.availability'], href: 'https://waylock.aoneahsan.com/download'},
+          {label: words['footer.home'], href: websiteHref('https://waylock.aoneahsan.com/', locale)},
+          {label: words['footer.plans'], href: websiteHref('https://waylock.aoneahsan.com/plans', locale)},
+          {label: words['footer.availability'], href: websiteHref('https://waylock.aoneahsan.com/download', locale)},
           {label: words['footer.ecosystem'], to: '/ecosystem/'},
           {label: words['footer.aboutDeveloper'], to: '/about-developer/'},
           {label: words['footer.project'], href: 'https://aoneahsan.com/projects/com.aoneahsan.waylock'},
-          {label: words['footer.privacy'], href: 'https://waylock.aoneahsan.com/privacy'},
-          {label: words['footer.terms'], href: 'https://waylock.aoneahsan.com/terms'},
-          {label: words['footer.deletion'], href: 'https://waylock.aoneahsan.com/delete-account'},
+          {label: words['footer.privacy'], href: websiteHref('https://waylock.aoneahsan.com/privacy', locale)},
+          {label: words['footer.terms'], href: websiteHref('https://waylock.aoneahsan.com/terms', locale)},
+          {label: words['footer.deletion'], href: websiteHref('https://waylock.aoneahsan.com/delete-account', locale)},
           {label: words['footer.whiteLabel'], to: '/guide/white-label'},
         ]},
       ],
