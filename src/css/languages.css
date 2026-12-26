@@ -70,10 +70,11 @@ html[dir=rtl] .search-box [class*=searchClearButton_]:not(#\#){inset-inline:.8re
 
 /* The two typefaces draw Latin letters; each script brings its own beside them, loaded only in its language. */
 html:lang(zh-Hans){--script-face:'Noto Sans SC'}
-html:lang(hi){--script-face:'Noto Sans Devanagari'}
-html:lang(ar){--script-face:'Noto Sans Arabic'}
+/* Devanagari, Nastaliq and Naskh put more letters into the same width, so their lines end sooner. */
+html:lang(hi){--script-face:'Noto Sans Devanagari';--waylock-measure:26em}
+html:lang(ar){--script-face:'Noto Sans Arabic';--waylock-measure:28em}
 html:lang(ja){--script-face:'Noto Sans JP';word-break:auto-phrase}
-html:lang(ur){--script-face:'Noto Nastaliq Urdu'}
+html:lang(ur){--script-face:'Noto Nastaliq Urdu';--waylock-measure:27em}
 /* Joined and full-width letters take no letter-spacing, and stand taller than the Latin headings allow. */
 html:is(:lang(zh-Hans),:lang(ja),:lang(hi),:lang(ar),:lang(ur)) :not(#\#):not(#\#):not(pre *){letter-spacing:0!important}
 html:is(:lang(zh-Hans),:lang(ja)) :is(h1,h2,h3,h4){line-height:1.25!important}
