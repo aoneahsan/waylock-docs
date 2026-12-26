@@ -1,10 +1,10 @@
 {
   "$schema": "ecosystem-vendored",
   "source": "projects-finalization-record/ecosystem/products.json",
-  "sourceCommit": "18807c9",
-  "vendored": "2026-12-19",
+  "sourceCommit": "88251447",
+  "vendored": "2026-12-25",
   "currentProductId": "waylock",
-  "note": "showcase: true rows minus Waylock; live URLs re-proven 200 on 2026-12-18 (npm package pages answer 403 to curl and are linked as recorded). Copied into the docs site from waylock-website/src/data/ecosystem.json on 2026-12-18.",
+  "note": "showcase: true rows minus Waylock; live URLs re-proven 200 on 2026-12-18, the moved ones on 2026-12-25 (npm package pages answer 403 to curl and are linked as recorded). Copied into the docs site from waylock-website/src/data/ecosystem.json on 2026-12-18.",
   "products": [
     {
       "id": "rentparty",
@@ -27,8 +27,8 @@
     {
       "id": "native-update",
       "name": "Native Update",
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "url": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "category": "saas-package",
       "logo": "/img/ecosystem/native-update.svg",
       "featured": true
@@ -74,7 +74,7 @@
       "id": "windowsweep",
       "name": "windowsweep",
       "url": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "category": "desktop-app-cli",
       "logo": "/img/ecosystem/windowsweep.svg",
       "featured": true
@@ -118,8 +118,8 @@
     {
       "id": "empora",
       "name": "Empora",
-      "url": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "url": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "category": "wordpress-plugin-saas",
       "logo": "/img/ecosystem/empora.svg",
       "featured": true
