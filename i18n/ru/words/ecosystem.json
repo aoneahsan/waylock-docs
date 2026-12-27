@@ -30,5 +30,9 @@
   "ecosystem.all": "Посмотреть все продукты Zaions",
   "ecosystem.page.title": "Продукты Zaions",
   "ecosystem.page.description": "Остальные продукты, которые Ahsan Mahmood делает под именем Zaions: о чём руководства каждого, со ссылками на его сайт и руководства.",
-  "ecosystem.page.lead": "Число продуктов, которые Ahsan Mahmood делает и ведёт под именем Zaions: {count}. Waylock один из них. Каждая карточка ведёт на сайт продукта и, если они есть, на его руководства."
+  "ecosystem.page.lead": "Число продуктов, которые Ahsan Mahmood делает и ведёт под именем Zaions: {count}. Waylock один из них. Каждая карточка ведёт на сайт продукта и, если они есть, на его руководства.",
+  "ecosystem.visit": "Открыть {name}",
+  "ecosystem.about": "Подробнее: {name}",
+  "ecosystem.item.trail": "Вы здесь",
+  "ecosystem.item.runs": "Где работает: {where}."
 }

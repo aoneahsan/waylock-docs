@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 ou mais recente",
   "data.offer.free": "Grátis",
   "data.offer.month": "Pro, mensal",
-  "data.offer.year": "Pro, anual"
+  "data.offer.year": "Pro, anual",
+  "data.offer.familyMonth": "Família, mensal",
+  "data.offer.familyYear": "Família, anual"
 }

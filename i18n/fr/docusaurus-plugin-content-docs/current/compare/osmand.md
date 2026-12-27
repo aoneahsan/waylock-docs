@@ -15,7 +15,7 @@ Vérifié le 20 décembre 2026. Une application de cartes et de navigation hors 
 
 OsmAnd n’affiche aucun prix sur les pages que nous avons vérifiées le 20 décembre 2026.
 
-Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois et n’est pas encore en vente. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
+Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 
 ## Qu’est-ce qui les sépare ? {/* #how-do-they-differ */}
 

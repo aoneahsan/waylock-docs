@@ -25,7 +25,7 @@ One language is these files, copied from the English ones and then written over:
 
 | Write | From | What it holds |
 | --- | --- | --- |
-| `i18n/<language>/words/*.json` (9 files) | `i18n/en/words/` | Pages, header, footer, search, notices, titles and descriptions |
+| `i18n/<language>/words/*.json` (10 files) | `i18n/en/words/` | Pages, header, footer, search, notices, titles and descriptions |
 | `i18n/<language>/docusaurus-plugin-content-docs/current/**/*.md` (37 files) | the same path in `docs/` | The guides. Leave out `PACKAGES.md`, `features/` and `search-consoles/` |
 
 What stays exactly as it is:

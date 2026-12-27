@@ -14,6 +14,10 @@ export const signedBuildVersion = publication.signedBuildVersion as string | nul
 export const signedBuildVersionCode = publication.signedBuildVersionCode as number | null;
 
 /** The day a page's words last changed: the same ledger the sitemap's lastmod reads. */
-export function pageUpdatedOn(path: keyof typeof pageDates): string {
-  return formatGuideDate(pageDates[path].updated);
+export function pageDay(path: string): string {
+  const day = (pageDates as Record<string, {updated: string}>)[path]?.updated;
+  if (!day) throw new Error(`${path} has no recorded date. Run: yarn ledger`);
+  return day;
 }
+
+export const pageUpdatedOn = (path: string): string => formatGuideDate(pageDay(path));

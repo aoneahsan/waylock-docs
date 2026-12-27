@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 以降",
   "data.offer.free": "無料",
   "data.offer.month": "Pro、月払い",
-  "data.offer.year": "Pro、年払い"
+  "data.offer.year": "Pro、年払い",
+  "data.offer.familyMonth": "ファミリー、月払い",
+  "data.offer.familyYear": "ファミリー、年払い"
 }

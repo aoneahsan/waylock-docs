@@ -15,7 +15,7 @@ Revisado el 20 de diciembre de 2026. Un planificador de viajes por carretera que
 
 Furkot no muestra ningún precio en las páginas que revisamos el 20 de diciembre de 2026.
 
-Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes y todavía no está a la venta. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
+Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
 
 ## ¿En qué se diferencian? {/* #how-do-they-differ */}
 

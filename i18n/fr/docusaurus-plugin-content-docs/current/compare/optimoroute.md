@@ -18,7 +18,7 @@ D’après les pages d’OptimoRoute, lues le 20 décembre 2026 :
 - Lite : $35.10 par mois (Par conducteur, facturé à l’année ; jusqu’à 700 commandes à la fois)
 - Pro : $44.10 par mois (Par conducteur, facturé à l’année ; jusqu’à 1 000 commandes à la fois)
 
-Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois et n’est pas encore en vente. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
+Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 
 ## Qu’est-ce qui les sépare ? {/* #how-do-they-differ */}
 

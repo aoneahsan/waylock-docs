@@ -25,7 +25,7 @@ export default function Apps(): ReactNode {
                 <p>{words[`${platform.id}.text`]}</p>
                 {current
                   ? <span className={styles.here}>{words['page.here']}</span>
-                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={websiteHref(platform.href, currentLocale)}>{words[`${platform.id}.cta`]}</Link>}
+                  : <Link rel="noopener" className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={websiteHref(platform.href, currentLocale)}>{words[`${platform.id}.cta`]}</Link>}
               </article>
             );
           })}

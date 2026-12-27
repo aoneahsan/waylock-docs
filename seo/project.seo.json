@@ -1,7 +1,9 @@
 {
   "id": "waylock",
   "name": "Waylock",
-  "alternateNames": [],
+  "alternateNames": [
+    "Waylock guides"
+  ],
   "kind": "product",
   "tagline": "Keep the stops you chose",
   "definition": "Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.",
@@ -54,7 +56,7 @@
       "price": 26.97,
       "currency": "USD",
       "unit": "month",
-      "includes": "Pro for three or more people in one household at $8.99 a seat. Not on sale yet."
+      "includes": "Pro for three or more people in one household at $8.99 a seat."
     }
   ],
   "releaseDate": "",
@@ -105,7 +107,7 @@
   "facts": [
     {
       "label": "Price",
-      "value": "Free; Pro $9.99 a month or $99.90 a year; Family from $26.97 a month, not on sale yet",
+      "value": "Free; Pro $9.99 a month or $99.90 a year; Family from $26.97 a month",
       "source": "/plans",
       "checkedOn": "2026-12-21"
     },
@@ -142,7 +144,7 @@
     "/referral"
   ],
   "locales": [
-    "en-GB",
+    "en",
     "zh-Hans",
     "hi",
     "es",

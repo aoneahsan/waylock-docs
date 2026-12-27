@@ -19,7 +19,7 @@ slug: /compare/sygic
 - Premium+：每年 €15.99（按年付费；页面显示由 19.99 € 降价）
 - Premium+：每月 €4（每 3 个月收取 11.99 €）
 
-Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起，目前尚未开售。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
+Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 
 ## 两者有什么不同？ {/* #how-do-they-differ */}
 

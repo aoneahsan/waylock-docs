@@ -18,7 +18,7 @@ Según las propias páginas de Routific, leídas el 20 de diciembre de 2026:
 - Gratis: $0 (Hasta 100 pedidos al mes; sin SMS)
 - De pago: $150 al mes (Tarifa fija, hasta 1,000 pedidos al mes)
 
-Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes y todavía no está a la venta. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
+Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
 
 ## ¿En qué se diferencian? {/* #how-do-they-differ */}
 

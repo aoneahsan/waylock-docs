@@ -20,7 +20,7 @@ slug: /compare/inroute
 - Pro：每年 $59.99（150 个地点）
 - Pro for Families：每月 $7.99（最多 6 名成员）
 
-Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起，目前尚未开售。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
+Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 
 ## 两者有什么不同？ {/* #how-do-they-differ */}
 

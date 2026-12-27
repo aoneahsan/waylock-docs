@@ -5,6 +5,8 @@ import {checkPublication} from './publish-check';
 import {updateLedger, verifyAndWriteSiteOutput} from './site-output';
 import {buildLanguages} from './build-languages';
 import {checkWords, countWords} from './words-check';
+import {readWords} from '../i18n/files';
+import roster from '../data/ecosystem.json';
 import {DEFAULT_LOCALE, LOCALES, isLocale, type LocaleId} from '../i18n/locales';
 
 /** The languages a command was asked for: the one named, or every one but English. */
@@ -14,10 +16,19 @@ function asked(name?: string): LocaleId[] {
   return [name];
 }
 
-/** The site's own build steps: page-ledger checks and generated files after a build, plus the lint and deploy-gate commands. */
-export default function waylockBuildPlugin({siteDir, outDir, i18n}: LoadContext): Plugin {
+/** The site's own build steps: the product pages, page-ledger checks and generated files after a build, plus the lint and deploy-gate commands. */
+export default function waylockBuildPlugin({siteDir, outDir, baseUrl, i18n}: LoadContext): Plugin {
   return {
     name: 'waylock-build',
+    // One page for each product of the roster. It is handed its own lines alone, so no page carries all twenty-four.
+    contentLoaded({actions}) {
+      const lines = Object.entries(readWords(siteDir, i18n.currentLocale as LocaleId, 'ecosystem-products'));
+      for (const {id} of roster.products) {
+        const own = `eco.${id}.`;
+        const words = Object.fromEntries(lines.filter(([key]) => key.startsWith(own)).map(([key, text]) => [key.slice(own.length), text]));
+        actions.addRoute({path: `${baseUrl}ecosystem/${id}/`, component: '@site/src/components/EcosystemDetail.tsx', exact: true, props: {id, words}});
+      }
+    },
     postBuild() {
       verifyAndWriteSiteOutput({siteDir, outDir, locale: i18n.currentLocale as LocaleId});
     },

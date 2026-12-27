@@ -59,7 +59,7 @@ html:not(#\#):not(#\#) .guide-notice p+a{display:inline-flex;align-items:center}
 .guide-popular ul{display:grid;grid-template-columns:1fr;gap:0 2.5rem;margin:2rem 0 0;padding:0;list-style:none}.guide-popular li{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:.7rem 0;border-bottom:1px solid var(--line)}.guide-popular li a{font-weight:800;color:var(--forest)}.guide-popular li span{font-size:1rem;max-width:var(--waylock-measure);color:var(--muted)}
 .guide-questions{padding:3rem 1.25rem 0;color:var(--ink)}.guide-questions dl{display:grid;gap:1.4rem;max-width:var(--waylock-measure);margin:1.5rem 0 0}.guide-questions dt{font:800 1.12rem Bricolage,var(--script-face),sans-serif;letter-spacing:-.02em}.guide-questions dd{margin:.35rem 0 0;line-height:1.65}
 [data-theme='dark'] .guide-steps h3 a,[data-theme='dark'] .guide-popular li a{color:var(--sun)}
-.eco-band{padding:clamp(3rem,6vw,4.5rem) clamp(1.2rem,5vw,5rem);background:var(--forest);color:#e0ecdc}.eco-band__inner{max-width:1200px;margin:0 auto}.eco-band__kicker{margin:0 0 .4rem;font-size:1rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--sun)}.eco-band h2{margin:0 0 .6rem;color:#fff;font-family:Bricolage,var(--script-face),Arial,sans-serif;letter-spacing:-.04em}.eco-band__intro{max-width:var(--waylock-measure)}.eco-band__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:2rem 0;padding:0;list-style:none}.eco-band__cards li{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem;border:1px solid #49695a;border-radius:.9rem;background:#ffffff0d}.eco-band__cards img{width:40px;height:40px;border-radius:.6rem;background:#fff}.eco-band__cards h3,.eco-band__cards h2{margin:.3rem 0 0;font-size:1.05rem}.eco-band__cards h3 a,.eco-band__cards h2 a{color:#fff}.eco-band__cards p{margin:0;font-size:1rem;line-height:1.5}.eco-band__guides{margin-top:auto;font-size:1rem;font-weight:800;color:var(--sun)!important}.eco-band__all{display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.1rem;border-radius:.6rem;background:var(--sun);color:var(--forest)!important;font-weight:850;text-decoration:none}
+.eco-band{padding:clamp(3rem,6vw,4.5rem) clamp(1.2rem,5vw,5rem);background:var(--forest);color:#e0ecdc}.eco-band__inner{max-width:1200px;margin:0 auto}.eco-band__kicker{margin:0 0 .4rem;font-size:1rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--sun)}.eco-band h2{margin:0 0 .6rem;color:#fff;font-family:Bricolage,var(--script-face),Arial,sans-serif;letter-spacing:-.04em}.eco-band__intro{max-width:var(--waylock-measure)}.eco-band__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:2rem 0;padding:0;list-style:none}.eco-band__cards li{display:flex;flex-direction:column;gap:.45rem;padding:1.2rem;border:1px solid #49695a;border-radius:.9rem;background:#ffffff0d}.eco-band__cards img{width:40px;height:40px;border-radius:.6rem;background:#fff}.eco-band__cards h3,.eco-band__cards h2{margin:.3rem 0 0;font-size:1.05rem}.eco-band__cards h3 a,.eco-band__cards h2 a{color:#fff}.eco-band__cards p{margin:0;font-size:1rem;line-height:1.5}.eco-band__about{margin-top:auto}.eco-band__about,.eco-band__guides{font-size:1rem;font-weight:800;color:var(--sun)!important}.eco-band__all{display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.1rem;border-radius:.6rem;background:var(--sun);color:var(--forest)!important;font-weight:850;text-decoration:none}
 .eco-page{padding:clamp(2rem,5vw,4rem) clamp(1.2rem,5vw,5rem)}.eco-page .eco-band--page{margin-top:2rem;border-radius:1.2rem}
 @media(min-width:701px){.guide-about,.guide-questions{padding:clamp(3rem,6vw,5rem) clamp(1.2rem,5vw,5rem) 0}.guide-steps ol,.guide-popular ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1051px){.guide-steps ol{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -103,7 +103,7 @@ html:not(#\#):not(#\#) :is(.pagination-nav__sublabel, .navbar-sidebar__back, .br
   .guide-popular li span { font-size: .88rem; }
   .eco-band__kicker { font-size: .7rem; letter-spacing: .15em; }
   .eco-band__cards p { font-size: .86rem; }
-  .eco-band__guides { font-size: .8rem; }
+  .eco-band__about, .eco-band__guides { font-size: .8rem; }
   .waylock-index-card small { font-size: smaller; }
 }
 /* On the page itself, not on the forest band, the orange is too pale for words in the light theme. */
@@ -120,6 +120,7 @@ html:not(#\#):not(#\#) .waylock-index-card h2 { max-width: 26em; }
 /* Links and buttons that stand alone, not inside a sentence, meet the 44px floor too. */
 html:not(#\#):not(#\#) .eco-band__cards h2 a,
 html:not(#\#):not(#\#) .eco-band__cards h3 a,
+html:not(#\#):not(#\#) .eco-band__about,
 html:not(#\#):not(#\#) .eco-band__guides,
 html:not(#\#):not(#\#) .guide-steps h3 a,
 html:not(#\#):not(#\#) .guide-popular li a,

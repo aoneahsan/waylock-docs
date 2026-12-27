@@ -3,7 +3,7 @@ import Interpolate, {interpolate} from '@docusaurus/Interpolate';
 import words from '@words/shared.json';
 import {firstPublicationDate, formatGuideDate, pageUpdatedOn, signedBuildVersion, signedBuildVersionCode} from '../content/publication';
 
-type GuideBylineProps = {path: Parameters<typeof pageUpdatedOn>[0]};
+type GuideBylineProps = {path: string};
 
 /** The approved byline, dated from the page ledger so the page and its lastmod never disagree. */
 export function GuideByline({path}: GuideBylineProps): React.JSX.Element {

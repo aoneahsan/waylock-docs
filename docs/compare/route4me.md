@@ -22,7 +22,7 @@ From Route4Me's own pages, read on 20 December 2026:
 - Driver app, Monthly: $9.99 a month (Unlimited stops)
 - Driver app, Annual: $79.99 a year (Unlimited stops)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

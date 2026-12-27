@@ -17,7 +17,7 @@ Das próprias páginas do Google Maps, lidas em 20 de dezembro de 2026:
 
 - App: $0 (Até 9 paradas, com o destino final incluído)
 
-Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês e ainda não está à venda. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
+Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
 
 ## No que eles diferem? {/* #how-do-they-differ */}
 

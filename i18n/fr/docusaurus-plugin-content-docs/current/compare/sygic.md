@@ -19,7 +19,7 @@ D’après les pages de Sygic GPS Navigation, lues le 20 décembre 2026 :
 - Premium+ : €15.99 par an (Facturé à l’année ; affiché en baisse, au lieu de 19.99 €)
 - Premium+ : €4 par mois (Facturé 11.99 € tous les 3 mois)
 
-Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois et n’est pas encore en vente. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
+Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 
 ## Qu’est-ce qui les sépare ? {/* #how-do-they-differ */}
 

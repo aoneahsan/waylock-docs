@@ -18,7 +18,7 @@ D’après les pages de Routific, lues le 20 décembre 2026 :
 - Free : $0 (Jusqu’à 100 commandes par mois ; sans SMS)
 - Paid : $150 par mois (Forfait, jusqu’à 1 000 commandes par mois)
 
-Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois et n’est pas encore en vente. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
+Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 
 ## Qu’est-ce qui les sépare ? {/* #how-do-they-differ */}
 

@@ -9,6 +9,8 @@ type LocaleRow = {
   label: string;
   direction: 'ltr' | 'rtl';
   htmlLang: string;
+  /** og:locale, in the language and region form previews expect: the website's own table. */
+  og: string;
   /** For dates: Hindi, Arabic and Urdu keep the digits 0-9. */
   format: string;
   /**
@@ -21,16 +23,16 @@ type LocaleRow = {
 };
 
 export const LOCALES: Record<LocaleId, LocaleRow> = {
-  en: {label: 'English', direction: 'ltr', htmlLang: 'en-GB', format: 'en-GB', search: ['en']},
-  'zh-Hans': {label: '简体中文', direction: 'ltr', htmlLang: 'zh-Hans', format: 'zh-Hans', search: ['en', 'zh'], font: 'noto-sans-sc'},
-  hi: {label: 'हिन्दी', direction: 'ltr', htmlLang: 'hi', format: 'hi-u-nu-latn', search: ['hi'], font: 'noto-sans-devanagari'},
-  es: {label: 'Español', direction: 'ltr', htmlLang: 'es', format: 'es-419', search: ['en', 'es']},
-  ar: {label: 'العربية', direction: 'rtl', htmlLang: 'ar', format: 'ar-u-nu-latn', search: ['en', 'ar'], font: 'noto-sans-arabic'},
-  fr: {label: 'Français', direction: 'ltr', htmlLang: 'fr', format: 'fr', search: ['en', 'fr']},
-  'pt-BR': {label: 'Português (Brasil)', direction: 'ltr', htmlLang: 'pt-BR', format: 'pt-BR', search: ['en', 'pt']},
-  ru: {label: 'Русский', direction: 'ltr', htmlLang: 'ru', format: 'ru', search: ['en', 'ru']},
-  ja: {label: '日本語', direction: 'ltr', htmlLang: 'ja', format: 'ja', search: ['ja'], font: 'noto-sans-jp'},
-  ur: {label: 'اردو', direction: 'rtl', htmlLang: 'ur', format: 'ur-u-nu-latn', search: ['fa'], font: 'noto-nastaliq-urdu'},
+  en: {label: 'English', direction: 'ltr', htmlLang: 'en-GB', og: 'en_GB', format: 'en-GB', search: ['en']},
+  'zh-Hans': {label: '简体中文', direction: 'ltr', htmlLang: 'zh-Hans', og: 'zh_CN', format: 'zh-Hans', search: ['en', 'zh'], font: 'noto-sans-sc'},
+  hi: {label: 'हिन्दी', direction: 'ltr', htmlLang: 'hi', og: 'hi_IN', format: 'hi-u-nu-latn', search: ['hi'], font: 'noto-sans-devanagari'},
+  es: {label: 'Español', direction: 'ltr', htmlLang: 'es', og: 'es_LA', format: 'es-419', search: ['en', 'es']},
+  ar: {label: 'العربية', direction: 'rtl', htmlLang: 'ar', og: 'ar_AR', format: 'ar-u-nu-latn', search: ['en', 'ar'], font: 'noto-sans-arabic'},
+  fr: {label: 'Français', direction: 'ltr', htmlLang: 'fr', og: 'fr_FR', format: 'fr', search: ['en', 'fr']},
+  'pt-BR': {label: 'Português (Brasil)', direction: 'ltr', htmlLang: 'pt-BR', og: 'pt_BR', format: 'pt-BR', search: ['en', 'pt']},
+  ru: {label: 'Русский', direction: 'ltr', htmlLang: 'ru', og: 'ru_RU', format: 'ru', search: ['en', 'ru']},
+  ja: {label: '日本語', direction: 'ltr', htmlLang: 'ja', og: 'ja_JP', format: 'ja', search: ['ja'], font: 'noto-sans-jp'},
+  ur: {label: 'اردو', direction: 'rtl', htmlLang: 'ur', og: 'ur_PK', format: 'ur-u-nu-latn', search: ['fa'], font: 'noto-nastaliq-urdu'},
 };
 
 export const DEFAULT_LOCALE: LocaleId = 'en';
@@ -42,6 +44,13 @@ export const isLocale = (value: string): value is LocaleId => value in LOCALES;
 
 /** Where a language lives: English at the root, every other one under its own folder. */
 export const localeBase = (locale: LocaleId): string => (locale === DEFAULT_LOCALE ? '/' : `/${locale}/`);
+
+/**
+ * Every address of one page for hreflang, x-default last. A language is named by its id: English is `en` for readers
+ * anywhere, though the page itself says it is written in `en-GB`.
+ */
+export const alternates = (locales: readonly LocaleId[] = PUBLISHED): Array<[hreflang: string, locale: LocaleId]> =>
+  [...locales.map((id): [string, LocaleId] => [id, id]), ['x-default', DEFAULT_LOCALE]];
 
 /** A path without its language folder: `/ar/apps/` and `/apps/` are the same page. */
 export function pagePath(pathname: string): string {

@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 или новее",
   "data.offer.free": "Бесплатный",
   "data.offer.month": "Pro, помесячно",
-  "data.offer.year": "Pro, на год"
+  "data.offer.year": "Pro, на год",
+  "data.offer.familyMonth": "Семейный, помесячно",
+  "data.offer.familyYear": "Семейный, на год"
 }

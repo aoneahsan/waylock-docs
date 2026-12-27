@@ -18,7 +18,7 @@ slug: /compare/optimoroute
 - Lite：每月 $35.10（每名司机，按年付费；一次最多 700 个订单）
 - Pro：每月 $44.10（每名司机，按年付费；一次最多 1,000 个订单）
 
-Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起，目前尚未开售。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
+Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 
 ## 两者有什么不同？ {/* #how-do-they-differ */}
 

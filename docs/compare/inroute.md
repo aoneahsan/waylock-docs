@@ -20,7 +20,7 @@ From inRoute's own pages, read on 20 December 2026:
 - Pro: $59.99 a year (150 locations)
 - Pro for Families: $7.99 a month (Up to 6 members)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

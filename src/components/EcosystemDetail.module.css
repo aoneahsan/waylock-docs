@@ -1,0 +1,26 @@
+/* /ecosystem/<product>/ in the guides' own tokens (src/css/custom.css). The three questions stand on a route line, like the
+   dated steps of /about-developer/. */
+.page { width: 100%; max-width: 1100px; margin: 0 auto; padding: 1rem clamp(1.2rem, 5vw, 3rem) clamp(2rem, 5vw, 4rem); }
+.trail ol { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .6rem; margin: 0 !important; padding: 0 !important; list-style: none; }
+.trail li { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; }
+.trail li + li::before { content: '/'; margin-inline-end: .6rem; color: var(--muted); }
+.trail a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; text-decoration: underline; text-underline-offset: .2em; }
+.intro { display: grid; grid-template-columns: 1fr; gap: 1.2rem; padding-block: clamp(1.2rem, 3vw, 2.5rem) 2rem; border-bottom: 1px solid var(--line); }
+.mark { width: 72px; height: 72px; border-radius: 1.1rem; background: #fff; }
+.name { margin: 0; color: var(--forest); font-size: 1.05rem; font-weight: 850; }
+[data-theme='dark'] .name { color: var(--sun); }
+/* Infima's heading rules carry a boosted specificity in this build, so these sizes need !important, as on /about-developer/. */
+.intro h1 { max-width: 15ch; margin: .4rem 0 1rem !important; font-size: clamp(2.2rem, 5vw, 3.8rem) !important; line-height: 1.05 !important; letter-spacing: -.05em; }
+.lead { max-width: var(--waylock-measure); margin: 0; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.18rem); line-height: 1.6; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin-top: 1.5rem; }
+/* A long label wraps on a phone; Infima keeps a button on one line. */
+.actions :global(.button) { white-space: normal !important; }
+.guides { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; text-decoration: underline !important; text-underline-offset: .2em; }
+.runs { max-width: var(--waylock-measure); margin: 1rem 0 0 !important; color: var(--muted); }
+.stops { display: grid; gap: 2.2rem; padding-block: 2.5rem; }
+.stops section { position: relative; padding-inline-start: 2.2rem; }
+.stops section::before { content: ''; position: absolute; inset-inline-start: 0; top: .35rem; box-sizing: border-box; width: 22px; height: 22px; border: 3px solid var(--sun); border-radius: 50%; background: var(--paper); }
+.stops section:not(:last-child)::after { content: ''; position: absolute; inset-inline-start: 9.5px; top: calc(.35rem + 22px); bottom: -2.55rem; width: 3px; background: var(--sun); }
+.stops h2 { max-width: 26ch; margin: 0 0 .6rem !important; font-size: clamp(1.35rem, 2.6vw, 1.9rem) !important; line-height: 1.2; letter-spacing: -.03em; }
+.stops p { max-width: var(--waylock-measure); margin: 0; font-size: 1.06rem; line-height: 1.6; }
+@media (min-width: 701px) { .intro { grid-template-columns: 72px minmax(0, 1fr); gap: 1.8rem; } }

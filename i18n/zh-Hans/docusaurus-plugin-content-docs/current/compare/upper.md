@@ -19,7 +19,7 @@ slug: /compare/upper
 - Professional：每月 $60（每位用户；每条路线 500 个站点；页面显示八折后 $48）
 - Optimize：每月 $89（每位用户；每条路线 1,500 个站点；页面显示八折后 $71）
 
-Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起，目前尚未开售。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
+Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 
 ## 两者有什么不同？ {/* #how-do-they-differ */}
 

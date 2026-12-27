@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 或更新的版本",
   "data.offer.free": "免费版",
   "data.offer.month": "Pro，按月",
-  "data.offer.year": "Pro，按年"
+  "data.offer.year": "Pro，按年",
+  "data.offer.familyMonth": "家庭版，按月",
+  "data.offer.familyYear": "家庭版，按年"
 }

@@ -30,5 +30,9 @@
   "ecosystem.all": "Zaions کی سب مصنوعات دیکھیں",
   "ecosystem.page.title": "Zaions کی مصنوعات",
   "ecosystem.page.description": "وہ دوسری مصنوعات جو Ahsan Mahmood نے Zaions کے نام سے بنائیں، ہر ایک کی گائیڈز میں کیا ہے، اور اس کی اپنی سائٹ اور گائیڈز کے لنک۔",
-  "ecosystem.page.lead": "Waylock ان {count} مصنوعات میں سے ایک ہے جو Ahsan Mahmood نے Zaions کے تحت بنائی ہیں اور چلاتے ہیں۔ ہر کارڈ پروڈکٹ کی اپنی سائٹ پر لے جاتا ہے، اور جہاں گائیڈز ہوں وہاں گائیڈز پر بھی۔"
+  "ecosystem.page.lead": "Waylock ان {count} مصنوعات میں سے ایک ہے جو Ahsan Mahmood نے Zaions کے تحت بنائی ہیں اور چلاتے ہیں۔ ہر کارڈ پروڈکٹ کی اپنی سائٹ پر لے جاتا ہے، اور جہاں گائیڈز ہوں وہاں گائیڈز پر بھی۔",
+  "ecosystem.visit": "{name} پر جائیں",
+  "ecosystem.about": "{name} کے بارے میں مزید",
+  "ecosystem.item.trail": "آپ یہاں ہیں",
+  "ecosystem.item.runs": "کہاں چلتی ہے: {where}۔"
 }

@@ -18,7 +18,7 @@ From Zeo Route Planner's own pages, read on 20 December 2026:
 - Fleet Management: $599 a year (Per driver seat)
 - Enterprise: Quote only
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

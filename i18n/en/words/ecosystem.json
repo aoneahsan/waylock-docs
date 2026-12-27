@@ -30,5 +30,9 @@
   "ecosystem.all": "See all products from Zaions",
   "ecosystem.page.title": "Products from Zaions",
   "ecosystem.page.description": "The other products Ahsan Mahmood builds under the Zaions name, with a line on what each one's guides cover and followed links to its own site and guides.",
-  "ecosystem.page.lead": "Waylock is one of {count} products Ahsan Mahmood builds and runs under Zaions. Each card links to the product's own site and, where it has one, to its guides."
+  "ecosystem.page.lead": "Waylock is one of {count} products Ahsan Mahmood builds and runs under Zaions. Each card links to the product's own site and, where it has one, to its guides.",
+  "ecosystem.visit": "Visit {name}",
+  "ecosystem.about": "More about {name}",
+  "ecosystem.item.trail": "You are here",
+  "ecosystem.item.runs": "Where it runs: {where}."
 }

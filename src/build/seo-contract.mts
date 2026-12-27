@@ -7,7 +7,7 @@ import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {contentPolicy} from './content-policy.mts';
-import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, pagePath, websiteHref, type LocaleId} from '../i18n/locales.ts';
+import {DEFAULT_LOCALE, LOCALES, PUBLISHED, alternates, localeBase, pagePath, websiteHref, type LocaleId} from '../i18n/locales.ts';
 
 const host = 'https://waylock-docs.aoneahsan.com';
 const siteDir = fileURLToPath(new URL('../..', import.meta.url));
@@ -20,6 +20,13 @@ const personSameAs = ['https://github.com/aoneahsan', 'https://www.linkedin.com/
 const voidTags = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
 // Internal search results are noindex by design: a results page is not content (src/theme/SearchPage).
 const searchRoute = '/search/';
+const questionsRoute = '/guide/white-label/faq/';
+/** The one name of this site and the owner's own words, written out again here so that a slip in the config shows. */
+const siteName = 'Waylock guides';
+const ownerKeywords = 'ahsan, ahsan mahmood, a1, aone, aoneahsan, a1ahsan, zaions, aoneahsan.com, zaions.com, ahsan projects, zaions projects, zaions products, ahsan products';
+const zaionsNames = ['Zaions products', 'Zaions projects'];
+type Product = {id: string; url: string; category: string};
+const products = (JSON.parse(readFileSync(join(siteDir, 'src/data/ecosystem.json'), 'utf8')) as {products: Product[]}).products;
 
 const failures: string[] = [];
 const fail = (where: string, message: string): void => {failures.push(`${where}: ${message}`);};
@@ -102,6 +109,7 @@ function checkLinks(html: string, where: string): void {
     if (!/^https?:\/\//.test(href)) continue;
     const owned = ownedHost.test(new URL(href).hostname) || ownedApi.test(new URL(href).hostname) || ownedPath.test(href);
     if (owned && /nofollow|ugc|sponsored/.test(rel)) fail(where, `our own link is not followed: ${href}`);
+    if (owned && /noreferrer/.test(rel)) fail(where, `our own link hides where its reader came from: ${href}`);
     if (!owned && !/nofollow/.test(rel)) fail(where, `third-party link without nofollow: ${href}`);
   }
 }
@@ -155,13 +163,53 @@ function checkLanguage(html: string, head: string, route: string, locale: Locale
   const {htmlLang, direction} = LOCALES[locale];
   const root = attributes(tags(html, 'html')[0] ?? '<html>');
   if (root.lang !== htmlLang || root.dir !== direction) fail(route, `html is lang=${root.lang} dir=${root.dir}, needs ${htmlLang} ${direction}`);
-  const alternates = tags(head, 'link').map(attributes).filter(({rel, hreflang}) => rel === 'alternate' && hreflang).map(({hreflang, href}) => `${hreflang} ${href}`).sort();
-  const wanted = [...PUBLISHED.map(id => [LOCALES[id].htmlLang, id] as const), ['x-default', DEFAULT_LOCALE] as const]
-    .map(([lang, id]) => `${lang} ${host}${localeBase(id)}${pagePath(route).slice(1)}`).sort();
-  if (alternates.join() !== wanted.join()) fail(route, `hreflang must name exactly ${wanted.join(', ')}`);
-  const og = tags(head, 'meta').map(attributes).find(({property}) => property === 'og:locale')?.content;
-  if (og !== htmlLang.replace('-', '_')) fail(route, `og:locale is ${og}`);
+  const found = tags(head, 'link').map(attributes).filter(({rel, hreflang}) => rel === 'alternate' && hreflang).map(({hreflang, href}) => `${hreflang} ${href}`).sort();
+  const wanted = alternates().map(([lang, id]) => `${lang} ${host}${localeBase(id)}${pagePath(route).slice(1)}`).sort();
+  if (!found.some(line => line.startsWith('en '))) fail(route, 'hreflang does not name English as "en"');
+  if (found.join() !== wanted.join()) fail(route, `hreflang must name exactly ${wanted.join(', ')}`);
+  const locales = (name: string) => tags(head, 'meta').map(attributes).filter(({property}) => property === name).map(({content}) => content);
+  const own = locales('og:locale');
+  const others = locales('og:locale:alternate');
+  if (own.length !== 1 || own[0] !== LOCALES[locale].og || others.length !== PUBLISHED.length - 1) fail(route, `og:locale is ${own.join(', ')} with ${others.length} alternates`);
+  for (const id of [...own, ...others]) if (!/^[a-z]{2}_[A-Z]{2}$/.test(id)) fail(route, `og:locale ${id} has no region`);
   for (const [, language] of html.matchAll(/"inLanguage":"([^"]+)"/g)) if (language !== htmlLang) fail(route, `JSON-LD says inLanguage ${language}`);
+}
+
+/** Who the site and its owner are, said the same way on every page. */
+function checkIdentity(head: string, nodes: Node[], where: string): void {
+  const meta = (name: string) => tags(head, 'meta').map(attributes).filter(found => (found.name ?? found.property) === name).map(({content}) => content).join(' + ');
+  if (meta('og:site_name') !== siteName) fail(where, `og:site_name is "${meta('og:site_name')}"`);
+  if (nodes.find(node => node['@type'] === 'WebSite' && String(node['@id']).endsWith('#website'))?.name !== siteName) fail(where, `the WebSite node is not named ${siteName}`);
+  if (meta('author') !== 'Ahsan Mahmood (aoneahsan)') fail(where, `the author tag is "${meta('author')}"`);
+  if (!meta('keywords').endsWith(`, ${ownerKeywords}`) || meta('keywords').split(ownerKeywords).length !== 2) fail(where, "the keywords tag does not end with the owner's list, once");
+  const zaions = nodes.find(node => node['@id'] === 'https://zaions.com/#organization');
+  if (JSON.stringify(zaions?.alternateName) !== JSON.stringify(zaionsNames)) fail(where, "the Zaions Organization lacks the owner profile's alternateName");
+}
+
+/** The buyers' questions: one FAQPage, in the page's own language, holding each heading and the answer under it. */
+function checkQuestions(html: string, nodes: Node[], where: string): void {
+  const flat = (text: string) => text.replace(/&(?:quot|apos|amp|nbsp|#\w+);|["'&]/g, ' ').replace(/\s+/g, ' ').trim();
+  const guide = html.match(/<article\b[\s\S]*?<\/article>/)?.[0].replace(/<a\b[^>]*\bhash-link\b[^>]*>[\s\S]*?<\/a>/g, '') ?? '';
+  const headings = [...guide.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map(([, text]) => flat(text.replace(/<[^>]+>/g, '')));
+  const asked = (nodes.find(node => node['@type'] === 'FAQPage')?.mainEntity as Array<{name: string; acceptedAnswer: {text: string}}> | undefined) ?? [];
+  if (!headings.length || asked.map(({name}) => flat(name)).join('|') !== headings.join('|')) fail(where, `FAQPage holds ${asked.length} of the ${headings.length} questions on the page`);
+  const shown = flat(guide.replace(/<span class=(?:"sr-only"|sr-only)>[\s\S]*?<\/span>/g, '').replace(/<\/(?:p|li|h2)>/g, ' ').replace(/<[^>]+>/g, ''));
+  for (const {name, acceptedAnswer} of asked) if (!acceptedAnswer.text || !shown.includes(flat(acceptedAnswer.text))) fail(where, `the FAQPage answer to "${name}" is not what the page says`);
+}
+
+/** /ecosystem/<id>/: about that product and no other, in three crumbs, with a followed way to its own site. */
+function checkProduct(html: string, nodes: Node[], route: string): void {
+  const product = products.find(({id}) => pagePath(route) === `/ecosystem/${id}/`);
+  if (!product) {fail(route, 'is not a product of the roster'); return;}
+  const isPerson = product.category === 'portfolio';
+  const about = isPerson ? 'https://aoneahsan.com/#person' : `${host}${route}#product`;
+  if ((nodes.find(node => node['@id'] === `${host}${route}#webpage`)?.mainEntity as {'@id'?: string} | undefined)?.['@id'] !== about) fail(route, `no WebPage about ${about}`);
+  if (nodes.some(node => node['@type'] === 'SoftwareApplication' && node.url === product.url) === isPerson) fail(route, isPerson ? 'his own site is called an application' : 'no SoftwareApplication for the product');
+  const crumbs = nodes.filter(node => node['@type'] === 'BreadcrumbList');
+  if (crumbs.length !== 1 || (crumbs[0].itemListElement as unknown[]).length !== 3) fail(route, 'needs one BreadcrumbList of three steps');
+  const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
+  if ((main.match(/<h1\b/g) ?? []).length !== 1 || (main.match(/<h2\b/g) ?? []).length !== 3) fail(route, 'needs one title and three questions');
+  if (!tags(main, 'a').map(attributes).some(({href, rel}) => href === product.url && rel === 'noopener')) fail(route, `no followed link to ${product.url}`);
 }
 
 /** Every language holds the same pages, the feed names its language, and seo/finish.mjs is told of the same list. */
@@ -179,8 +227,7 @@ function checkLanguages(canonicals: ReadonlySet<string>, titles: Map<string, str
   }
   for (const id of Object.keys(LOCALES) as LocaleId[]) if (!PUBLISHED.includes(id) && existsSync(join(outDir, id))) fail(localeBase(id), 'is built but not published');
   const facts = (JSON.parse(readFileSync(join(siteDir, 'seo/project.seo.json'), 'utf8')) as {locales: string[]}).locales;
-  const list = PUBLISHED.map(id => id === DEFAULT_LOCALE ? LOCALES[id].htmlLang : id);
-  if (facts.join() !== list.join()) fail('seo/project.seo.json', `"locales" must be ${JSON.stringify(list)}, the published list`);
+  if (facts.join() !== PUBLISHED.join()) fail('seo/project.seo.json', `"locales" must be ${JSON.stringify(PUBLISHED)}, the published list`);
 }
 
 function run(): void {
@@ -192,6 +239,7 @@ function run(): void {
   const listed = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc));
   const canonicals = new Set<string>();
   const titles = new Map<string, string>();
+  const crumbs: Array<{route: string; item: string}> = [];
   for (const file of htmlFiles(outDir)) {
     const rel = relative(outDir, file).replaceAll('\\', '/');
     const html = readFileSync(file, 'utf8');
@@ -202,7 +250,8 @@ function run(): void {
     else if (head.search(/<(?:script|style|link)\b/i) < (policy.index ?? 0)) fail(rel, 'something loads before the Content-Security-Policy tag');
     const locale = PUBLISHED.find(id => id !== DEFAULT_LOCALE && rel.startsWith(`${id}/`)) ?? DEFAULT_LOCALE;
     if (rel === '404.html' || rel === `${locale}/404.html`) {
-      if (!/noindex/.test(robots)) fail('/404', 'the 404 page is not noindex');
+      if (!/noindex/.test(robots)) fail(`/${rel}`, 'the 404 page is not noindex');
+      if (tags(html, 'link').some(tag => 'hreflang' in attributes(tag))) fail(`/${rel}`, 'the 404 page names other languages (hreflang)');
       continue;
     }
     if (!rel.endsWith('index.html')) {fail(rel, 'a flat .html page makes a second, slashless URL (trailingSlash: true writes x/index.html)'); continue;}
@@ -228,6 +277,12 @@ function run(): void {
     const sameAs = (person?.sameAs as string[] | undefined) ?? [];
     if (!person || personSameAs.some(url => !sameAs.includes(url))) fail(route, 'no publisher Person with sameAs');
     if (!nodes.some(node => node['@type'] === 'Organization' && node.name === 'Zaions')) fail(route, 'no Zaions Organization');
+    checkIdentity(head, nodes, route);
+    for (const node of nodes) if (node['@type'] === 'BreadcrumbList') crumbs.push(...(node.itemListElement as Array<{item: string}>).map(({item}) => ({route, item})));
+    if (nodes.filter(node => node['@type'] === 'FAQPage').length > 1) fail(route, 'has more than one FAQPage');
+    if (page === questionsRoute) checkQuestions(html, nodes, route);
+    if (page.startsWith('/ecosystem/') && page !== '/ecosystem/') checkProduct(html, nodes, route);
+    if (page === '/ecosystem/') for (const {id} of products) if (!tags(html, 'a').some(a => attributes(a).href === `${route}${id}/`)) fail(route, `does not link ${route}${id}/`);
     const app = nodes.find(node => node['@type'] === 'SoftwareApplication' && node['@id'] === 'https://waylock.aoneahsan.com/#app');
     const offers = (app?.offers as Array<{price?: string; priceCurrency?: string}> | undefined) ?? [];
     if (!app || !offers.length || offers.some(offer => !offer.price || offer.priceCurrency !== 'USD')) fail(route, 'no SoftwareApplication with real offers');
@@ -235,6 +290,7 @@ function run(): void {
     const block = html.match(/<section\b[^>]*data-ecosystem[\s\S]*?<\/section>/)?.[0] ?? '';
     const siblings = new Set(tags(block, 'a').map(a => attributes(a).href ?? '').filter(href => /^https:/.test(href)).map(href => new URL(href).host));
     if (siblings.size < 8 || [...siblings].some(found => found.startsWith('waylock'))) fail(route, `the "More from Zaions" block links ${siblings.size} sibling hosts (8-12, never Waylock)`);
+    if (page !== '/ecosystem/' && tags(block, 'a').filter(a => /\/ecosystem\/[^/]+\/$/.test(attributes(a).href ?? '')).length < 8) fail(route, 'the "More from Zaions" cards do not link the product pages');
     const footer = html.match(/<footer\b[\s\S]*<\/footer>/)?.[0] ?? '';
     // 'raise indexing odds', part 3: the aoneahsan.com project page, followed (the link-law check above refuses nofollow).
     for (const target of [...['/', '/plans', '/download'].map(path => websiteHref(`https://waylock.aoneahsan.com${path}`, locale)), `${localeBase(locale)}ecosystem/`, `${localeBase(locale)}about-developer/`, 'https://aoneahsan.com/projects/com.aoneahsan.waylock']) {
@@ -246,6 +302,12 @@ function run(): void {
     if (page === '/about-developer/') checkAbout(html, nodes, route);
   }
   checkLanguages(canonicals, titles);
+  for (const {route, item} of crumbs) if (!canonicals.has(item)) fail(route, `breadcrumb data names ${item}, which is not a page's own address`);
+  for (const id of PUBLISHED) for (const product of products) if (!canonicals.has(`${host}${localeBase(id)}ecosystem/${product.id}/`)) fail(`${localeBase(id)}ecosystem/${product.id}/`, 'the product has no page');
+  const named = new Set([...sitemap.matchAll(/hreflang="([^"]+)"/g)].map(([, lang]) => lang));
+  if ([...named].sort().join() !== [...PUBLISHED, 'x-default'].sort().join()) fail('sitemap.xml', `hreflang names ${[...named].join(', ')}`);
+  if ((JSON.parse(readFileSync(join(outDir, 'site.webmanifest'), 'utf8')) as {name: string}).name !== siteName) fail('site.webmanifest', `is not named ${siteName}`);
+  for (const file of ['llms.txt', 'llms-full.txt']) if (!readFileSync(join(outDir, file), 'utf8').startsWith(`# ${siteName}\n`)) fail(file, `does not open with "# ${siteName}"`);
   for (const loc of listed) if (!canonicals.has(loc)) fail('sitemap.xml', `${loc} is not a built, indexable, self-canonical page`);
   for (const canonical of canonicals) if (!listed.has(canonical)) fail('sitemap.xml', `${canonical} is missing`);
   const removed = JSON.parse(readFileSync(join(siteDir, 'src/build/seo-removed-paths.json'), 'utf8')) as {paths: string[]};
@@ -256,9 +318,13 @@ function run(): void {
   if (!/^User-agent: GPTBot$/m.test(readFileSync(join(outDir, 'robots.txt'), 'utf8'))) fail('robots.txt', 'the AI crawlers are not named');
   const llms = readFileSync(join(outDir, 'llms.txt'), 'utf8');
   for (const [, url] of llms.matchAll(/\((https:\/\/waylock-docs\.aoneahsan\.com\/[^)#]*)\)/g)) if (!url.endsWith('/') && !/\.\w+$/.test(url)) fail('llms.txt', `slashless guide URL ${url}`);
+  const builder = llms.match(/^## Who builds it\n([\s\S]*?)(?=^## )/m)?.[1] ?? '';
+  for (const address of ['https://aoneahsan.com', 'https://zaions.com']) if (!builder.split(/\s/).includes(address)) fail('llms.txt', `"Who builds it" does not name ${address}`);
   if (failures.length) {
     process.stderr.write(`SEO contract failed (${failures.length}):\n${failures.map(line => `  - ${line}`).join('\n')}\n`);
-    process.exit(1);
+    // Not exit(): that cuts a long list short when it goes to a pipe.
+    process.exitCode = 1;
+    return;
   }
   process.stdout.write(`SEO contract passed: ${canonicals.size} indexable pages in ${PUBLISHED.length} language${PUBLISHED.length === 1 ? '' : 's'}, sitemap equal to canonicals.\n`);
 }

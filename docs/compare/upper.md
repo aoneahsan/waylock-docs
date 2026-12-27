@@ -19,7 +19,7 @@ From Upper Route Planner's own pages, read on 20 December 2026:
 - Professional: $60 a month (Per user; 500 stops a route; shown at $48 with 20% off)
 - Optimize: $89 a month (Per user; 1,500 stops a route; shown at $71 with 20% off)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 
 ## How do they differ?
 

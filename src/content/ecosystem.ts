@@ -40,6 +40,11 @@ export const ecosystemProducts: EcosystemProduct[] = (roster.products as Ecosyst
 export const featuredProducts = ecosystemProducts.filter(product => product.featured);
 /** "{name} guides": the link to another product's guides site. */
 export const ecosystemGuides = (name: string): string => interpolate(words['ecosystem.guides'], {name});
+/** "Visit {name}": the link to another product's own site. */
+export const ecosystemVisit = (name: string): string => interpolate(words['ecosystem.visit'], {name});
+/** "More about {name}": the link to that product's page in these guides. */
+export const ecosystemAbout = (name: string): string => interpolate(words['ecosystem.about'], {name});
+export const ecosystemPath = (id: string): string => `/ecosystem/${id}/`;
 export const ecosystemLine = (id: string): string => lines[id] ?? '';
 
 export const ecosystemCopy = {
@@ -47,6 +52,8 @@ export const ecosystemCopy = {
   title: words['ecosystem.title'],
   intro: words['ecosystem.intro'],
   all: words['ecosystem.all'],
+  trail: words['ecosystem.item.trail'],
+  runs: words['ecosystem.item.runs'],
   pageTitle: words['ecosystem.page.title'],
   pageDescription: words['ecosystem.page.description'],
   pageLead: interpolate(words['ecosystem.page.lead'], {count: String(ecosystemProducts.length + 1)}),

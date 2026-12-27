@@ -1,8 +1,8 @@
 {
   "/": {
-    "updated": "2026-12-26",
-    "words": "288f11ce737339f3",
-    "source": "4f3e905448cf1c4c"
+    "updated": "2026-12-27",
+    "words": "6b5a2150486c2a87",
+    "source": "5295b532827f0e89"
   },
   "/guide/release-status/": {
     "updated": "2026-12-26",
@@ -35,9 +35,9 @@
     "source": "7b9c60e629f1e117"
   },
   "/ecosystem/": {
-    "updated": "2026-12-25",
-    "words": "ca98b0b7704a99f4",
-    "source": "6516699d11957e5c"
+    "updated": "2026-12-27",
+    "words": "3df07860fa9d03a9",
+    "source": "744c69bdb8dbf459"
   },
   "/about-developer/": {
     "updated": "2026-12-26",
@@ -115,103 +115,223 @@
     "source": "d1601783c17981e3"
   },
   "/guide/compare/furkot/": {
-    "updated": "2026-12-25",
-    "words": "6fa57a1e5f2d5805",
-    "source": "204ff527fd8216e3"
+    "updated": "2026-12-27",
+    "words": "f488cfe9bc90563b",
+    "source": "ffacf93006459ac7"
   },
   "/guide/compare/google-maps/": {
-    "updated": "2026-12-25",
-    "words": "01581a824ddb4a2a",
-    "source": "1e07fa714fc4a194"
+    "updated": "2026-12-27",
+    "words": "d1d0b56cb1bc3671",
+    "source": "915a0f33a913f9ef"
   },
   "/guide/compare/inroute/": {
-    "updated": "2026-12-25",
-    "words": "f9f7af238e5a9e6a",
-    "source": "04500c8102bced5a"
+    "updated": "2026-12-27",
+    "words": "868abe6f8071ed93",
+    "source": "ae4c256e52db751e"
   },
   "/guide/compare/magic-earth/": {
-    "updated": "2026-12-25",
-    "words": "598be4bc361bc006",
-    "source": "9cd3fd0f99e4983a"
+    "updated": "2026-12-27",
+    "words": "6e345eb41fd8bb14",
+    "source": "88d5a9bbc209727e"
   },
   "/guide/compare/maposcope/": {
-    "updated": "2026-12-25",
-    "words": "e7a1b69f520070b0",
-    "source": "eb32663dbd3576ff"
+    "updated": "2026-12-27",
+    "words": "1d67943605c714d1",
+    "source": "f683067287023fa2"
   },
   "/guide/compare/myrouteonline/": {
-    "updated": "2026-12-25",
-    "words": "b16965f1e59ed675",
-    "source": "e97fbae21e2c1636"
+    "updated": "2026-12-27",
+    "words": "215052f5d2aee6ea",
+    "source": "2f136ea9a8393f05"
   },
   "/guide/compare/optimoroute/": {
-    "updated": "2026-12-25",
-    "words": "e5aad0911fd5ecf4",
-    "source": "5135e51bb0faa5e4"
+    "updated": "2026-12-27",
+    "words": "c17aa4b240eec979",
+    "source": "48a0a14c4a0d3c1e"
   },
   "/guide/compare/organic-maps/": {
-    "updated": "2026-12-25",
-    "words": "e77b560b53444b7e",
-    "source": "fae2f3294e703a0c"
+    "updated": "2026-12-27",
+    "words": "99d2b0479b23b3ac",
+    "source": "3232f0db2e991b0a"
   },
   "/guide/compare/osmand/": {
-    "updated": "2026-12-25",
-    "words": "ddea6f881cf3c00a",
-    "source": "b1a4048181a2bf54"
+    "updated": "2026-12-27",
+    "words": "a49cd90cc779a0b1",
+    "source": "29553c43baf9d9da"
   },
   "/guide/compare/roadtrippers/": {
-    "updated": "2026-12-25",
-    "words": "892fbf62d8841719",
-    "source": "e0067e374bc6a2df"
+    "updated": "2026-12-27",
+    "words": "d872ce37a5f820fb",
+    "source": "4cb03c05466a1a13"
   },
   "/guide/compare/roadwarrior/": {
-    "updated": "2026-12-25",
-    "words": "6bfd67c9f84dcfc4",
-    "source": "14ef49611a4a277a"
+    "updated": "2026-12-27",
+    "words": "beee01af8c797a82",
+    "source": "43fff1673913434f"
   },
   "/guide/compare/route4me/": {
-    "updated": "2026-12-25",
-    "words": "5ca34dbc53e2247b",
-    "source": "fa6b39e28346dc03"
+    "updated": "2026-12-27",
+    "words": "f6b1fee79ea23e93",
+    "source": "9b39153599c54ecb"
   },
   "/guide/compare/routific/": {
-    "updated": "2026-12-25",
-    "words": "215ee99f569e85f7",
-    "source": "0e5ba4a1c2a8ca8e"
+    "updated": "2026-12-27",
+    "words": "b1e3d121b8f1b089",
+    "source": "53e822c3b5dce98c"
   },
   "/guide/compare/spoke/": {
-    "updated": "2026-12-25",
-    "words": "65530f65e0443693",
-    "source": "0ec000514c3488f9"
+    "updated": "2026-12-27",
+    "words": "d288876c896d2d43",
+    "source": "323494a32b0db784"
   },
   "/guide/compare/straightaway/": {
-    "updated": "2026-12-25",
-    "words": "0654c925a97dbb47",
-    "source": "c12641768ffad35f"
+    "updated": "2026-12-27",
+    "words": "7d15d4faa61a4ef2",
+    "source": "757e2cf5d68811f9"
   },
   "/guide/compare/sygic/": {
-    "updated": "2026-12-25",
-    "words": "6693564a672069e8",
-    "source": "7d1d25e13aeff466"
+    "updated": "2026-12-27",
+    "words": "7230f1fd474d4674",
+    "source": "2c7fe1fba1d9b082"
   },
   "/guide/compare/upper/": {
-    "updated": "2026-12-25",
-    "words": "4ce81bf3d0b54483",
-    "source": "313d790dabcea45e"
+    "updated": "2026-12-27",
+    "words": "341213822312c27e",
+    "source": "c5ad2f9fa6a94acf"
   },
   "/guide/compare/wanderlog/": {
-    "updated": "2026-12-25",
-    "words": "8e0c48611c15d85e",
-    "source": "c7c588f079673331"
+    "updated": "2026-12-27",
+    "words": "98021b8b94a57284",
+    "source": "cbf0076e56fd43b5"
   },
   "/guide/compare/waze/": {
-    "updated": "2026-12-25",
-    "words": "56c3c825f13e7789",
-    "source": "1e1de59c6a44ebb3"
+    "updated": "2026-12-27",
+    "words": "dc652d78881cc69a",
+    "source": "18f43cbd6ced2f56"
   },
   "/guide/compare/zeo/": {
-    "updated": "2026-12-25",
-    "words": "bf997dd3e25b3ddc",
-    "source": "caa4627a4b66a6e5"
+    "updated": "2026-12-27",
+    "words": "4a9e634ff8c41d5d",
+    "source": "3e659579d3c3a6c7"
+  },
+  "/ecosystem/achat/": {
+    "updated": "2026-12-27",
+    "words": "c9befb53b8d3c2ef",
+    "source": "c521fef6bf025879"
+  },
+  "/ecosystem/aoneahsan-portfolio/": {
+    "updated": "2026-12-27",
+    "words": "c4c409a5a47ba69f",
+    "source": "f56e0a6d38afdea0"
+  },
+  "/ecosystem/callvault/": {
+    "updated": "2026-12-27",
+    "words": "c543494244dda94f",
+    "source": "1867a85a03c9ace0"
+  },
+  "/ecosystem/capacitor-auth-manager/": {
+    "updated": "2026-12-27",
+    "words": "65d9c71f10c18484",
+    "source": "718bf96896f20bbb"
+  },
+  "/ecosystem/clearhire/": {
+    "updated": "2026-12-27",
+    "words": "9cb3a160ff20f180",
+    "source": "1efb4cefc26cf39a"
+  },
+  "/ecosystem/eatthis/": {
+    "updated": "2026-12-27",
+    "words": "151dc6a738145cd4",
+    "source": "9c87121aed65b9c0"
+  },
+  "/ecosystem/empora/": {
+    "updated": "2026-12-27",
+    "words": "23310c659bc49136",
+    "source": "578090045ecd6ac4"
+  },
+  "/ecosystem/habitforge/": {
+    "updated": "2026-12-27",
+    "words": "33025d89200a21ad",
+    "source": "482d1f05294266ff"
+  },
+  "/ecosystem/labflow/": {
+    "updated": "2026-12-27",
+    "words": "f8df105612c6d4de",
+    "source": "9c1ef1099874150c"
+  },
+  "/ecosystem/lifewell/": {
+    "updated": "2026-12-27",
+    "words": "4c5cdbd81ce47d4b",
+    "source": "5e88631ea90789c3"
+  },
+  "/ecosystem/linux-cleanup/": {
+    "updated": "2026-12-27",
+    "words": "1786972e242e6803",
+    "source": "0617be4691ba2b23"
+  },
+  "/ecosystem/macleanup/": {
+    "updated": "2026-12-27",
+    "words": "718e3252d9c17806",
+    "source": "4034764f39e1e5b4"
+  },
+  "/ecosystem/native-update/": {
+    "updated": "2026-12-27",
+    "words": "0fd9f41a37c50212",
+    "source": "45eb4f99ed3d15c6"
+  },
+  "/ecosystem/netcage/": {
+    "updated": "2026-12-27",
+    "words": "32de96b7a7ab9af7",
+    "source": "124f16246d87d6a2"
+  },
+  "/ecosystem/pregnancypal/": {
+    "updated": "2026-12-27",
+    "words": "c6f1e2e8425cce25",
+    "source": "f2efb3624862d7cf"
+  },
+  "/ecosystem/rentparty/": {
+    "updated": "2026-12-27",
+    "words": "d24415fb9cfc3b2f",
+    "source": "bad601c4664ccb5a"
+  },
+  "/ecosystem/slackvault/": {
+    "updated": "2026-12-27",
+    "words": "eedfbd3dfd1b59ce",
+    "source": "8451f1ded8b52768"
+  },
+  "/ecosystem/smsapp/": {
+    "updated": "2026-12-27",
+    "words": "ffbb170938a171d9",
+    "source": "96dcc06bdc1ab465"
+  },
+  "/ecosystem/strata-storage/": {
+    "updated": "2026-12-27",
+    "words": "45a5c7cafd002124",
+    "source": "9b1cf2436f6bfefb"
+  },
+  "/ecosystem/tilawah/": {
+    "updated": "2026-12-27",
+    "words": "9c4e46edfeef5e22",
+    "source": "39531146d776b459"
+  },
+  "/ecosystem/trizlink/": {
+    "updated": "2026-12-27",
+    "words": "af924ef2bce981f2",
+    "source": "b18c74dfd23eb710"
+  },
+  "/ecosystem/video-controls-plus/": {
+    "updated": "2026-12-27",
+    "words": "f44f40ecdec0a05a",
+    "source": "dea98cf9457954fc"
+  },
+  "/ecosystem/windowsweep/": {
+    "updated": "2026-12-27",
+    "words": "14902ea7b5d84afe",
+    "source": "dc44c6896c63fd1e"
+  },
+  "/ecosystem/ztools/": {
+    "updated": "2026-12-27",
+    "words": "7f9534b4e76eca46",
+    "source": "d8a864582e2bb3dd"
   }
 }

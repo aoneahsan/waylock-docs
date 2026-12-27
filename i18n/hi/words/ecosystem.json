@@ -30,5 +30,9 @@
   "ecosystem.all": "Zaions के सभी प्रोडक्ट देखें",
   "ecosystem.page.title": "Zaions के प्रोडक्ट",
   "ecosystem.page.description": "Zaions के नाम से Ahsan Mahmood के बनाए दूसरे प्रोडक्ट, एक लाइन में हर एक की गाइड में क्या है, और उसकी साइट और गाइड के सीधे लिंक।",
-  "ecosystem.page.lead": "Waylock उन {count} प्रोडक्ट में से एक है जो Ahsan Mahmood Zaions के नाम से बनाते और चलाते हैं। हर कार्ड में प्रोडक्ट की अपनी साइट का लिंक है, और गाइड हों तो उनका भी।"
+  "ecosystem.page.lead": "Waylock उन {count} प्रोडक्ट में से एक है जो Ahsan Mahmood Zaions के नाम से बनाते और चलाते हैं। हर कार्ड में प्रोडक्ट की अपनी साइट का लिंक है, और गाइड हों तो उनका भी।",
+  "ecosystem.visit": "{name} पर जाएँ",
+  "ecosystem.about": "{name} के बारे में और",
+  "ecosystem.item.trail": "आप यहाँ हैं",
+  "ecosystem.item.runs": "कहाँ चलता है: {where}।"
 }

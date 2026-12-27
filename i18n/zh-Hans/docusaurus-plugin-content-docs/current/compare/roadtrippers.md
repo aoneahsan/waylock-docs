@@ -20,7 +20,7 @@ slug: /compare/roadtrippers
 - Pro：每年 $49.99（每次行程 50 个站点；或每月 $16.99）
 - Premium：每年 $59.99（每次行程 150 个站点；或每月 $19.99）
 
-Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起，目前尚未开售。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
+Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 
 ## 两者有什么不同？ {/* #how-do-they-differ */}
 

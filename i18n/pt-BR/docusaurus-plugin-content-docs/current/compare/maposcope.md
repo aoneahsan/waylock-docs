@@ -18,7 +18,7 @@ Das próprias páginas do Maposcope, lidas em 20 de dezembro de 2026:
 - PRO: $9.99 por mês (Até 500 paradas)
 - PRO: $74.99 por ano (Até 500 paradas)
 
-Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês e ainda não está à venda. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
+Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
 
 ## No que eles diferem? {/* #how-do-they-differ */}
 

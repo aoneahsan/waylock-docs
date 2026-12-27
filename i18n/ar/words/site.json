@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 أو أحدث",
   "data.offer.free": "المجانية",
   "data.offer.month": "Pro، شهري",
-  "data.offer.year": "Pro، سنوي"
+  "data.offer.year": "Pro، سنوي",
+  "data.offer.familyMonth": "العائلية، شهريًا",
+  "data.offer.familyYear": "العائلية، سنويًا"
 }

@@ -18,7 +18,7 @@ Das próprias páginas do OptimoRoute, lidas em 20 de dezembro de 2026:
 - Lite: $35.10 por mês (Por motorista, cobrado por ano; até 700 pedidos de uma vez)
 - Pro: $44.10 por mês (Por motorista, cobrado por ano; até 1.000 pedidos de uma vez)
 
-Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês e ainda não está à venda. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
+Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
 
 ## No que eles diferem? {/* #how-do-they-differ */}
 

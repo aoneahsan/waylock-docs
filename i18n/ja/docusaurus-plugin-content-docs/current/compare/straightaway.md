@@ -19,7 +19,7 @@ Straightaway のページから、2026年12月20日に確認した内容です�
 - Personal: 月 $9.99（250か所まで）
 - Personal: 年 $95.99（250か所まで）
 
-Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からで、まだ販売していません。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
+Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からです。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
 
 ## 何が違いますか？ {/* #how-do-they-differ */}
 

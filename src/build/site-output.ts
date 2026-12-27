@@ -2,7 +2,9 @@ import {createHash} from 'node:crypto';
 import {existsSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {dirname, join, relative, resolve} from 'node:path';
 import {ledgerFile, readWords} from '../i18n/files';
-import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, type LocaleId} from '../i18n/locales';
+import {DEFAULT_LOCALE, LOCALES, PUBLISHED, alternates, localeBase, type LocaleId} from '../i18n/locales';
+import {writeGuideQuestions} from './guide-questions';
+import {writeNamedFiles} from './site-identity';
 
 const host = 'https://waylock-docs.aoneahsan.com';
 
@@ -38,7 +40,7 @@ function listRoutes(outDir: string): Route[] {
   for (const section of ['white-label', 'developers', 'compare']) {
     routes.push(pageRoute(`/guide/${section}/`), ...folderRoutes(outDir, `guide/${section}`));
   }
-  return routes;
+  return [...routes, ...folderRoutes(outDir, 'ecosystem')];
 }
 
 function fingerprint(html: string): string {
@@ -116,25 +118,29 @@ export function updateLedger({siteDir, outDir, locale, day}: SitePaths & {locale
 
 /** One sitemap for the whole site: every language's pages, each naming the same page in the other languages. */
 function writeSitemap(siteDir: string, rootDir: string, locales: LocaleId[]): void {
-  const alternates = (path: string): string => locales.length < 2 ? '' : [...locales.map(id => [LOCALES[id].htmlLang, id] as const), ['x-default', DEFAULT_LOCALE] as const]
+  const links = (path: string): string => locales.length < 2 ? '' : alternates(locales)
     .map(([lang, id]) => `<xhtml:link rel="alternate" hreflang="${lang}" href="${escapeXml(address(id, path))}"/>`).join('');
   const urls = locales.flatMap(id => {
     const ledger = readLedger(siteDir, id);
-    return listRoutes(join(rootDir, localeBase(id))).map(({path}) => `  <url><loc>${escapeXml(address(id, path))}</loc><lastmod>${ledger[path].updated}</lastmod>${alternates(path)}</url>`);
+    return listRoutes(join(rootDir, localeBase(id))).map(({path}) => `  <url><loc>${escapeXml(address(id, path))}</loc><lastmod>${ledger[path].updated}</lastmod>${links(path)}</url>`);
   });
   const names = locales.length < 2 ? '' : ' xmlns:xhtml="http://www.w3.org/1999/xhtml"';
   writeFileSync(join(rootDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${names}>\n${urls.join('\n')}\n</urlset>\n`);
 }
 
+const HREFLANG = /<link\b(?=[^>]*\shreflang=)[^>]*>/gi;
+
+/** The 404 page names no address of its own: no canonical, no og:url and no other language, and it stays out of the index. */
 function writeNotFound(outDir: string): void {
   const file = join(outDir, '404.html');
   if (!existsSync(file)) throw new Error('404.html missing from built output');
   const notFound = readFileSync(file, 'utf8')
     .replace(/<link\b(?=[^>]*\brel=(?:"canonical"|canonical))[^>]*>/gi, '')
     .replace(/<meta\b(?=[^>]*\bproperty=(?:"og:url"|og:url))[^>]*>/gi, '')
+    .replace(HREFLANG, '')
     .replace('</head>', '<meta name="robots" content="noindex"></head>');
-  if (!notFound.includes('name="robots" content="noindex"') || /<link\b[^>]*\brel=(?:"canonical"|canonical)/i.test(notFound) || /<meta\b[^>]*\bproperty=(?:"og:url"|og:url)/i.test(notFound)) {
-    throw new Error('404.html index/canonical contract failed');
+  if (!notFound.includes('name="robots" content="noindex"') || /<link\b[^>]*\brel=(?:"canonical"|canonical)/i.test(notFound) || /<meta\b[^>]*\bproperty=(?:"og:url"|og:url)/i.test(notFound) || notFound.search(HREFLANG) !== -1) {
+    throw new Error('404.html index/canonical/hreflang contract failed');
   }
   writeFileSync(file, notFound);
 }
@@ -184,6 +190,8 @@ export function verifyAndWriteSiteOutput({siteDir, outDir, locale}: SitePaths & 
   // English is built first and clears the folder, so what stands there now is what the site will hold.
   writeSitemap(siteDir, rootDir, PUBLISHED.filter(id => id === locale || existsSync(join(rootDir, localeBase(id), 'index.html'))));
   writeNotFound(outDir);
+  writeGuideQuestions(outDir, address(locale, '/guide/white-label/faq/'));
+  if (locale === DEFAULT_LOCALE) writeNamedFiles(outDir);
   writeFeed(siteDir, locale, outDir);
   if (locale !== DEFAULT_LOCALE) finishFolder(siteDir, locale, outDir);
   if (!existsSync(join(rootDir, 'CNAME'))) throw new Error('CNAME missing from built output');

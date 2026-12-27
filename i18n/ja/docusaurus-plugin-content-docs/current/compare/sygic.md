@@ -19,7 +19,7 @@ Sygic GPS Navigation のページから、2026年12月20日に確認した内容
 - Premium+: 年 €15.99（年払い。19.99 € からの割引として表示）
 - Premium+: 月 €4（3か月ごとに 11.99 € の請求）
 
-Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からで、まだ販売していません。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
+Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からです。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
 
 ## 何が違いますか？ {/* #how-do-they-differ */}
 

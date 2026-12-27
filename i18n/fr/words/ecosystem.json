@@ -30,5 +30,9 @@
   "ecosystem.all": "Voir tous les produits de Zaions",
   "ecosystem.page.title": "Les produits de Zaions",
   "ecosystem.page.description": "Les autres produits qu’Ahsan Mahmood crée sous le nom Zaions : une ligne sur ce que couvrent leurs guides, et des liens suivis vers leur site et leurs guides.",
-  "ecosystem.page.lead": "Waylock est un des {count} produits qu’Ahsan Mahmood crée et fait vivre sous le nom Zaions. Chaque carte mène au site du produit et, quand il en a, à ses guides."
+  "ecosystem.page.lead": "Waylock est un des {count} produits qu’Ahsan Mahmood crée et fait vivre sous le nom Zaions. Chaque carte mène au site du produit et, quand il en a, à ses guides.",
+  "ecosystem.visit": "Aller sur {name}",
+  "ecosystem.about": "En savoir plus sur {name}",
+  "ecosystem.item.trail": "Vous êtes ici",
+  "ecosystem.item.runs": "Où il tourne : {where}."
 }

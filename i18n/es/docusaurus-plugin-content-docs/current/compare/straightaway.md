@@ -19,7 +19,7 @@ Según las propias páginas de Straightaway, leídas el 20 de diciembre de 2026:
 - Personal: $9.99 al mes (Hasta 250 paradas)
 - Personal: $95.99 al año (Hasta 250 paradas)
 
-Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes y todavía no está a la venta. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
+Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
 
 ## ¿En qué se diferencian? {/* #how-do-they-differ */}
 

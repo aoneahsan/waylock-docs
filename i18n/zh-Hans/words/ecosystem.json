@@ -30,5 +30,9 @@
   "ecosystem.all": "查看 Zaions 的所有产品",
   "ecosystem.page.title": "Zaions 的产品",
   "ecosystem.page.description": "Ahsan Mahmood 以 Zaions 之名打造的其他产品，每个都用一句话说明指南讲什么，并附上产品网站和指南的链接。",
-  "ecosystem.page.lead": "Waylock 是 Ahsan Mahmood 以 Zaions 之名打造并运营的 {count} 个产品之一。每张卡片都链接到产品自己的网站；有指南的，也会链接到指南。"
+  "ecosystem.page.lead": "Waylock 是 Ahsan Mahmood 以 Zaions 之名打造并运营的 {count} 个产品之一。每张卡片都链接到产品自己的网站；有指南的，也会链接到指南。",
+  "ecosystem.visit": "访问 {name}",
+  "ecosystem.about": "进一步了解 {name}",
+  "ecosystem.item.trail": "当前位置",
+  "ecosystem.item.runs": "在哪里运行：{where}。"
 }

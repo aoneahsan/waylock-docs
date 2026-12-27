@@ -10,7 +10,8 @@ import wordsPlugin from './src/build/words-plugin';
 import {buildingLocale, readWords} from './src/i18n/files';
 import {DEFAULT_LOCALE, LOCALES, PUBLISHED, localeBase, websiteHref} from './src/i18n/locales';
 import {OTHER_PLATFORMS} from './src/data/platforms';
-import {publisherGraph} from './src/data/structured-data';
+import {SITE_NAME, publisherGraph} from './src/data/structured-data';
+import {AUTHOR, KEYWORDS} from './src/build/site-identity';
 import removedPaths from './src/build/seo-removed-paths.json';
 
 const siteUrl = 'https://waylock-docs.aoneahsan.com';
@@ -20,6 +21,10 @@ const locale = buildingLocale();
 const language = LOCALES[locale];
 const base = localeBase(locale);
 const words = readWords(siteDir, locale, 'site');
+/** The picture a shared link shows, for the language being built (`locale`). */
+const previewImage = `${siteUrl}/img/waylock-guides-og.png`;
+/** A header or footer link to one of our own sites: followed, and that site may see where its reader came from. */
+const ownSite = (label: string, href: string) => ({label, href: websiteHref(href, locale), rel: 'noopener'});
 // Analytics ids come from the deploy shell (FilesHub Waylock vault); this repo is public, so none is committed.
 // `yarn publish:check` refuses a deploy whose built pages lack any of the three.
 const analytics = {
@@ -148,7 +153,7 @@ const config: Config = {
           label: words['nav.get'],
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: websiteHref(platform.href, locale)})),
+            ...OTHER_PLATFORMS.map(platform => ownSite(words[`nav.${platform.id}`], platform.href)),
             {label: words['nav.allApps'], to: '/apps'},
           ],
         },
@@ -160,7 +165,7 @@ const config: Config = {
       style: 'dark',
       links: [
         {title: words['nav.get'], items: [
-          ...OTHER_PLATFORMS.map(platform => ({label: words[`nav.${platform.id}`], href: websiteHref(platform.href, locale)})),
+          ...OTHER_PLATFORMS.map(platform => ownSite(words[`nav.${platform.id}`], platform.href)),
           {label: words['nav.allApps'], to: '/apps'},
         ]},
         {title: words['footer.guides'], items: [
@@ -172,15 +177,15 @@ const config: Config = {
           {label: words['footer.updates'], to: '/feed'},
         ]},
         {title: 'Waylock', items: [
-          {label: words['footer.home'], href: websiteHref('https://waylock.aoneahsan.com/', locale)},
-          {label: words['footer.plans'], href: websiteHref('https://waylock.aoneahsan.com/plans', locale)},
-          {label: words['footer.availability'], href: websiteHref('https://waylock.aoneahsan.com/download', locale)},
+          ownSite(words['footer.home'], 'https://waylock.aoneahsan.com/'),
+          ownSite(words['footer.plans'], 'https://waylock.aoneahsan.com/plans'),
+          ownSite(words['footer.availability'], 'https://waylock.aoneahsan.com/download'),
           {label: words['footer.ecosystem'], to: '/ecosystem/'},
           {label: words['footer.aboutDeveloper'], to: '/about-developer/'},
-          {label: words['footer.project'], href: 'https://aoneahsan.com/projects/com.aoneahsan.waylock'},
-          {label: words['footer.privacy'], href: websiteHref('https://waylock.aoneahsan.com/privacy', locale)},
-          {label: words['footer.terms'], href: websiteHref('https://waylock.aoneahsan.com/terms', locale)},
-          {label: words['footer.deletion'], href: websiteHref('https://waylock.aoneahsan.com/delete-account', locale)},
+          ownSite(words['footer.project'], 'https://aoneahsan.com/projects/com.aoneahsan.waylock'),
+          ownSite(words['footer.privacy'], 'https://waylock.aoneahsan.com/privacy'),
+          ownSite(words['footer.terms'], 'https://waylock.aoneahsan.com/terms'),
+          ownSite(words['footer.deletion'], 'https://waylock.aoneahsan.com/delete-account'),
           {label: words['footer.whiteLabel'], to: '/guide/white-label'},
         ]},
       ],
@@ -188,10 +193,13 @@ const config: Config = {
       copyright: `${words['footer.credit']} · ${words['footer.copyright'].replace('{year}', String(new Date().getUTCFullYear()))}`,
     },
     metadata: [
+      {property: 'og:site_name', content: SITE_NAME},
+      {name: 'author', content: AUTHOR},
+      {name: 'keywords', content: KEYWORDS},
       {name: 'theme-color', content: '#15392f'},
       {name: 'twitter:card', content: 'summary_large_image'},
-      {name: 'twitter:image', content: `${siteUrl}/img/waylock-guides-og.png`},
-      {property: 'og:image', content: `${siteUrl}/img/waylock-guides-og.png`},
+      {name: 'twitter:image', content: previewImage},
+      {property: 'og:image', content: previewImage},
     ],
   },
   headTags: [

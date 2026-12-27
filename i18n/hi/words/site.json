@@ -35,5 +35,7 @@
   "data.system": "Android 8.0 या उससे नया",
   "data.offer.free": "मुफ़्त",
   "data.offer.month": "Pro, मासिक",
-  "data.offer.year": "Pro, सालाना"
+  "data.offer.year": "Pro, सालाना",
+  "data.offer.familyMonth": "परिवार, मासिक",
+  "data.offer.familyYear": "परिवार, सालाना"
 }

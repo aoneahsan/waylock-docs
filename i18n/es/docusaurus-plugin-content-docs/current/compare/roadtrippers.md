@@ -20,7 +20,7 @@ Según las propias páginas de Roadtrippers, leídas el 20 de diciembre de 2026:
 - Pro: $49.99 al año (50 paradas por viaje; o $16.99 al mes)
 - Premium: $59.99 al año (150 paradas por viaje; o $19.99 al mes)
 
-Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes y todavía no está a la venta. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
+Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
 
 ## ¿En qué se diferencian? {/* #how-do-they-differ */}
 

@@ -20,7 +20,7 @@ D’après les pages de RoadWarrior, lues le 20 décembre 2026 :
 - Pro : $120 par an (Jusqu’à 120 arrêts)
 - Teams : $49 par mois (Prix de base avec une place de conducteur ; $20 par mois par conducteur ajouté ; jusqu’à 200 arrêts)
 
-Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois et n’est pas encore en vente. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
+Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 
 ## Qu’est-ce qui les sépare ? {/* #how-do-they-differ */}
 
