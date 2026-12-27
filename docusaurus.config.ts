@@ -22,7 +22,7 @@ const language = LOCALES[locale];
 const base = localeBase(locale);
 const words = readWords(siteDir, locale, 'site');
 /** The picture a shared link shows, for the language being built (`locale`). */
-const previewImage = `${siteUrl}/img/waylock-guides-og.png`;
+const previewImage = `${siteUrl}/img/waylock-guides-og${locale === DEFAULT_LOCALE ? '' : `-${locale}`}.png`;
 /** A header or footer link to one of our own sites: followed, and that site may see where its reader came from. */
 const ownSite = (label: string, href: string) => ({label, href: websiteHref(href, locale), rel: 'noopener'});
 // Analytics ids come from the deploy shell (FilesHub Waylock vault); this repo is public, so none is committed.
