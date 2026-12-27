@@ -1,13 +1,15 @@
-# Waylock docs
+# Waylock guides
 
 > Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.
+
+---
 
 # Know the route before you go
 
 Source: https://waylock-docs.aoneahsan.com/
 
 Guides / Overview
-The Waylock field guide By the Waylock team · Last updated: 26 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website (opens in a new tab) · All apps
+The Waylock field guide By the Waylock team · Last updated: 27 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website (opens in a new tab) · All apps
 Check release status ↗
 03 · HELD
 
@@ -282,7 +284,7 @@ Still stuck? Email the code, your phone model, your Android version and the step
 
 ## What your plan changes in these guides
 
-Free costs nothing. It plans a run on your phone with held stops and First and Last, then opens the estimated order in Google Maps for the driving. Place searches inside Waylock are not included on Free, so stops come from map pins. Pro is $9.99 a month or $99.90 a year, for one driver. It adds place search inside the app, the Trip planner, guidance inside Waylock with the locked route on top, and the off-route choices. Family, from $26.97 a month for three seats at $8.99 a seat, is Pro for a household and is not on sale yet. Plans are bought on the website after signing in with Google, through Polar's checkout. Polar's billing portal is where you cancel or change your card. The app itself sells nothing. Plans and prices on the website (opens in a new tab)
+Free costs nothing. It plans a run on your phone with held stops and First and Last, then opens the estimated order in Google Maps for the driving. Place searches inside Waylock are not included on Free, so stops come from map pins. Pro is $9.99 a month or $99.90 a year, for one driver. It adds place search inside the app, the Trip planner, guidance inside Waylock with the locked route on top, and the off-route choices. Family, from $26.97 a month for three seats at $8.99 a seat, is Pro for a household. Plans are bought on the website after signing in with Google, through Polar's checkout. Polar's billing portal is where you cancel or change your card. The app itself sells nothing. Plans and prices on the website (opens in a new tab)
 
 ## How these guides are written and kept
 
@@ -292,7 +294,7 @@ Every guide here describes the Android build in internal testing. The screens an
 
 Can I install Waylock today? Only as an invited tester. Waylock is in internal testing, and testers install it from Google Play through a private opt-in link. Public installation is not available yet; the release-status guide changes when that does.
 Which phones will Waylock run on? Waylock is an Android app and needs Android 8.0 or newer.
-What do the Waylock plans cost? Free costs nothing. Pro is $9.99 a month or $99.90 a year. Family, from $26.97 a month for three seats at $8.99 a seat, is not on sale yet. Plans are bought on the website through Polar, not in the app.
+What do the Waylock plans cost? Free costs nothing. Pro is $9.99 a month or $99.90 a year. Family is from $26.97 a month for three seats at $8.99 a seat. Plans are bought on the website through Polar, not in the app.
 Will Waylock find the fastest route or promise an arrival time? No. A stop order and its times are estimates, and Google's navigation may reroute guidance on the road. Check the order and its constraints before you set off.
 How do I delete my Waylock account? Use the signed-in deletion page on the website and confirm with Google again. A requested deletion waits 7 days, and you can cancel it during that wait. This path still needs a live test.
 
@@ -404,144 +406,697 @@ More apps by Ahsan Mahmood Waylock is one of 25 products Ahsan Mahmood builds an
 ## Rent Party (opens in a new tab)
 
 A property-trading board game for one phone, CPU players or an online room; its guides hold the rules.
-Rent Party guides (opens in a new tab)
+More about Rent Party Rent Party guides (opens in a new tab)
 -
 
 ## LifeWell (opens in a new tab)
 
 Pages for the people in your life and a family tree; its guides cover sharing photos and notes with them.
-LifeWell guides (opens in a new tab)
+More about LifeWell LifeWell guides (opens in a new tab)
 -
 
 ## Native Update (opens in a new tab)
 
 Over-the-air updates for Capacitor apps; its guides cover signing a bundle and rolling one back.
-Native Update guides (opens in a new tab)
+More about Native Update Native Update guides (opens in a new tab)
 -
 
 ## Ahsan Mahmood (opens in a new tab)
 
 The developer’s own site: what he has shipped since January 2018 and how he takes on new work.
-aoneahsan.com guides (opens in a new tab)
+More about Ahsan Mahmood aoneahsan.com guides (opens in a new tab)
 -
 
 ## LabFlow (opens in a new tab)
 
 Lab orders, samples and results; its guides follow a result through validation to release.
-LabFlow guides (opens in a new tab)
+More about LabFlow LabFlow guides (opens in a new tab)
 -
 
 ## Video Controls Plus (opens in a new tab)
 
 Its guides list all 40+ keyboard shortcuts and what each control does.
-Video Controls Plus guides (opens in a new tab)
+More about Video Controls Plus Video Controls Plus guides (opens in a new tab)
 -
 
 ## ZTools (opens in a new tab)
 
 A site of small text, image and developer tools; its guides say which ones run in your browser and which use a server.
-ZTools guides (opens in a new tab)
+More about ZTools ZTools guides (opens in a new tab)
 -
 
 ## windowsweep (opens in a new tab)
 
 A Windows cleanup that names each path first and offers a dry run that removes nothing.
-windowsweep guides (opens in a new tab)
+More about windowsweep windowsweep guides (opens in a new tab)
 -
 
 ## AchatAI (opens in a new tab)
 
 Messaging by username, invite link or QR code; its guides explain who can reach you.
-AchatAI guides (opens in a new tab)
+More about AchatAI AchatAI guides (opens in a new tab)
 -
 
 ## ClearHire (opens in a new tab)
 
 Resumes exported as PDF and DOCX, plus a job-application tracker; its guides walk through both.
-ClearHire guides (opens in a new tab)
+More about ClearHire ClearHire guides (opens in a new tab)
 -
 
 ## NetCage (opens in a new tab)
 
 Blocks the internet for chosen Android apps; its guides explain profiles and schedules by time of day.
-NetCage guides (opens in a new tab)
+More about NetCage NetCage guides (opens in a new tab)
 -
 
 ## HabitForge (opens in a new tab)
 
 A habit tracker drawn as a rope; its guides show how a missed day frays it and how check-ins work.
-HabitForge guides (opens in a new tab)
+More about HabitForge HabitForge guides (opens in a new tab)
 -
 
 ## Empora (opens in a new tab)
 
 Its guides go module by module through what a WooCommerce shop can switch on.
-Empora guides (opens in a new tab)
+More about Empora Empora guides (opens in a new tab)
 -
 
 ## Trizlink (opens in a new tab)
 
 Editable short links, link-in-bio pages and QR codes; its guides cover changing where a link goes.
-Trizlink guides (opens in a new tab)
+More about Trizlink Trizlink guides (opens in a new tab)
 -
 
 ## CallVault (opens in a new tab)
 
 Its guides explain which recordings stay on the phone and how private backup works.
-CallVault guides (opens in a new tab)
+More about CallVault CallVault guides (opens in a new tab)
 -
 
 ## PregnancyPal (opens in a new tab)
 
 Pregnancy tracking week by week; its guides explain the logs and the report for a doctor visit.
-PregnancyPal guides (opens in a new tab)
+More about PregnancyPal PregnancyPal guides (opens in a new tab)
 -
 
 ## Tilawah (opens in a new tab)
 
 Tajweed and Tafseer lessons with progress, and live recitation sessions booked in your timezone.
+More about Tilawah
 -
 
 ## macleanup (opens in a new tab)
 
 A Mac cleanup script in numbered sections you can read before running it, with a dry run.
-macleanup guides (opens in a new tab)
+More about macleanup macleanup guides (opens in a new tab)
 -
 
 ## linux-cleanup (opens in a new tab)
 
 A Linux cleanup command; its guides list each path it can clear and how the dry run works.
-linux-cleanup guides (opens in a new tab)
+More about linux-cleanup linux-cleanup guides (opens in a new tab)
 -
 
 ## Capacitor Auth Manager (opens in a new tab)
 
 Its guides walk a Capacitor app through Google sign-in setup on each platform.
-Capacitor Auth Manager guides (opens in a new tab)
+More about Capacitor Auth Manager Capacitor Auth Manager guides (opens in a new tab)
 -
 
 ## Eat This (opens in a new tab)
 
 Food lookup by nutrient, mood or time of day; its guides explain how a serving is measured.
-Eat This guides (opens in a new tab)
+More about Eat This Eat This guides (opens in a new tab)
 -
 
 ## SlackVault (opens in a new tab)
 
 A read-only copy of your team’s Slack; its guides cover setting up the Slack app and the Firebase project.
-SlackVault guides (opens in a new tab)
+More about SlackVault SlackVault guides (opens in a new tab)
 -
 
 ## SMS App (opens in a new tab)
 
 Bulk texts sent from your own Android phone; its guides explain the gaps between messages.
-SMS App guides (opens in a new tab)
+More about SMS App SMS App guides (opens in a new tab)
 -
 
 ## Strata Storage (opens in a new tab)
 
 One storage API across browser and native storage; its guides compare each adapter.
-Strata Storage guides (opens in a new tab)
+More about Strata Storage Strata Storage guides (opens in a new tab)
+
+---
+
+# Two cars, one chat.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/achat/
+
+AchatAI Two families, two cars, one holiday house. Somebody has to say which services you are stopping at, and half the passengers have never swapped numbers. AchatAI does not ask them to. Visit AchatAI (opens in a new tab) AchatAI guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## Does everyone need an account?
+
+An anonymous room opens without one. For a chat that carries on after the holiday, people can find you by username, invite link or QR code.
+
+## What about the stretch with no signal?
+
+Messages wait while you are offline. If the car in front clears the hills first, yours catches up.
+
+## Who should be typing?
+
+A passenger. The driver has a route to follow, and the chat will keep until the next stop.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# When your round needs a tool of its own.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+
+Ahsan Mahmood Waylock plans stops. It will not take your bookings or send your invoices. If the part you are missing does not exist yet, the person who builds Waylock also builds software for clients. Visit aoneahsan.com (opens in a new tab) aoneahsan.com guides (opens in a new tab)
+Where it runs: On the web.
+
+## Who is Ahsan Mahmood?
+
+He builds web, Android and browser software from Lahore, for clients in other countries as well as his own. That is more than eight years of shipped work now, and Waylock is one of the products he runs himself.
+
+## What could he build for a small delivery firm?
+
+An office web app, an Android app for the drivers, or a browser extension for whoever retypes orders all morning. You talk it through on a call, and the quote comes after that.
+
+## What do you keep when it is finished?
+
+The code, with every commit he made and a README written for the next developer. If a bug turns up in the first thirty days, he fixes it.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The gate code they told you on the phone.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/callvault/
+
+CallVault A customer rings with the gate code, the neighbour’s name and which door to use. You have no pen. CallVault keeps a recording of your calls on Android, so the code is still there once you have parked. Visit CallVault (opens in a new tab) CallVault guides (opens in a new tab)
+Where it runs: Android.
+
+## How do I find the right call later?
+
+Search the recordings, or add a note while you still remember whose gate it was. You can export one too.
+
+## Where does the recording go?
+
+It stays on the phone. There is a private cloud backup, and it does nothing until you switch it on.
+
+## Does every phone allow it?
+
+No. It depends on the audio source the phone makes available, so try a call that does not matter first. The rules on recording calls differ from place to place. Check the ones where you work.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# One sign-in for the cab and the office.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+Capacitor Auth Manager Build an app for a delivery team and it soon runs in two places: the driver’s phone and a browser in the office. Capacitor Auth Manager gives both the same Google sign-in call. Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager guides (opens in a new tab)
+Where it runs: Capacitor apps, from npm.
+
+## Which platforms does the call cover?
+
+Web, Android and iOS. You write it once in your Capacitor app.
+
+## Do we have to take on Firebase?
+
+No. The package does not depend on it, so the backend is still your choice.
+
+## Can drivers sign in without Google?
+
+Not through this package today. Google is the only provider switched on in version 4.x, so a team without Google accounts needs something else.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Years of driving, confirmed by the firms.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/clearhire/
+
+ClearHire Driving jobs pile up: a season here, two years there, an agency in between. On paper they all look alike. With ClearHire, a firm you drove for can say that yours happened. Visit ClearHire (opens in a new tab) ClearHire guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## What does the old firm confirm?
+
+That you worked there, what your job was called and when. Their reply sits next to that job on your record.
+
+## I have not written a CV in years. Where do I start?
+
+With the resume builder. What comes out is a proper PDF or DOCX file. The career tools around it cost nothing, the salary calculator included.
+
+## Can my current boss see that I am looking?
+
+Nothing is public until you publish it. The tracker for your applications is private as well.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# What to eat when the shift runs late.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/eatthis/
+
+Eat This It is four in the afternoon, there are six drops left and the only choice is a petrol station shelf. Eat This looks up food by the time of day, by how you feel or by nutrient. Visit Eat This (opens in a new tab) Eat This guides (opens in a new tab)
+Where it runs: Android.
+
+## How do I choose between two things on the shelf?
+
+It shows how much of a nutrient one serving gives, so you can compare the two on the thing you care about.
+
+## Does it have to cost more?
+
+No. Eat This points out a cheap pick.
+
+## What if I feel like this every afternoon?
+
+It says when a question belongs with a doctor, and that may be one. If you are drowsy at the wheel, food is not the answer. Stop and rest.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The shop behind the parcels.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/empora/
+
+Empora If you run a WooCommerce shop and drive the orders round yourself, you have no evenings to spend on plugins. Empora puts the shop features into a single WordPress plugin. Visit Empora (opens in a new tab) Empora guides (opens in a new tab)
+Where it runs: WordPress, with WooCommerce.
+
+## Do I have to run all of it?
+
+No. Switch on the modules your shop uses and leave the others off.
+
+## What works without a licence?
+
+The free modules do, for as long as you like. Product filters, wishlists and comparison are all free.
+
+## Does it pass orders to Waylock?
+
+No, the two are not connected. Empora looks after the shop, and you manage licences and connected stores from its web dashboard. You add the addresses to Waylock and plan the round there.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The walk round the van, every morning.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/habitforge/
+
+HabitForge Tyres, lights, mirrors, load. The walk round the van takes a few minutes, and it is the first thing to go when you are late. HabitForge gives it a rope you can see. Visit HabitForge (opens in a new tab) HabitForge guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## Why a rope?
+
+Each day you tick off makes it thicker. Look back after a month and the good weeks show, and so does the week you were in a hurry.
+
+## What if I miss a day?
+
+That part of the rope frays, and what you built before it stays. You do not start again from zero.
+
+## Can the other drivers join in?
+
+Yes. Set a challenge with friends, and drop off the leaderboard whenever you like. A rope is a nudge, though. Keep the vehicle record your job asks for as well.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The lab at the end of a collection round.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/labflow/
+
+LabFlow A sample round calls at the clinics and finishes at a laboratory. We help with the driving. LabFlow is for the people who open the box. Visit LabFlow (opens in a new tab) LabFlow guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## How does the lab know what each tube is for?
+
+Patients, orders, samples and results sit in one system, so a sample belongs to an order from the start. LabFlow follows it from there to the released result.
+
+## What happens when a result cannot wait?
+
+The release is held until someone records an escalation. The lab can see afterwards that it was raised.
+
+## Who has the final say on a result?
+
+A second person approves it before it is released. If it has to be corrected later, the correction becomes a new version while the earlier one stays released.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Read their page before you ring the bell.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/lifewell/
+
+LifeWell A weekend of visits is a route with a person at every stop. LifeWell gives each of them a page, and last month’s conversation is on it before you get out of the car. Visit LifeWell (opens in a new tab) LifeWell guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## What goes on a person’s page?
+
+What they told you and what they like: an aunt’s new job, the cake your nephew will actually eat. Write it after one visit and read it before the next.
+
+## Where do the photos from the day go?
+
+With the people and the day they belong to. Your notes from the same visit stay beside them.
+
+## Can it show how everyone is related?
+
+Yes. The family tree grows across generations, which helps when someone has married in and is about to meet nine cousins. Use it in a browser or on Android, and export what you have written whenever you want.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Clean the depot laptop and leave the receipt.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+linux-cleanup The depot laptop runs Linux, it is short of space and three shifts use it. The hard part is clearing it without upsetting the other two. linux-cleanup starts by listing the caches it could clear. Visit linux-cleanup (opens in a new tab) linux-cleanup guides (opens in a new tab)
+Where it runs: Linux, as a desktop app or from npx.
+
+## Can I ask the others before anything goes?
+
+Yes. The scan and the dry run both leave every file alone, so there is time to read the paths out to whoever set the machine up.
+
+## How will the next shift know what I did?
+
+The desktop app writes a receipt once the real run is over. Leave it where the run sheets go.
+
+## Does it send anything out of the building?
+
+No. File paths stay on the laptop. There is a desktop app for x86_64, as an AppImage or a .deb, and an npx command if you would rather type.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The Mac is full and the holiday is on a card.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/macleanup/
+
+macleanup Nine days on the road, a card full of photos and no room to import them. macleanup works through a Mac by number, 28 sections in all, and you can ask what a section takes before you let it start. Visit macleanup (opens in a new tab) macleanup guides (opens in a new tab)
+Where it runs: Mac, from the command line.
+
+## Could it take my photos with it?
+
+Read the section first. Depending on the number, files land in the Trash or are gone for good, and the second kind asks you first by default. If a section lists anything you want, leave that number out.
+
+## Can I see the result without doing it?
+
+Yes. Ask for a dry run and you get the list, with every file still in place.
+
+## Is there a limit on what it clears?
+
+None. It is a command-line tool under the MIT licence. Keep the card as it is until the photos are on the Mac and you have looked at them.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Fix the drivers’ app while the vans are out.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/native-update/
+
+Native Update Some firms build their own app for their drivers. When it breaks at ten in the morning, the phones that need the fix are already on the road. Native Update puts a signed fix on the copies people already have. Visit Native Update (opens in a new tab) Native Update guides (opens in a new tab)
+Where it runs: npm and pub.dev, with a hosted service.
+
+## Do all the phones change together?
+
+They can, but they do not have to. Release the fix to a percentage of people first, and a few drivers will meet it before the whole team does.
+
+## What if the fix makes things worse?
+
+Roll it back, then look for the fault without the whole round waiting on you.
+
+## Which apps can use it?
+
+Anything built with Capacitor, React Native, Flutter or native Android. The updates can be served by us, or by a server of your own that follows the documented HTTP contract. The Free plan leaves no feature out.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The map stays online. The game can wait.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/netcage/
+
+NetCage On a round the phone is for stops. NetCage can refuse one Android app the internet while everything else, the map included, stays connected. Visit NetCage (opens in a new tab) NetCage guides (opens in a new tab)
+Where it runs: Android.
+
+## Can it follow my working hours?
+
+A profile applies its rules on the days and times you set. Give the round a profile of its own, and the game comes back online when you finish.
+
+## Can an app have Wi-Fi at the depot but no mobile data?
+
+Yes. You can refuse one kind of connection and leave the other alone, or refuse the two together.
+
+## What does NetCage see?
+
+Where an app is trying to connect: the address and the port. It does not look inside the traffic, and it does not block adverts. Leave your maps off the list, or they will go quiet too.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Ten quiet minutes in the clinic car park.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/pregnancypal/
+
+PregnancyPal The road was clear and the appointment is not for ten minutes. PregnancyPal has a place for the questions you want to ask your doctor, and this is often when they come to you. Visit PregnancyPal (opens in a new tab) PregnancyPal guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## What else can I have ready?
+
+Your visits, medication and kicks are kept together in one record. The Plus and Family plans add a one-page report for the doctor.
+
+## What can the person who drove me see?
+
+What you choose. You decide what your partner can see.
+
+## Does it tell me what to do?
+
+It suggests, and your doctor advises. If something worries you before the visit, ring your midwife or doctor.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# One game, three stopovers.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/rentparty/
+
+Rent Party Rent Party is a property-trading game you can leave and come back to. On a road trip that matters, because the evening ends when somebody has to drive in the morning. Visit Rent Party (opens in a new tab) Rent Party guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## What happens if we stop halfway?
+
+The game waits. Pause it at the first stopover and pick it up at the next, or days later, with every deed still where it was.
+
+## Do we need to pack the board?
+
+No. One phone goes round the table wherever you are staying. Rent, auctions, building and mortgages are worked out for you, so the box with the small pieces can stay at home.
+
+## One of us stayed behind. Can they play?
+
+Give them the code for an online room and they join from where they are. If nobody else is awake, the CPU characters will take you on. You can start a game in a browser without an account.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The delivery notes buried in Slack.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/slackvault/
+
+SlackVault Which bell to press, where to park, who takes parcels for next door: a small delivery team often keeps all of it in one Slack channel. SlackVault makes a copy, in the team’s own Firebase project, of whatever your Slack plan will still hand over. Visit SlackVault (opens in a new tab) SlackVault guides (opens in a new tab)
+Where it runs: Browser extension.
+
+## How often does it copy?
+
+About every quarter of an hour, as long as a browser is open on the computer. If the office computer was off, the next run picks up what it missed.
+
+## Can it bring back what Slack no longer shows us?
+
+Not by itself. It copies what your plan still returns, so start before you need it. It can also import an official Slack export.
+
+## Could it post in the channel by mistake?
+
+No. It can read Slack and nothing else. When you want the notes elsewhere, export the channel as JSON, CSV, HTML or Markdown. There is one plan, and it costs $0.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# One text to tomorrow’s whole round.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/smsapp/
+
+SMS App A wasted drop is often one where nobody knew you were coming. SMS App sends the same text to everyone on the list, as long as they have Pakistani mobile numbers, and it goes out from the Android phone in your pocket. Visit SMS App (opens in a new tab) SMS App guides (opens in a new tab)
+Where it runs: Android, with a web dashboard.
+
+## Where does the list of numbers come from?
+
+Type them, import a CSV file or pick people you already have saved. Build it the evening before, once the stops are settled.
+
+## Will it send before I am ready?
+
+No. You release the job yourself. The texts then go out with a gap after each one, and you can pause the job or call it off halfway.
+
+## Is it made for other countries?
+
+No, only for ordinary Pakistani mobile numbers. There is a web dashboard beside the Android app. Text the people who are expecting a delivery from you, and nobody else.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# What a driver’s app remembers between stops.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/strata-storage/
+
+Strata Storage An app for drivers has small things to keep: the last screen, the chosen units, a sign-in token. Every platform has its own place for them. Strata Storage puts one API over those places. Visit Strata Storage (opens in a new tab) Strata Storage guides (opens in a new tab)
+Where it runs: Web, iOS and Android apps, from npm.
+
+## What does it cover?
+
+localStorage, IndexedDB and cookies in the browser, and native storage on iOS and Android. Your code makes the same call either way.
+
+## Where should the sign-in token go?
+
+Into secure storage. That is the Keychain on iOS, and on Android the value is protected with a Keystore key (AES-256-GCM).
+
+## Does Waylock use it?
+
+This website does. What you choose under Appearance is kept in your browser through it. The package has zero dependencies.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The lessons can come on the trip.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/tilawah/
+
+Tilawah Two weeks with grandparents abroad can still have lessons in them. Tilawah has recorded courses in Tajweed and Tafseer, and it keeps your progress through each one. Visit Tilawah (opens in a new tab)
+Where it runs: Web.
+
+## We are changing timezone. When is the teacher free?
+
+Session times are shown in your own timezone, so nobody has to count the hours on their fingers.
+
+## What is a live session for?
+
+A teacher hears you recite, one to one. The recorded lessons fit whatever quiet half hour the visit allows.
+
+## Can a child have a profile?
+
+Yes, and a parent manages it. Their progress is kept too, so the first lesson back at home starts where the last one ended.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# The address painted on your van.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/trizlink/
+
+Trizlink Van lettering is paid for once and read at every red light. The page behind it changes far more often. With Trizlink you can change where a short link goes, and its address stays the same. Visit Trizlink (opens in a new tab) Trizlink guides (opens in a new tab)
+Where it runs: Web and Android.
+
+## What should the link say?
+
+You choose the words at the end, so it can be your trade and your town. Keep it short enough to remember from the car behind.
+
+## What if we move to a new website?
+
+Point the link at the new one. The lettering on the van is still right.
+
+## Would a QR code be better?
+
+On a parked van, perhaps. Every link has a QR code as well, so you can use both. A bio page keeps your other links together, and Trizlink is free to use on the web and Android.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Fit the roof box with the video slowed down.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+Video Controls Plus The video lasts four minutes and the fitting takes an hour, because the one part you need goes past too fast. Video Controls Plus is a browser extension with the controls the player left out. Visit Video Controls Plus (opens in a new tab) Video Controls Plus guides (opens in a new tab)
+Where it runs: Chrome, Firefox and Edge.
+
+## How slow can it go?
+
+Down to a tenth of normal speed. It goes up to 16 times as well, which gets you past the unboxing.
+
+## Can it repeat just the awkward part?
+
+Mark two points and it loops the passage between them while your hands are full. If you still cannot see which way the clamp turns, step through it frame by frame.
+
+## What if I can hardly hear the presenter?
+
+It raises quiet audio up to 400 per cent. Write a note and it keeps the moment in the video it belongs to, so next summer you can go straight to the clamps.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Room on the laptop for a week of dashcam video.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/windowsweep/
+
+windowsweep The dashcam fills a card, the card goes into the Windows laptop, and the laptop says its disk is full. windowsweep looks for the space in caches and update leftovers, which you would never open by hand. Visit windowsweep (opens in a new tab) windowsweep guides (opens in a new tab)
+Where it runs: Windows, as a desktop app or from npx.
+
+## Could it delete the footage?
+
+It never picks one of your own large or old files for you. It will not touch documents, credentials or browser profiles at all.
+
+## Can I check before it runs?
+
+Start with the dry run, which removes nothing. Every path is named before it is touched, so you can read the list over a coffee and stop there.
+
+## Do I have to install something?
+
+No. One npx command runs it, and there is a desktop app if you would rather have a window. Cleaning up makes no network calls.
+
+By the Waylock team · Last updated: 27 December 2026
+
+---
+
+# Before you paste a customer list anywhere.
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/ztools/
+
+ZTools Addresses arrive in whatever shape the customer’s system makes. Tidying them usually means pasting names and streets into a web page, and you should know where they go. ZTools tells you on each tool. Visit ZTools (opens in a new tab) ZTools guides (opens in a new tab)
+Where it runs: Web, Android and Chrome.
+
+## Does the list leave my browser?
+
+With many of the tools, no: they do their work in the browser. Others send your file or text to a server. Read what the tool says before you paste anything with a name in it.
+
+## What kind of tools are there?
+
+More than 500 small ones, among them formatters, converters, encoders and generators. They suit the one-minute jobs that turn up just before you leave.
+
+## Two of us want the first leg. Who drives?
+
+Put both names in the random picker and let it choose. ZTools is on the web, on Google Play and in the Chrome Web Store.
+
+By the Waylock team · Last updated: 27 December 2026
 
 ---
 
@@ -633,7 +1188,7 @@ Checked on 20 December 2026. A road-trip planner that suggests overnight stops f
 
 Furkot shows no price on the pages we checked on 20 December 2026.
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -675,7 +1230,7 @@ From Google Maps's own pages, read on 20 December 2026:
 
 - App: $0 (Up to 9 stops, final destination included)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -727,7 +1282,7 @@ From inRoute's own pages, read on 20 December 2026:
 
 - Pro for Families: $7.99 a month (Up to 6 members)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -769,7 +1324,7 @@ Checked on 20 December 2026. A navigation app with offline use and a paid Premiu
 
 Magic Earth shows no price on the pages we checked on 20 December 2026.
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -813,7 +1368,7 @@ From Maposcope's own pages, read on 20 December 2026:
 
 - PRO: $74.99 a year (Up to 500 stops)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -859,7 +1414,7 @@ From MyRouteOnline's own pages, read on 20 December 2026:
 
 - Premium: $99 a month (1,200 address credits)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -903,7 +1458,7 @@ From OptimoRoute's own pages, read on 20 December 2026:
 
 - Pro: $44.10 a month (Per driver, billed yearly; up to 1,000 orders at once)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -947,7 +1502,7 @@ From Organic Maps's own pages, read on 20 December 2026:
 
 - App: $0 (Free for everyone)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -987,7 +1542,7 @@ Checked on 20 December 2026. An offline map and navigation app built on OpenStre
 
 OsmAnd shows no price on the pages we checked on 20 December 2026.
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1035,7 +1590,7 @@ From Roadtrippers's own pages, read on 20 December 2026:
 
 - Premium: $59.99 a year (150 stops a trip; or $19.99 a month)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1087,7 +1642,7 @@ From RoadWarrior's own pages, read on 20 December 2026:
 
 - Teams: $49 a month (Base price with one driver seat; $20 a month for each added driver; up to 200 stops)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1143,7 +1698,7 @@ From Route4Me's own pages, read on 20 December 2026:
 
 - Driver app, Annual: $79.99 a year (Unlimited stops)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1189,7 +1744,7 @@ From Routific's own pages, read on 20 December 2026:
 
 - Paid: $150 a month (Flat, up to 1,000 orders a month)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1235,7 +1790,7 @@ From Spoke Route Planner's own pages, read on 20 December 2026:
 
 - Standard: $19.99 a month (Unlimited stops a route, with arrival time windows)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1285,7 +1840,7 @@ From Straightaway's own pages, read on 20 December 2026:
 
 - Personal: $95.99 a year (Up to 250 stops)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1333,7 +1888,7 @@ From Sygic GPS Navigation's own pages, read on 20 December 2026:
 
 - Premium+: €4 a month (Billed as 11.99 € every 3 months)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1381,7 +1936,7 @@ From Upper Route Planner's own pages, read on 20 December 2026:
 
 - Optimize: $89 a month (Per user; 1,500 stops a route; shown at $71 with 20% off)
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1421,7 +1976,7 @@ Checked on 20 December 2026. A trip itinerary app with routes, stops, lodging an
 
 Wanderlog shows no price on the pages we checked on 20 December 2026.
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1461,7 +2016,7 @@ Checked on 20 December 2026. A community-reported driving app. See Waze (opens i
 
 Waze shows no price on the pages we checked on 20 December 2026.
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
@@ -1505,7 +2060,7 @@ From Zeo Route Planner's own pages, read on 20 December 2026:
 
 - Enterprise: Quote only
 
-Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month and is not on sale yet. Plans (opens in a new tab) has the detail.
+Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. Plans (opens in a new tab) has the detail.
 
 ## How do they differ?
 
