@@ -1,6 +1,6 @@
 # Packages — waylock-docs
 
-**Last Updated:** 2026-12-25 (Strata Storage 5 and TypeScript 7.1). Kept out of the published guide by the docs plugin's `exclude`.
+**Last Updated:** 2027-01-01 (Strata Storage 5 and TypeScript 7.1). Kept out of the published guide by the docs plugin's `exclude`.
 **Manifest unit:** one, the repository root `package.json`. **Package manager:** Yarn 4.19.0. Only `yarn.lock` may exist.
 **Node:** 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`, since 2026-11-16); `.yarnrc.yml` keeps `npmMinimalAgeGate: 0`.
 
@@ -24,3 +24,9 @@ Yarn 4.19.0: `yarn install`, `yarn install --immutable`, `yarn typecheck` and `y
 2026-12-02: `npx -y npm-check-updates -u` and `yarn install` moved the three outdated direct packages. [Strata Storage 4](https://github.com/aoneahsan/strata-storage/blob/main/CHANGELOG.md) changes its native Capacitor target but leaves this site's web `defineStorage` calls unchanged; the existing `keyPrefix: false` preserves the physical appearance keys read before paint. TypeScript `~7.0.2` remains supported here because the docs build has no `typescript-eslint` or Capacitor CLI. `yarn typecheck`, `yarn lint`, `yarn publish:check` and `yarn build` passed; the build verified 50 routes, sitemap.xml, feed.xml and CNAME. `yarn install --immutable` exits 0 with existing transitive Docusaurus/Algolia peer notices; the root project's Strata and React peers are satisfied or intentionally optional. Controlled browser and live checks are owned by the release pass.
 
 2026-11-16: Node 26.13.1 pin added and `npmMinimalAgeGate: 0` set; `ncu -u` found every package at latest stable. `yarn typecheck`, `yarn lint` and `yarn build` green on Node 26.13.1.
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 1 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
