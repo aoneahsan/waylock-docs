@@ -1,5 +1,5 @@
 import {readdirSync, readFileSync} from 'node:fs';
-import {join} from 'node:path';
+import {join} from 'node:path/posix';
 
 const roots = ['docs', 'i18n', 'src/pages', 'src/content', 'src/components', 'src/theme', 'static'];
 // Working records kept beside the guides but never built (docusaurus.config.ts excludes them): they cite decisions by number.

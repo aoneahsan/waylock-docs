@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "La connexion en deux étapes de Waylock"
-description: "Activez la connexion en deux étapes de Waylock, gardez vos codes de récupération, mémorisez un appareil sept jours, et que faire si vous perdez votre téléphone."
+description: "Activez la connexion en deux étapes de Waylock, gardez vos codes de récupération, mémorisez un navigateur 30 jours, et que faire si vous perdez votre téléphone."
 sidebar_label: Connexion en deux étapes
 sidebar_position: 6
 slug: /developers/two-step-sign-in
@@ -30,18 +30,18 @@ Chaque code de récupération sert une seule fois, si votre téléphone est perd
 
 Connectez-vous avec Google comme avant. Waylock demande ensuite le code de votre application d’authentification. Les codes changent toutes les 30 secondes ; tapez celui qui s’affiche maintenant. Après trop de codes faux, Waylock vous demande d’attendre et dit jusqu’à quand.
 
-## Mémoriser un navigateur ou un téléphone pendant sept jours {/* #remembering-a-browser-or-phone-for-seven-days */}
+## Mémoriser un navigateur pendant 30 jours {/* #remembering-a-browser-for-30-days */}
 
-Sous la case du code, **Mémoriser ce navigateur pendant sept jours** sur le site web, ou **Mémoriser ce téléphone pendant sept jours** dans l’application, n’est pas coché. Cochez, et ce navigateur ou ce téléphone ne demande pas le code pendant sept jours, puis le redemande. Revenir entre-temps ne prolonge pas les sept jours. Ne cochez pas sur un ordinateur ou un téléphone partagé ou emprunté.
+Sous la case du code, sur le site web, **Mémoriser ce navigateur pendant 30 jours** n’est pas coché. Cochez, et ce navigateur ne demande pas le code pendant 30 jours, puis le redemande. Revenir entre-temps ne prolonge pas les 30 jours. Ne cochez pas sur un ordinateur partagé ou emprunté.
 
-Un navigateur ou un téléphone mémorisé n’est jamais dispensé de :
+Un navigateur mémorisé n’est jamais dispensé de :
 
 - Google lui-même.
 - Réafficher une clé enregistrée ou un secret de signature de webhook. Cela demande toujours un nouveau code.
 - Autoriser un [assistant](./assistants.md) à modifier ou supprimer quoi que ce soit.
 - Admin, pour l’équipe Waylock.
 
-Sur le site web, le navigateur est mémorisé par un cookie que seul le serveur de Waylock peut lire. Sur Android, le téléphone le garde dans son magasin de clés. Les deux sont listés dans Connexion en deux étapes, sous **Navigateurs mémorisés** et **Appareils mémorisés**, où **Oublier** ou **Tout oublier** leur fait redemander un code la prochaine fois. Se déconnecter fait aussi oublier ce navigateur ou ce téléphone.
+Le navigateur est mémorisé par un cookie que seul le serveur de Waylock peut lire. Il est listé dans Connexion en deux étapes, sous **Navigateurs mémorisés** sur le site web et **Appareils mémorisés** dans l’application, où **Oublier** ou **Tout oublier** lui fait redemander un code la prochaine fois. Se déconnecter fait aussi oublier ce navigateur.
 
 **Connexions récentes** liste les endroits où votre compte est connecté, et **Se déconnecter partout ailleurs** déconnecte tous les autres navigateurs et appareils. Celui que vous utilisez reste connecté.
 

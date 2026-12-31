@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: Inicio de sesión en dos pasos en Waylock
-description: "Activa el inicio de sesión en dos pasos en el sitio web o en la app, guarda tus códigos, recuerda un dispositivo siete días y qué hacer si pierdes el teléfono."
+description: "Activa el inicio de sesión en dos pasos en el sitio web o en la app, guarda tus códigos, recuerda un navegador 30 días y qué hacer si pierdes el teléfono."
 sidebar_label: Inicio de sesión en dos pasos
 sidebar_position: 6
 slug: /developers/two-step-sign-in
@@ -30,18 +30,18 @@ Cada código de recuperación sirve una sola vez, si pierdes o borras tu teléfo
 
 Inicia sesión con Google como siempre. Waylock te pide después el código de tu app de autenticación. Los códigos cambian cada 30 segundos; escribe el que aparece ahora. Tras demasiados códigos incorrectos, Waylock te pide esperar y dice hasta cuándo.
 
-## Recordar un navegador o un teléfono durante siete días {/* #remembering-a-browser-or-phone-for-seven-days */}
+## Recordar un navegador durante 30 días {/* #remembering-a-browser-for-30-days */}
 
-Debajo de la casilla del código, **Recordar este navegador durante siete días** en el sitio web, o **Recordar este teléfono durante siete días** en la app, viene sin marcar. Márcala y ese navegador o teléfono se salta el código durante siete días, y luego lo vuelve a pedir. Entrar durante ese tiempo no alarga los siete días. Déjala sin marcar en una computadora o un teléfono compartido o prestado.
+Debajo de la casilla del código, en el sitio web, **Recordar este navegador durante 30 días** viene sin marcar. Márcala y ese navegador se salta el código durante 30 días, y luego lo vuelve a pedir. Entrar durante ese tiempo no alarga los 30 días. Déjala sin marcar en una computadora compartida o prestada.
 
-Un navegador o teléfono recordado nunca se salta:
+Un navegador recordado nunca se salta:
 
 - El propio Google.
 - Mostrar otra vez una clave guardada o el secreto de firma de un webhook. Eso siempre pide un código nuevo.
 - Permitir que un [asistente](./assistants.md) cambie o elimine algo.
 - Administración, para el equipo de Waylock.
 
-En el sitio web, el navegador se recuerda con una cookie que solo puede leer el servidor de Waylock. En Android, el teléfono lo guarda en su almacén de claves. Los dos aparecen en Inicio de sesión en dos pasos, en **Navegadores recordados** y **Dispositivos recordados**, donde **Olvidar** u **Olvidar todos** hace que pidan un código la próxima vez. Cerrar sesión también olvida ese navegador o teléfono.
+El navegador se recuerda con una cookie que solo puede leer el servidor de Waylock. Aparece en Inicio de sesión en dos pasos, en **Navegadores recordados** en el sitio web y en **Dispositivos recordados** en la app, donde **Olvidar** u **Olvidar todos** hace que pida un código la próxima vez. Cerrar sesión también olvida ese navegador.
 
 **Inicios de sesión recientes** muestra dónde está abierta tu cuenta, y **Cerrar sesión en todos los demás** cierra la sesión en todos los demás navegadores y dispositivos. En el que estás usando sigue abierta.
 

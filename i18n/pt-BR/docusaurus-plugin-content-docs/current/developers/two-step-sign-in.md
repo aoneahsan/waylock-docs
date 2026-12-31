@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: Login em duas etapas no Waylock
-description: "Ligue o login em duas etapas do Waylock no site ou no app, guarde os códigos de recuperação, lembre um dispositivo por sete dias e resolva a perda do celular."
+description: "Ligue o login em duas etapas do Waylock no site ou no app, guarde os códigos de recuperação, lembre um navegador por 30 dias e resolva a perda do celular."
 sidebar_label: Login em duas etapas
 sidebar_position: 6
 slug: /developers/two-step-sign-in
@@ -30,18 +30,18 @@ Cada código de recuperação funciona uma vez, se você perder o celular ou se 
 
 Entre com o Google como antes. O Waylock então pede o código do seu app autenticador. Os códigos mudam a cada 30 segundos; digite o que aparece agora. Depois de muitos códigos errados, o Waylock pede para você esperar e diz até quando.
 
-## Lembrar um navegador ou celular por sete dias {/* #remembering-a-browser-or-phone-for-seven-days */}
+## Lembrar um navegador por 30 dias {/* #remembering-a-browser-for-30-days */}
 
-Embaixo da caixa do código, **Lembrar este navegador por sete dias**, no site, ou **Lembrar este celular por sete dias**, no app, vem desmarcado. Marque, e esse navegador ou celular dispensa o código por sete dias e depois pede de novo. Usar o Waylock nesse período não estende os sete dias. Deixe desmarcado num computador ou celular compartilhado ou emprestado.
+Embaixo da caixa do código, no site, **Lembrar este navegador por 30 dias** vem desmarcado. Marque, e esse navegador dispensa o código por 30 dias e depois pede de novo. Usar o Waylock nesse período não estende os 30 dias. Deixe desmarcado num computador compartilhado ou emprestado.
 
-Um navegador ou celular lembrado nunca dispensa:
+Um navegador lembrado nunca dispensa:
 
 - O próprio Google.
 - Mostrar de novo uma chave salva ou o segredo de assinatura de um webhook. Isso sempre pede um código novo.
 - Permitir que um [assistente](./assistants.md) altere ou exclua qualquer coisa.
 - A Administração, para a equipe do Waylock.
 
-No site, o navegador é lembrado por um cookie que só o servidor do Waylock consegue ler. No Android, o celular guarda isso no armazenamento de chaves dele. Os dois aparecem em Login em duas etapas, em **Navegadores lembrados** e **Dispositivos lembrados**, onde **Esquecer** ou **Esquecer todos** faz com que peçam um código da próxima vez. Sair da conta também esquece aquele navegador ou celular.
+O navegador é lembrado por um cookie que só o servidor do Waylock consegue ler. Ele aparece em Login em duas etapas, em **Navegadores lembrados** no site e em **Dispositivos lembrados** no app, onde **Esquecer** ou **Esquecer todos** faz com que peça um código da próxima vez. Sair da conta também esquece aquele navegador.
 
 **Logins recentes** lista onde sua conta está aberta, e **Sair em todos os outros lugares** encerra a sessão em todos os outros navegadores e dispositivos. No que você está usando, a conta continua aberta.
 

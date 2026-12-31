@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: Two-step sign-in for Waylock
-description: "Turn on two-step sign-in for Waylock on the website or in the app, keep your recovery codes, remember a device for seven days, and recover a lost phone."
+description: "Turn on two-step sign-in for Waylock on the website or in the app, keep your recovery codes, remember a browser for 30 days, and recover a lost phone."
 sidebar_label: Two-step sign-in
 sidebar_position: 6
 slug: /developers/two-step-sign-in
@@ -30,18 +30,18 @@ Each recovery code works once, if your phone is lost or wiped. This is the only 
 
 Sign in with Google as before. Waylock then asks for the code from your authenticator app. Codes change every 30 seconds; type the one showing now. After too many wrong codes, Waylock asks you to wait and says until when.
 
-## Remembering a browser or phone for seven days
+## Remembering a browser for 30 days
 
-Under the code box, **Remember this browser for seven days** on the website, or **Remember this phone for seven days** in the app, is unticked. Tick it and that browser or phone skips the code for seven days, then asks again. Visiting doesn't stretch the seven days. Leave it unticked on a shared or borrowed computer or phone.
+Under the code box on the website, **Remember this browser for 30 days** is unticked. Tick it and that browser skips the code for 30 days, then asks again. Visiting doesn't stretch the 30 days. Leave it unticked on a shared or borrowed computer.
 
-A remembered browser or phone never skips:
+A remembered browser never skips:
 
 - Google itself.
 - Showing a saved key or webhook signing secret again. That always asks for a fresh code.
 - Allowing an [assistant](./assistants.md) to change or delete anything.
 - Admin, for Waylock staff.
 
-On the website, the browser is remembered by a cookie only Waylock's server can read. On Android, the phone keeps it in its keystore. Both are listed on Two-step sign-in under **Remembered browsers** and **Remembered devices**, where **Forget** or **Forget all** makes them ask for a code next time. Signing out forgets that browser or phone too.
+The browser is remembered by a cookie only Waylock's server can read. It's listed on Two-step sign-in, under **Remembered browsers** on the website and **Remembered devices** in the app, where **Forget** or **Forget all** makes it ask for a code next time. Signing out forgets that browser too.
 
 **Recent sign-ins** lists where your account is signed in, and **Sign out everywhere else** signs out every other browser and device. The one you're using stays signed in.
 
