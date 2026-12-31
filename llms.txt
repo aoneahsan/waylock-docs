@@ -24,7 +24,7 @@ Waylock is an Android route-planning app. Waylock is in internal testing. Public
 - [The API](https://waylock-docs.aoneahsan.com/guide/developers/api/): base URL https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1, errors, cursor pages, rate limits and every resource.
 - [Assistants](https://waylock-docs.aoneahsan.com/guide/developers/assistants/): MCP at https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/mcp for Claude, ChatGPT, Claude Code and Cursor. An assistant's delete waits for the person's confirmation.
 - [Webhooks](https://waylock-docs.aoneahsan.com/guide/developers/webhooks/): events, sample payloads and Standard Webhooks signature checks in Node and Python.
-- [Two-step sign-in](https://waylock-docs.aoneahsan.com/guide/developers/two-step-sign-in/): setup, recovery codes, seven-day remembered browser or phone.
+- [Two-step sign-in](https://waylock-docs.aoneahsan.com/guide/developers/two-step-sign-in/): setup, recovery codes, 30-day remembered browser.
 - [Developer changelog](https://waylock-docs.aoneahsan.com/guide/developers/changelog/)
 - [OpenAPI document](https://tmaycqghtpbonstmonjd.supabase.co/functions/v1/api/v1/openapi.json)
 
