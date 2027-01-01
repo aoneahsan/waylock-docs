@@ -46,6 +46,12 @@ export const ecosystemVisit = (name: string): string => interpolate(words['ecosy
 /** "More about {name}": the link to that product's page in these guides. */
 export const ecosystemAbout = (name: string): string => interpolate(words['ecosystem.about'], {name});
 export const ecosystemPath = (id: string): string => `/ecosystem/${id}/`;
+/** The products before and after this one in the roster, so each page is reached from three places: the list and its two neighbours. */
+export const ecosystemNeighbours = (id: string): EcosystemProduct[] => {
+  const at = ecosystemProducts.findIndex(product => product.id === id);
+  const count = ecosystemProducts.length;
+  return [ecosystemProducts[(at - 1 + count) % count], ecosystemProducts[(at + 1) % count]];
+};
 export const ecosystemLine = (id: string): string => lines[id] ?? '';
 
 export const ecosystemCopy = {

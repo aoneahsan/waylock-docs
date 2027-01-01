@@ -5,7 +5,7 @@ import Heading from '@theme/Heading';
 import Link from '@docusaurus/Link';
 import {interpolate} from '@docusaurus/Interpolate';
 import siteWords from '@words/site.json';
-import {ecosystemCopy, ecosystemGuides, ecosystemPath, ecosystemProducts, ecosystemVisit} from '../content/ecosystem';
+import {ecosystemAbout, ecosystemCopy, ecosystemGuides, ecosystemNeighbours, ecosystemPath, ecosystemProducts, ecosystemVisit} from '../content/ecosystem';
 import {pageDay} from '../content/publication';
 import {currentLanguage, pageUrl} from '../i18n/current';
 import {PERSON_ID} from '../data/structured-data';
@@ -68,6 +68,9 @@ export default function EcosystemDetail({id, words}: {id: string; words: Product
             <section key={question}><Heading as="h2" id={question}>{words[question]}</Heading><p>{words[answer]}</p></section>
           ))}
         </div>
+        <ul className={styles.next}>
+          {ecosystemNeighbours(id).map(item => <li key={item.id}><Link to={ecosystemPath(item.id)}>{ecosystemAbout(item.name)}</Link></li>)}
+        </ul>
         <GuideByline path={path}/>
       </main>
     </Layout>

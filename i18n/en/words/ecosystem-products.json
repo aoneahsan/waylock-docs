@@ -243,7 +243,7 @@
   "eco.slackvault.a3": "Nothing. Every permission it requests is read-only, so it has no way to write a message, edit one or delete one. To take a copy out, export a single channel or the whole archive.",
   "eco.smsapp.runs": "Android, with a web dashboard",
   "eco.smsapp.meta": "Build a job in SMS App, check it, then release it",
-  "eco.smsapp.description": "No text goes out until you release the job. Learn how to fill a list of Pakistani mobile numbers, how it is sent and how to stop partway.",
+  "eco.smsapp.description": "No text goes out until you release the job. Learn how to fill a list of Pakistani mobile numbers, how it is sent and how to stop it partway.",
   "eco.smsapp.title": "From a list of numbers to a sent job",
   "eco.smsapp.intro": "Everything here is a job: one message, plus the ordinary Pakistani mobile numbers it should reach. Your own phone does the sending.",
   "eco.smsapp.q1": "Which way of adding numbers suits me?",

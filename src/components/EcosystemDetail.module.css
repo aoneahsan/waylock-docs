@@ -23,4 +23,6 @@
 .stops section:not(:last-child)::after { content: ''; position: absolute; inset-inline-start: 9.5px; top: calc(.35rem + 22px); bottom: -2.55rem; width: 3px; background: var(--sun); }
 .stops h2 { max-width: 26ch; margin: 0 0 .6rem !important; font-size: clamp(1.35rem, 2.6vw, 1.9rem) !important; line-height: 1.2; letter-spacing: -.03em; }
 .stops p { max-width: var(--waylock-measure); margin: 0; font-size: 1.06rem; line-height: 1.6; }
+.next { display: flex; flex-wrap: wrap; gap: 0 1.6rem; margin: 0 0 1.5rem !important; padding: 1rem 0 0 !important; border-top: 1px solid var(--line); list-style: none; }
+.next a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; text-decoration: underline; text-underline-offset: .2em; }
 @media (min-width: 701px) { .intro { grid-template-columns: 72px minmax(0, 1fr); gap: 1.8rem; } }
