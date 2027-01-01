@@ -573,6 +573,8 @@ When the conversation is short, or when nobody wants to sign up for it. If you e
 
 No. It waits until you are connected again. If the other person needs to know right now, do not rely on it; find another way to tell them.
 
+- More about windowsweep
+- More about ClearHire
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -596,6 +598,8 @@ With a call. The two of you settle the scope, and only then does he quote. His s
 
 That is what the handover is for. You receive the repository with its full history and a README a second developer can start from, and thirty days of bug fixes are part of the work.
 
+- More about Native Update
+- More about LabFlow
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -619,6 +623,8 @@ Only if you make one. Private cloud backup starts switched off, and until you tu
 
 It lets you confirm that the file you downloaded is the one that was released. Every release has one. Compare the two values before you install.
 
+- More about Trizlink
+- More about PregnancyPal
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -642,6 +648,8 @@ No, only the call is. Its guides take the platforms one by one, so finish the fi
 
 Everything after sign-in. Firebase is not required, so you choose the backend yourself, and it is your own code that decides what somebody may see or do once they are signed in.
 
+- More about linux-cleanup
+- More about Eat This
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -665,6 +673,8 @@ Whichever the advert asks for, since the builder exports both PDF and DOCX. If a
 
 No. Your history appears nowhere until you publish a profile or a resume link. Take your time over the dates.
 
+- More about AchatAI
+- More about NetCage
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -688,6 +698,8 @@ It points to a cheap pick. Prices change from shop to shop, so check the price i
 
 No, it looks up food. Some questions belong with a doctor, and the app says so when it meets one. You do not have to wait for it to say so.
 
+- More about Capacitor Auth Manager
+- More about SlackVault
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -711,6 +723,8 @@ Yes, Empora’s guides go through them one at a time. Read the page, then turn t
 
 Licences, and any stores you decide to connect. It does not plan deliveries, and nothing in it reaches Waylock, so the address on an order has to be added to your stops by hand.
 
+- More about HabitForge
+- More about Trizlink
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -734,6 +748,8 @@ You stopped there for a while. The rest still holds, and your next check-in carr
 
 No. A challenge is there if you want company, and you can leave the leaderboard at any time. The same account works in a browser and on Android.
 
+- More about NetCage
+- More about Empora
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -757,6 +773,8 @@ Through a share. It opens one frozen report and nothing else, it expires, and th
 
 The lab issues a corrected version, and the earlier one is not overwritten. If the result is your own and you have a question about it, ask the laboratory or your doctor. LabFlow’s guides are written for the people running the system.
 
+- More about Ahsan Mahmood
+- More about Video Controls Plus
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -780,6 +798,8 @@ In the journal. It lists the stops your child finished, how long each one took a
 
 Make a class and share its code. They pick a name from a list and are in, with no email address. One class of up to 30 students is free to try.
 
+- More about Strata Storage
+- More about Rent Party
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -803,6 +823,8 @@ No. Health, mind and life stages appear only if you want them. What you write th
 
 Yes. LifeWell runs on the web and on Android, and it has an export for what you keep there.
 
+- More about Rent Party
+- More about Native Update
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -826,6 +848,8 @@ Please do not. In the desktop app it comes before every real run anyway. On the 
 
 More space, if the caches were large, and a receipt if you used the desktop app. None of your file paths are sent anywhere, so the receipt is the record to keep if somebody asks what was cleared.
 
+- More about macleanup
+- More about Capacitor Auth Manager
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -849,6 +873,8 @@ By default, yes, in any section that deletes. Read the question before you answe
 
 Sometimes. Certain sections move files to the Trash, and you can still fetch them from there. Others delete permanently. Know which kind you are running, and have a backup of anything you could not replace.
 
+- More about Tilawah
+- More about linux-cleanup
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -872,6 +898,8 @@ Either the hosted service or a server you run. Your own server has to implement 
 
 Sign it, send it to a small percentage of people and watch what happens before you widen the release. If something is wrong, roll it back. Native Update’s guides cover the signing and the rollback.
 
+- More about LifeWell
+- More about Ahsan Mahmood
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -895,6 +923,8 @@ When several apps should follow one timetable. Group them, pick the days and hou
 
 Neither. It reads an address and a port, and never the contents. One thing to remember while you are in these guides: Waylock needs a connection for its map, so do not give it a rule on a working day.
 
+- More about ClearHire
+- More about HabitForge
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -918,6 +948,8 @@ Yes. Write your questions down as you think of them and open the list when you a
 
 No. It can suggest, but advice comes from your doctor. If anything worries you, contact your midwife or doctor straight away, whatever the app shows.
 
+- More about CallVault
+- More about Tilawah
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -941,6 +973,8 @@ The sums. It collects the rent, runs each auction and keeps track of buildings a
 
 In Rent Party’s own guides, linked above. A browser game needs no account, so you can read a page, try a few turns and go back for the rest.
 
+- More about LearnQuest
+- More about LifeWell
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -964,6 +998,8 @@ Yes. It syncs every 15 minutes while the browser is open. Close it and the copyi
 
 Nothing. Every permission it requests is read-only, so it has no way to write a message, edit one or delete one. To take a copy out, export a single channel or the whole archive.
 
+- More about Eat This
+- More about SMS App
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -987,6 +1023,8 @@ The phone works down the list and leaves a gap between messages, so a long job t
 
 The wording, then the names. Keep to people who expect to hear from you, and take off anyone who has asked you to stop.
 
+- More about SlackVault
+- More about Strata Storage
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1010,6 +1048,8 @@ Use secure values. iOS holds them in the Keychain. Android encrypts them with AE
 
 In its own guides, which take them in turn. Installing the package brings in nothing else, because it has no dependencies.
 
+- More about SMS App
+- More about LearnQuest
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1033,6 +1073,8 @@ Yes. Cover the words of a Surah, recite, then tap an ayah to check it. When you 
 
 You manage the profile of a younger learner yourself. Each child’s week appears on one page, so you do not have to open them in turn.
 
+- More about PregnancyPal
+- More about macleanup
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1056,6 +1098,8 @@ As a guide, yes. Trizlink counts on a best-effort basis, so use the figure to co
 
 Not at present. You can draft a post there, but publishing is not switched on. A bio page with your links on it does work, and so does the QR code that comes with each link you make.
 
+- More about Empora
+- More about CallVault
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1079,6 +1123,8 @@ Yes. There are more than 40 shortcuts, and the extension’s guides list every o
 
 Take a screenshot, or write a note, which is saved with its time in the video. If the picture itself is the problem, there are filters and colour correction. It is a browser extension, though, so a video playing inside a phone app is out of its reach.
 
+- More about LabFlow
+- More about ZTools
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1102,6 +1148,8 @@ Yes: documents, credentials and browser profiles. windowsweep refuses those outr
 
 You pick it, row by row. The tool can show you an old video you forgot about, but it will not tick the box for you.
 
+- More about ZTools
+- More about AchatAI
 By the Waylock team · Last updated: 1 January 2027
 
 ---
@@ -1125,6 +1173,8 @@ Yes. Besides the website there is an Android app on Google Play, and an extensio
 
 Leave that to Waylock; the delivery guides here show you how. ZTools is for the text, image and developer jobs around it.
 
+- More about Video Controls Plus
+- More about windowsweep
 By the Waylock team · Last updated: 1 January 2027
 
 ---
