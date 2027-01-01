@@ -35,9 +35,9 @@
     "source": "7b9c60e629f1e117"
   },
   "/ecosystem/": {
-    "updated": "2026-12-27",
-    "words": "13478589c03793cf",
-    "source": "744c69bdb8dbf459"
+    "updated": "2027-01-01",
+    "words": "7a8d85ec40c2055c",
+    "source": "a22004a8d8de0dd1"
   },
   "/about-developer/": {
     "updated": "2026-12-26",
@@ -215,123 +215,128 @@
     "source": "fc08a1450b084091"
   },
   "/ecosystem/achat/": {
-    "updated": "2026-12-27",
-    "words": "c30b492c9bacbe06",
-    "source": "c521fef6bf025879"
+    "updated": "2027-01-01",
+    "words": "b4d65025a36a3ef6",
+    "source": "8b7861fcb6439d54"
   },
   "/ecosystem/aoneahsan-portfolio/": {
-    "updated": "2026-12-27",
-    "words": "169ad757105b64ff",
-    "source": "f56e0a6d38afdea0"
+    "updated": "2027-01-01",
+    "words": "654ce54dbdfff9c5",
+    "source": "f5c40467236a2c83"
   },
   "/ecosystem/callvault/": {
-    "updated": "2026-12-27",
-    "words": "42f0b41b37a6d935",
-    "source": "1867a85a03c9ace0"
+    "updated": "2027-01-01",
+    "words": "e8b2be601bea51ba",
+    "source": "2eea1e2baf87b617"
   },
   "/ecosystem/capacitor-auth-manager/": {
-    "updated": "2026-12-27",
-    "words": "3ce09035937b51ef",
-    "source": "718bf96896f20bbb"
+    "updated": "2027-01-01",
+    "words": "6bdb88a21c0766c5",
+    "source": "f7111f522f0d0180"
   },
   "/ecosystem/clearhire/": {
-    "updated": "2026-12-27",
-    "words": "f3abac535f981c14",
-    "source": "1efb4cefc26cf39a"
+    "updated": "2027-01-01",
+    "words": "fb1a63414efcd394",
+    "source": "2237cd35f599996c"
   },
   "/ecosystem/eatthis/": {
-    "updated": "2026-12-27",
-    "words": "cd8cad4dd787a669",
-    "source": "9c87121aed65b9c0"
+    "updated": "2027-01-01",
+    "words": "4e7e7af6701ffaa3",
+    "source": "b043c3b637b9fa4c"
   },
   "/ecosystem/empora/": {
-    "updated": "2026-12-27",
-    "words": "f32cc635731e0b57",
-    "source": "578090045ecd6ac4"
+    "updated": "2027-01-01",
+    "words": "caa33af8a4540a70",
+    "source": "83dfed04dbab644e"
   },
   "/ecosystem/habitforge/": {
-    "updated": "2026-12-27",
-    "words": "c8766b80ae1517d6",
-    "source": "482d1f05294266ff"
+    "updated": "2027-01-01",
+    "words": "3597177384c23442",
+    "source": "e5e5ac2b2d392785"
   },
   "/ecosystem/labflow/": {
-    "updated": "2026-12-27",
-    "words": "e601e866fc8f7e85",
-    "source": "9c1ef1099874150c"
+    "updated": "2027-01-01",
+    "words": "a8d4f75ff88c0eac",
+    "source": "8ffdf3d328bd6e4c"
+  },
+  "/ecosystem/learnquest/": {
+    "updated": "2027-01-01",
+    "words": "af3e63d45226c127",
+    "source": "5d8bb01dd93aeae9"
   },
   "/ecosystem/lifewell/": {
-    "updated": "2026-12-27",
-    "words": "09d5eac1a1d5c6b1",
-    "source": "5e88631ea90789c3"
+    "updated": "2027-01-01",
+    "words": "bcd3a1eed1ea02a2",
+    "source": "b9abe82353d74a95"
   },
   "/ecosystem/linux-cleanup/": {
-    "updated": "2026-12-27",
-    "words": "c7d394af9a7763b8",
-    "source": "0617be4691ba2b23"
+    "updated": "2027-01-01",
+    "words": "99d6346bfd06a62e",
+    "source": "e1c538d182346d17"
   },
   "/ecosystem/macleanup/": {
-    "updated": "2026-12-27",
-    "words": "d17ab7cc0ddbf6e0",
-    "source": "4034764f39e1e5b4"
+    "updated": "2027-01-01",
+    "words": "831b66a27bc2ccbe",
+    "source": "f2a6678d80f30683"
   },
   "/ecosystem/native-update/": {
-    "updated": "2026-12-27",
-    "words": "5c57a03fb15d3f58",
-    "source": "45eb4f99ed3d15c6"
+    "updated": "2027-01-01",
+    "words": "fd7246a50b13208b",
+    "source": "de3cf701e205a706"
   },
   "/ecosystem/netcage/": {
-    "updated": "2026-12-27",
-    "words": "c8945bb93a13cd85",
-    "source": "124f16246d87d6a2"
+    "updated": "2027-01-01",
+    "words": "b8391891681dfdda",
+    "source": "b2687b0fdad81170"
   },
   "/ecosystem/pregnancypal/": {
-    "updated": "2026-12-27",
-    "words": "9649d1319fc26cd6",
-    "source": "f2efb3624862d7cf"
+    "updated": "2027-01-01",
+    "words": "e96cabfee7fc6b75",
+    "source": "dab8f2fa140818f3"
   },
   "/ecosystem/rentparty/": {
-    "updated": "2026-12-27",
-    "words": "bce0da50340118a0",
-    "source": "bad601c4664ccb5a"
+    "updated": "2027-01-01",
+    "words": "e51be1ed163fc1e6",
+    "source": "8743d46ff683ab47"
   },
   "/ecosystem/slackvault/": {
-    "updated": "2026-12-27",
-    "words": "9f29ff0b6beb4dae",
-    "source": "8451f1ded8b52768"
+    "updated": "2027-01-01",
+    "words": "738c5621c24cdffa",
+    "source": "5e9f3c86914baac0"
   },
   "/ecosystem/smsapp/": {
-    "updated": "2026-12-27",
-    "words": "f2b0e5eac4ccedf1",
-    "source": "96dcc06bdc1ab465"
+    "updated": "2027-01-01",
+    "words": "f26ce0089f700c11",
+    "source": "2a4dfc3104311670"
   },
   "/ecosystem/strata-storage/": {
-    "updated": "2026-12-27",
-    "words": "ae721e86422a0974",
-    "source": "9b1cf2436f6bfefb"
+    "updated": "2027-01-01",
+    "words": "39a54276f32ecbf7",
+    "source": "e8d26027212bda6b"
   },
   "/ecosystem/tilawah/": {
-    "updated": "2026-12-27",
-    "words": "856072fb98496773",
-    "source": "39531146d776b459"
+    "updated": "2027-01-01",
+    "words": "e52d1faef53de688",
+    "source": "77811c6c4085eaf7"
   },
   "/ecosystem/trizlink/": {
-    "updated": "2026-12-27",
-    "words": "052f14df1f856b7d",
-    "source": "b18c74dfd23eb710"
+    "updated": "2027-01-01",
+    "words": "36fd3d298bbaf551",
+    "source": "ac29ca85b03ca10b"
   },
   "/ecosystem/video-controls-plus/": {
-    "updated": "2026-12-27",
-    "words": "8fc775b6a193e38c",
-    "source": "dea98cf9457954fc"
+    "updated": "2027-01-01",
+    "words": "01feb5afba558d3b",
+    "source": "fc1e2c72696ef923"
   },
   "/ecosystem/windowsweep/": {
-    "updated": "2026-12-27",
-    "words": "c62d57fc62000ea1",
-    "source": "dc44c6896c63fd1e"
+    "updated": "2027-01-01",
+    "words": "41be61ff1dab019d",
+    "source": "65f76dee75dfbc30"
   },
   "/ecosystem/ztools/": {
-    "updated": "2026-12-27",
-    "words": "dff1f75331bcd1b0",
-    "source": "d8a864582e2bb3dd"
+    "updated": "2027-01-01",
+    "words": "cdaeede18a25668d",
+    "source": "d00a41941bb096e6"
   }
 }

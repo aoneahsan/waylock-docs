@@ -34,5 +34,6 @@
   "ecosystem.visit": "Открыть {name}",
   "ecosystem.about": "Подробнее: {name}",
   "ecosystem.item.trail": "Вы здесь",
-  "ecosystem.item.runs": "Где работает: {where}."
+  "ecosystem.item.runs": "Где работает: {where}.",
+  "ecosystem.product.learnquest": "В LearnQuest дети проходят короткие квесты, а журнал потом рассказывает родителям, чем ребёнок занимался."
 }

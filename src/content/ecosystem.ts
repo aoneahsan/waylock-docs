@@ -34,6 +34,7 @@ const lines: Record<string, string> = {
   'strata-storage': words['ecosystem.product.strata-storage'],
   tilawah: words['ecosystem.product.tilawah'],
   windowsweep: words['ecosystem.product.windowsweep'],
+  learnquest: words['ecosystem.product.learnquest'],
 };
 
 export const ecosystemProducts: EcosystemProduct[] = (roster.products as EcosystemProduct[]).filter(product => product.id !== 'waylock');

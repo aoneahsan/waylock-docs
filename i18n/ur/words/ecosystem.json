@@ -34,5 +34,6 @@
   "ecosystem.visit": "{name} پر جائیں",
   "ecosystem.about": "{name} کے بارے میں مزید",
   "ecosystem.item.trail": "آپ یہاں ہیں",
-  "ecosystem.item.runs": "کہاں چلتی ہے: {where}۔"
+  "ecosystem.item.runs": "کہاں چلتی ہے: {where}۔",
+  "ecosystem.product.learnquest": "LearnQuest میں بچے چھوٹی چھوٹی مہمات پر نکلتے ہیں، اور والدین ڈائری میں پڑھتے ہیں کہ کس چیز کی مشق ہوئی۔"
 }

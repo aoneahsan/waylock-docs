@@ -34,5 +34,6 @@
   "ecosystem.visit": "访问 {name}",
   "ecosystem.about": "进一步了解 {name}",
   "ecosystem.item.trail": "当前位置",
-  "ecosystem.item.runs": "在哪里运行：{where}。"
+  "ecosystem.item.runs": "在哪里运行：{where}。",
+  "ecosystem.product.learnquest": "在 LearnQuest，孩子跟着一个个小任务学习，家长在学习日志里看他们练了什么。"
 }

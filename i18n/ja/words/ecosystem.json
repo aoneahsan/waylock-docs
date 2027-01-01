@@ -34,5 +34,6 @@
   "ecosystem.visit": "{name} のサイトへ",
   "ecosystem.about": "{name} をくわしく",
   "ecosystem.item.trail": "現在地",
-  "ecosystem.item.runs": "使える環境: {where}。"
+  "ecosystem.item.runs": "使える環境: {where}。",
+  "ecosystem.product.learnquest": "子どもは LearnQuest で短いクエストに挑戦し、保護者は何を練習したかをジャーナルで読めます。"
 }

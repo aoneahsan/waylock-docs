@@ -34,5 +34,6 @@
   "ecosystem.visit": "Aller sur {name}",
   "ecosystem.about": "En savoir plus sur {name}",
   "ecosystem.item.trail": "Vous êtes ici",
-  "ecosystem.item.runs": "Où il tourne : {where}."
+  "ecosystem.item.runs": "Où il tourne : {where}.",
+  "ecosystem.product.learnquest": "Dans LearnQuest, les enfants suivent de courtes quêtes, et leurs parents lisent dans un journal ce qu’ils ont travaillé."
 }

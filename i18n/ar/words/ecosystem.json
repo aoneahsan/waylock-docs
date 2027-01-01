@@ -34,5 +34,6 @@
   "ecosystem.visit": "زيارة {name}",
   "ecosystem.about": "المزيد عن {name}",
   "ecosystem.item.trail": "أنت هنا",
-  "ecosystem.item.runs": "أين يعمل: {where}."
+  "ecosystem.item.runs": "أين يعمل: {where}.",
+  "ecosystem.product.learnquest": "يخوض الأطفال مهمات قصيرة في LearnQuest، ويقرأ أهلهم في اليوميات ما تدرّب عليه كل طفل."
 }
