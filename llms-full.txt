@@ -400,7 +400,7 @@ You're reading them
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/
 
-More apps by Ahsan Mahmood Waylock is one of 25 products Ahsan Mahmood builds and runs under Zaions. Each card links to the product's own site and, where it has one, to its guides.
+More apps by Ahsan Mahmood Waylock is one of 26 products Ahsan Mahmood builds and runs under Zaions. Each card links to the product's own site and, where it has one, to its guides.
 -
 
 ## Rent Party (opens in a new tab)
@@ -502,7 +502,7 @@ More about PregnancyPal PregnancyPal guides (opens in a new tab)
 ## Tilawah (opens in a new tab)
 
 Tajweed and Tafseer lessons with progress, and live recitation sessions booked in your timezone.
-More about Tilawah
+More about Tilawah Tilawah guides (opens in a new tab)
 -
 
 ## macleanup (opens in a new tab)
@@ -545,558 +545,587 @@ More about SMS App SMS App guides (opens in a new tab)
 
 One storage API across browser and native storage; its guides compare each adapter.
 More about Strata Storage Strata Storage guides (opens in a new tab)
+-
+
+## LearnQuest (opens in a new tab)
+
+Children follow short quests in LearnQuest, and their parents read in a journal what they practised.
+More about LearnQuest LearnQuest guides (opens in a new tab)
 
 ---
 
-# Two cars, one chat.
+# How people reach you on AchatAI
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/achat/
 
-AchatAI Two families, two cars, one holiday house. Somebody has to say which services you are stopping at, and half the passengers have never swapped numbers. AchatAI does not ask them to. Visit AchatAI (opens in a new tab) AchatAI guides (opens in a new tab)
+AchatAI Your phone number has no part in this one. You choose what to give people so that they can reach you, and personal chats, groups and communities all sit in the same app. Visit AchatAI (opens in a new tab) AchatAI guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## Does everyone need an account?
+## What do I hand over so someone can find me?
 
-An anonymous room opens without one. For a chat that carries on after the holiday, people can find you by username, invite link or QR code.
+Any one of three things: your username, an invite link, or a QR code they can scan from your screen.
 
-## What about the stretch with no signal?
+## When is an anonymous room the better choice?
 
-Messages wait while you are offline. If the car in front clears the hills first, yours catches up.
+When the conversation is short, or when nobody wants to sign up for it. If you expect to talk to the same people next month, a group will serve you better.
 
-## Who should be typing?
+## I wrote a message with no signal. Is it lost?
 
-A passenger. The driver has a route to follow, and the chat will keep until the next stop.
+No. It waits until you are connected again. If the other person needs to know right now, do not rely on it; find another way to tell them.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# When your round needs a tool of its own.
+# Hiring the developer who makes Waylock
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 
-Ahsan Mahmood Waylock plans stops. It will not take your bookings or send your invoices. If the part you are missing does not exist yet, the person who builds Waylock also builds software for clients. Visit aoneahsan.com (opens in a new tab) aoneahsan.com guides (opens in a new tab)
+Ahsan Mahmood These guides explain one app. Ahsan Mahmood, who made it, is a full-stack developer in Lahore, Pakistan, and aoneahsan.com is where you will find his other work and the services he offers. Visit aoneahsan.com (opens in a new tab) aoneahsan.com guides (opens in a new tab)
 Where it runs: On the web.
 
-## Who is Ahsan Mahmood?
+## Is this where I get help with Waylock?
 
-He builds web, Android and browser software from Lahore, for clients in other countries as well as his own. That is more than eight years of shipped work now, and Waylock is one of the products he runs himself.
+No. For a question about the app, stay in these guides or write to Waylock support. His own site is the place to discuss something new.
 
-## What could he build for a small delivery firm?
+## How does a project begin?
 
-An office web app, an Android app for the drivers, or a browser extension for whoever retypes orders all morning. You talk it through on a call, and the quote comes after that.
+With a call. The two of you settle the scope, and only then does he quote. His services page lists nine kinds of engineering work, so read it first and bring the one that sounds closest to what you need.
 
-## What do you keep when it is finished?
+## Could another developer take over later?
 
-The code, with every commit he made and a README written for the next developer. If a bug turns up in the first thirty days, he fixes it.
+That is what the handover is for. You receive the repository with its full history and a README a second developer can start from, and thirty days of bug fixes are part of the work.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The gate code they told you on the phone.
+# Test CallVault on your own phone first
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/callvault/
 
-CallVault A customer rings with the gate code, the neighbour’s name and which door to use. You have no pen. CallVault keeps a recording of your calls on Android, so the code is still there once you have parked. Visit CallVault (opens in a new tab) CallVault guides (opens in a new tab)
+CallVault Android phones differ in the call audio they let an app use. CallVault works with whatever yours makes available, so the first thing to find out is how a recording sounds on your own handset. Visit CallVault (opens in a new tab) CallVault guides (opens in a new tab)
 Where it runs: Android.
 
-## How do I find the right call later?
+## How do I run a test?
 
-Search the recordings, or add a note while you still remember whose gate it was. You can export one too.
+Ring someone who knows what you are doing, talk for a minute and play it back, listening for both voices. Before you record anybody else, find out which rules on recording apply where you are.
 
-## Where does the recording go?
+## Is there a copy anywhere else?
 
-It stays on the phone. There is a private cloud backup, and it does nothing until you switch it on.
+Only if you make one. Private cloud backup starts switched off, and until you turn it on or export a recording, the phone holds the only copy.
 
-## Does every phone allow it?
+## What is the checksum file for?
 
-No. It depends on the audio source the phone makes available, so try a call that does not matter first. The rules on recording calls differ from place to place. Check the ones where you work.
+It lets you confirm that the file you downloaded is the one that was released. Every release has one. Compare the two values before you install.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# One sign-in for the cab and the office.
+# Google sign-in for a Capacitor app
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
 
-Capacitor Auth Manager Build an app for a delivery team and it soon runs in two places: the driver’s phone and a browser in the office. Capacitor Auth Manager gives both the same Google sign-in call. Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager guides (opens in a new tab)
+Capacitor Auth Manager You are writing a Capacitor app and people will sign in with Google. This package gives you one call to write, and the same call works on the web, on Android and on iOS. Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager guides (opens in a new tab)
 Where it runs: Capacitor apps, from npm.
 
-## Which platforms does the call cover?
+## Is it right for my app?
 
-Web, Android and iOS. You write it once in your Capacitor app.
+Make two checks. The app has to be built with Capacitor, and Google has to be enough, because no other provider is enabled in version 4.x.
 
-## Do we have to take on Firebase?
+## Is setup the same on every platform?
 
-No. The package does not depend on it, so the backend is still your choice.
+No, only the call is. Its guides take the platforms one by one, so finish the first and test it before you open the next.
 
-## Can drivers sign in without Google?
+## What does it leave to me?
 
-Not through this package today. Google is the only provider switched on in version 4.x, so a team without Google accounts needs something else.
+Everything after sign-in. Firebase is not required, so you choose the backend yourself, and it is your own code that decides what somebody may see or do once they are signed in.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Years of driving, confirmed by the firms.
+# Putting your work history in order
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/clearhire/
 
-ClearHire Driving jobs pile up: a season here, two years there, an agency in between. On paper they all look alike. With ClearHire, a firm you drove for can say that yours happened. Visit ClearHire (opens in a new tab) ClearHire guides (opens in a new tab)
+ClearHire Start with the plain facts: each employer, each job title, each pair of dates. ClearHire keeps them in a structured profile, and both the resume and the confirmations depend on them being right. Visit ClearHire (opens in a new tab) ClearHire guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## What does the old firm confirm?
+## How does a job get confirmed?
 
-That you worked there, what your job was called and when. Their reply sits next to that job on your record.
+The company you name answers for it. Its reply covers three things, which are the employer, the title and the dates, and it is shown beside that entry. How well you did the job is not part of it.
 
-## I have not written a CV in years. Where do I start?
+## Which file should I send?
 
-With the resume builder. What comes out is a proper PDF or DOCX file. The career tools around it cost nothing, the salary calculator included.
+Whichever the advert asks for, since the builder exports both PDF and DOCX. If applications go through screening software first, try the ATS check among the career tools.
 
-## Can my current boss see that I am looking?
+## Is a half-finished profile on show?
 
-Nothing is public until you publish it. The tracker for your applications is private as well.
+No. Your history appears nowhere until you publish a profile or a resume link. Take your time over the dates.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# What to eat when the shift runs late.
+# Three ways into Eat This
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/eatthis/
 
-Eat This It is four in the afternoon, there are six drops left and the only choice is a petrol station shelf. Eat This looks up food by the time of day, by how you feel or by nutrient. Visit Eat This (opens in a new tab) Eat This guides (opens in a new tab)
+Eat This Every search starts from a question. Pick a nutrient if you know what you are after, a feeling if you do not, or the hour if you simply need a meal. Visit Eat This (opens in a new tab) Eat This guides (opens in a new tab)
 Where it runs: Android.
 
-## How do I choose between two things on the shelf?
+## What does the amount beside a food mean?
 
-It shows how much of a nutrient one serving gives, so you can compare the two on the thing you care about.
+It is how much of that nutrient you get from one serving. Two servings can be very different sizes, so look at how each is measured before you compare them; the app’s guides explain it.
 
-## Does it have to cost more?
+## Does it take cost into account?
 
-No. Eat This points out a cheap pick.
+It points to a cheap pick. Prices change from shop to shop, so check the price in front of you as well.
 
-## What if I feel like this every afternoon?
+## Can it tell me why I feel unwell?
 
-It says when a question belongs with a doctor, and that may be one. If you are drowsy at the wheel, food is not the answer. Stop and rest.
+No, it looks up food. Some questions belong with a doctor, and the app says so when it meets one. You do not have to wait for it to say so.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The shop behind the parcels.
+# Choosing modules in Empora
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/empora/
 
-Empora If you run a WooCommerce shop and drive the orders round yourself, you have no evenings to spend on plugins. Empora puts the shop features into a single WordPress plugin. Visit Empora (opens in a new tab) Empora guides (opens in a new tab)
+Empora Think of it as one plugin with many parts. Install it on a WordPress site that runs WooCommerce, then decide which parts your shop will have. Visit Empora (opens in a new tab) Empora guides (opens in a new tab)
 Where it runs: WordPress, with WooCommerce.
 
-## Do I have to run all of it?
+## Which modules are a sensible start?
 
-No. Switch on the modules your shop uses and leave the others off.
+The ones that help a customer choose: filters first, then product comparison and wishlists. None of the three needs a licence, so you can try them on your own shop before you look at the others.
 
-## What works without a licence?
+## Is each module explained somewhere?
 
-The free modules do, for as long as you like. Product filters, wishlists and comparison are all free.
+Yes, Empora’s guides go through them one at a time. Read the page, then turn the module on.
 
-## Does it pass orders to Waylock?
+## What is the web dashboard for?
 
-No, the two are not connected. Empora looks after the shop, and you manage licences and connected stores from its web dashboard. You add the addresses to Waylock and plan the round there.
+Licences, and any stores you decide to connect. It does not plan deliveries, and nothing in it reaches Waylock, so the address on an order has to be added to your stops by hand.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The walk round the van, every morning.
+# Reading the rope in HabitForge
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/habitforge/
 
-HabitForge Tyres, lights, mirrors, load. The walk round the van takes a few minutes, and it is the first thing to go when you are late. HabitForge gives it a rope you can see. Visit HabitForge (opens in a new tab) HabitForge guides (opens in a new tab)
+HabitForge There is one picture to learn. Your habit is a rope, every check-in adds to its thickness, and a glance tells you how the last few weeks have gone. Visit HabitForge (opens in a new tab) HabitForge guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## Why a rope?
+## What makes a good first habit?
 
-Each day you tick off makes it thicker. Look back after a month and the good weeks show, and so does the week you were in a hurry.
+Something you can finish and check in on the same day. “Check the tyres” works. “Look after the van” does not, because you would never know when it was done and the rope would have nothing definite to show.
 
-## What if I miss a day?
+## Part of my rope looks frayed. What does that mean?
 
-That part of the rope frays, and what you built before it stays. You do not start again from zero.
+You stopped there for a while. The rest still holds, and your next check-in carries on from it. Nothing is reset.
 
-## Can the other drivers join in?
+## Do I have to compete with anyone?
 
-Yes. Set a challenge with friends, and drop off the leaderboard whenever you like. A rope is a nudge, though. Keep the vehicle record your job asks for as well.
+No. A challenge is there if you want company, and you can leave the leaderboard at any time. The same account works in a browser and on Android.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The lab at the end of a collection round.
+# One result, from draft to released
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/labflow/
 
-LabFlow A sample round calls at the clinics and finishes at a laboratory. We help with the driving. LabFlow is for the people who open the box. Visit LabFlow (opens in a new tab) LabFlow guides (opens in a new tab)
+LabFlow LabFlow is for laboratory staff. It covers patients, orders, samples and results, with billing, inventory and quality control alongside, and the quickest way to understand it is to follow a single result through. Visit LabFlow (opens in a new tab) LabFlow guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## How does the lab know what each tube is for?
+## Can one person release a result alone?
 
-Patients, orders, samples and results sit in one system, so a sample belongs to an order from the start. LabFlow follows it from there to the released result.
+No. It starts as a draft, and somebody else has to approve it. A critical result needs one thing more, which is an escalation on record, and LabFlow will not release it without that.
 
-## What happens when a result cannot wait?
+## How does a report reach someone outside the lab?
 
-The release is held until someone records an escalation. The lab can see afterwards that it was raised.
+Through a share. It opens one frozen report and nothing else, it expires, and the lab can revoke it sooner.
 
-## Who has the final say on a result?
+## What if a mistake turns up after release?
 
-A second person approves it before it is released. If it has to be corrected later, the correction becomes a new version while the earlier one stays released.
+The lab issues a corrected version, and the earlier one is not overwritten. If the result is your own and you have a question about it, ask the laboratory or your doctor. LabFlow’s guides are written for the people running the system.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Read their page before you ring the bell.
+# Setting up LearnQuest, at home or for a class
+
+Source: https://waylock-docs.aoneahsan.com/ecosystem/learnquest/
+
+LearnQuest An adult sets it up, a child plays. Decide first which of the two you are here for: your own children at home, or a class that joins with a code. Visit LearnQuest (opens in a new tab) LearnQuest guides (opens in a new tab)
+Where it runs: Web.
+
+## What should I set before my child starts?
+
+Three things: which subjects are open, how many minutes a day, and the hours when it stays closed. When the time is up it saves the place, so a quest can go on tomorrow.
+
+## Where do I see how it went?
+
+In the journal. It lists the stops your child finished, how long each one took and the questions that were hard.
+
+## How do my students join?
+
+Make a class and share its code. They pick a name from a list and are in, with no email address. One class of up to 30 students is free to try.
+
+By the Waylock team · Last updated: 1 January 2027
+
+---
+
+# Keeping a page about someone
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/lifewell/
 
-LifeWell A weekend of visits is a route with a person at every stop. LifeWell gives each of them a page, and last month’s conversation is on it before you get out of the car. Visit LifeWell (opens in a new tab) LifeWell guides (opens in a new tab)
+LifeWell LifeWell is organised by person. Open somebody’s page and you find what they have said, what they like, and the photos and notes that belong with them, each filed under its day. Visit LifeWell (opens in a new tab) LifeWell guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## What goes on a person’s page?
+## Where should I begin?
 
-What they told you and what they like: an aunt’s new job, the cake your nephew will actually eat. Write it after one visit and read it before the next.
+With one person you see often. Make their page and add a single thing they mentioned last time; the family tree can wait until you have a few names to put in it.
 
-## Where do the photos from the day go?
+## Do I have to use the health sections?
 
-With the people and the day they belong to. Your notes from the same visit stay beside them.
+No. Health, mind and life stages appear only if you want them. What you write there is your own note, and a question about your health still belongs with a doctor.
 
-## Can it show how everyone is related?
+## Can I get everything out again?
 
-Yes. The family tree grows across generations, which helps when someone has married in and is about to meet nine cousins. Use it in a browser or on Android, and export what you have written whenever you want.
+Yes. LifeWell runs on the web and on Android, and it has an export for what you keep there.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Clean the depot laptop and leave the receipt.
+# Scan, dry run, real run
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/linux-cleanup/
 
-linux-cleanup The depot laptop runs Linux, it is short of space and three shifts use it. The hard part is clearing it without upsetting the other two. linux-cleanup starts by listing the caches it could clear. Visit linux-cleanup (opens in a new tab) linux-cleanup guides (opens in a new tab)
+linux-cleanup Keep to that order. The first two steps only look, and by the time you reach the third you have seen every cache path linux-cleanup can remove. Visit linux-cleanup (opens in a new tab) linux-cleanup guides (opens in a new tab)
 Where it runs: Linux, as a desktop app or from npx.
 
-## Can I ask the others before anything goes?
+## AppImage, .deb or npx?
 
-Yes. The scan and the dry run both leave every file alone, so there is time to read the paths out to whoever set the machine up.
+For a window with buttons, take the desktop app as an AppImage or a .deb. Both are for x86_64 computers. For a terminal, npx runs the MIT-licensed command line.
 
-## How will the next shift know what I did?
+## Can I skip the dry run?
 
-The desktop app writes a receipt once the real run is over. Leave it where the run sheets go.
+Please do not. In the desktop app it comes before every real run anyway. On the command line, give it the same minute: you are reading a list of what is about to go.
 
-## Does it send anything out of the building?
+## What do I have at the end?
 
-No. File paths stay on the laptop. There is a desktop app for x86_64, as an AppImage or a .deb, and an npx command if you would rather type.
+More space, if the caches were large, and a receipt if you used the desktop app. None of your file paths are sent anywhere, so the receipt is the record to keep if somebody asks what was cleared.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The Mac is full and the holiday is on a card.
+# Working through macleanup by number
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/macleanup/
 
-macleanup Nine days on the road, a card full of photos and no room to import them. macleanup works through a Mac by number, 28 sections in all, and you can ask what a section takes before you let it start. Visit macleanup (opens in a new tab) macleanup guides (opens in a new tab)
+macleanup Treat it as a list of 28 jobs for your Mac. Every job has a number, and you can find out what it removes before you run it from the command line. Visit macleanup (opens in a new tab) macleanup guides (opens in a new tab)
 Where it runs: Mac, from the command line.
 
-## Could it take my photos with it?
+## What should I do before the first real run?
 
-Read the section first. Depending on the number, files land in the Trash or are gone for good, and the second kind asks you first by default. If a section lists anything you want, leave that number out.
+Choose one section and read what it covers. Then do a dry run, which deletes no files, and compare its list with what you expected. Only after that should you run the number for real.
 
-## Can I see the result without doing it?
+## Will it stop and ask me?
 
-Yes. Ask for a dry run and you get the list, with every file still in place.
+By default, yes, in any section that deletes. Read the question before you answer it.
 
-## Is there a limit on what it clears?
+## Can I get a file back afterwards?
 
-None. It is a command-line tool under the MIT licence. Keep the card as it is until the photos are on the Mac and you have looked at them.
+Sometimes. Certain sections move files to the Trash, and you can still fetch them from there. Others delete permanently. Know which kind you are running, and have a backup of anything you could not replace.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Fix the drivers’ app while the vans are out.
+# What an over-the-air update can replace
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/native-update/
 
-Native Update Some firms build their own app for their drivers. When it breaks at ten in the morning, the phones that need the fix are already on the road. Native Update puts a signed fix on the copies people already have. Visit Native Update (opens in a new tab) Native Update guides (opens in a new tab)
+Native Update This one is for people who build apps. Native Update delivers a signed update to installed copies, and how much of the app it can replace depends on what you wrote it in. Visit Native Update (opens in a new tab) Native Update guides (opens in a new tab)
 Where it runs: npm and pub.dev, with a hosted service.
 
-## Do all the phones change together?
+## What changes on each framework?
 
-They can, but they do not have to. Release the fix to a percentage of people first, and a few drivers will meet it before the whole team does.
+In a Capacitor app, the app bundle, with no wait for a store. In React Native, the JavaScript bundle. The Flutter SDK is narrower: images and config, on Android only. Native Android apps are covered too, and that part of its guides is worth reading before you plan a release around it.
 
-## What if the fix makes things worse?
+## Where do the updates come from?
 
-Roll it back, then look for the fault without the whole round waiting on you.
+Either the hosted service or a server you run. Your own server has to implement the HTTP contract in the documentation.
 
-## Which apps can use it?
+## I have an update ready. What order should I work in?
 
-Anything built with Capacitor, React Native, Flutter or native Android. The updates can be served by us, or by a server of your own that follows the documented HTTP contract. The Free plan leaves no feature out.
+Sign it, send it to a small percentage of people and watch what happens before you widen the release. If something is wrong, roll it back. Native Update’s guides cover the signing and the rollback.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The map stays online. The game can wait.
+# Setting a rule in NetCage
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/netcage/
 
-NetCage On a round the phone is for stops. NetCage can refuse one Android app the internet while everything else, the map included, stays connected. Visit NetCage (opens in a new tab) NetCage guides (opens in a new tab)
+NetCage A rule has two parts: an app, and the connection that app may not use. Any app without a rule carries on as before. Visit NetCage (opens in a new tab) NetCage guides (opens in a new tab)
 Where it runs: Android.
 
-## Can it follow my working hours?
+## Should I block Wi-Fi, mobile data or both?
 
-A profile applies its rules on the days and times you set. Give the round a profile of its own, and the game comes back online when you finish.
+Block mobile data alone if you are watching your allowance and the app can wait until you are home. Block both if you want it offline wherever you are.
 
-## Can an app have Wi-Fi at the depot but no mobile data?
+## When is a profile worth making?
 
-Yes. You can refuse one kind of connection and leave the other alone, or refuse the two together.
+When several apps should follow one timetable. Group them, pick the days and hours, and NetCage applies the rules at those times without you having to remember.
 
-## What does NetCage see?
+## Will it hide adverts or check what an app sends?
 
-Where an app is trying to connect: the address and the port. It does not look inside the traffic, and it does not block adverts. Leave your maps off the list, or they will go quiet too.
+Neither. It reads an address and a port, and never the contents. One thing to remember while you are in these guides: Waylock needs a connection for its map, so do not give it a rule on a working day.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Ten quiet minutes in the clinic car park.
+# What PregnancyPal keeps for you
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/pregnancypal/
 
-PregnancyPal The road was clear and the appointment is not for ten minutes. PregnancyPal has a place for the questions you want to ask your doctor, and this is often when they come to you. Visit PregnancyPal (opens in a new tab) PregnancyPal guides (opens in a new tab)
+PregnancyPal PregnancyPal is a record you fill in yourself, on the web or on Android. It can cover the time before a pregnancy, the weeks of it and the time after, and you decide how much goes in. Your partner sees only what you choose to share. Visit PregnancyPal (opens in a new tab) PregnancyPal guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## What else can I have ready?
+## What can I log?
 
-Your visits, medication and kicks are kept together in one record. The Plus and Family plans add a one-page report for the doctor.
+Blood pressure, symptoms, kicks, medication, visits and feeds. Use the parts that help you and leave the others empty.
 
-## What can the person who drove me see?
+## Can I take it to an appointment?
 
-What you choose. You decide what your partner can see.
+Yes. Write your questions down as you think of them and open the list when you are in the room. With the Plus and Family plans there is also a one-page report for the visit, and your record as a PDF.
 
-## Does it tell me what to do?
+## Can it tell me whether something is wrong?
 
-It suggests, and your doctor advises. If something worries you before the visit, ring your midwife or doctor.
+No. It can suggest, but advice comes from your doctor. If anything worries you, contact your midwife or doctor straight away, whatever the app shows.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# One game, three stopovers.
+# Starting a game of Rent Party, and leaving one
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/rentparty/
 
-Rent Party Rent Party is a property-trading game you can leave and come back to. On a road trip that matters, because the evening ends when somebody has to drive in the morning. Visit Rent Party (opens in a new tab) Rent Party guides (opens in a new tab)
+Rent Party It is a board game about buying property and charging rent, with the app as banker. Pause whenever you need to, and the deeds will be where you left them when you come back, even if that is days later. Visit Rent Party (opens in a new tab) Rent Party guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## What happens if we stop halfway?
+## Which way of playing should I pick?
 
-The game waits. Pause it at the first stopover and pick it up at the next, or days later, with every deed still where it was.
+That depends on who is in the room. Around one table, hand a single phone from player to player; on your own, take on the CPU characters. For people in different houses, open an online room and send them its code.
 
-## Do we need to pack the board?
+## What does the app take care of?
 
-No. One phone goes round the table wherever you are staying. Rent, auctions, building and mortgages are worked out for you, so the box with the small pieces can stay at home.
+The sums. It collects the rent, runs each auction and keeps track of buildings and mortgages, so nobody has to sit out and be the bank.
 
-## One of us stayed behind. Can they play?
+## Where are the rules written down?
 
-Give them the code for an online room and they join from where they are. If nobody else is awake, the CPU characters will take you on. You can start a game in a browser without an account.
+In Rent Party’s own guides, linked above. A browser game needs no account, so you can read a page, try a few turns and go back for the rest.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The delivery notes buried in Slack.
+# Setting up a copy of your Slack
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/slackvault/
 
-SlackVault Which bell to press, where to park, who takes parcels for next door: a small delivery team often keeps all of it in one Slack channel. SlackVault makes a copy, in the team’s own Firebase project, of whatever your Slack plan will still hand over. Visit SlackVault (opens in a new tab) SlackVault guides (opens in a new tab)
+SlackVault You need two things first: a Slack app, and a Firebase project that belongs to your team. SlackVault’s guides take you through both, and after that the browser extension does the copying. Visit SlackVault (opens in a new tab) SlackVault guides (opens in a new tab)
 Where it runs: Browser extension.
 
-## How often does it copy?
+## What exactly is copied?
 
-About every quarter of an hour, as long as a browser is open on the computer. If the office computer was off, the next run picks up what it missed.
+Messages, threads and reactions, provided your Slack plan still returns them. History the plan has hidden is out of reach, unless you have an official Slack export to import.
 
-## Can it bring back what Slack no longer shows us?
+## Does the browser have to stay open?
 
-Not by itself. It copies what your plan still returns, so start before you need it. It can also import an official Slack export.
+Yes. It syncs every 15 minutes while the browser is open. Close it and the copying stops; the next run catches up.
 
-## Could it post in the channel by mistake?
+## What could it change in our workspace?
 
-No. It can read Slack and nothing else. When you want the notes elsewhere, export the channel as JSON, CSV, HTML or Markdown. There is one plan, and it costs $0.
+Nothing. Every permission it requests is read-only, so it has no way to write a message, edit one or delete one. To take a copy out, export a single channel or the whole archive.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# One text to tomorrow’s whole round.
+# From a list of numbers to a sent job
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/smsapp/
 
-SMS App A wasted drop is often one where nobody knew you were coming. SMS App sends the same text to everyone on the list, as long as they have Pakistani mobile numbers, and it goes out from the Android phone in your pocket. Visit SMS App (opens in a new tab) SMS App guides (opens in a new tab)
+SMS App Everything here is a job: one message, plus the ordinary Pakistani mobile numbers it should reach. Your own phone does the sending. Visit SMS App (opens in a new tab) SMS App guides (opens in a new tab)
 Where it runs: Android, with a web dashboard.
 
-## Where does the list of numbers come from?
+## Which way of adding numbers suits me?
 
-Type them, import a CSV file or pick people you already have saved. Build it the evening before, once the stops are settled.
+Your contacts, for a handful of people. A CSV file, if you already keep a list. Typing, for the odd one that is in neither.
 
-## Will it send before I am ready?
+## What happens after I release it?
 
-No. You release the job yourself. The texts then go out with a gap after each one, and you can pause the job or call it off halfway.
+The phone works down the list and leaves a gap between messages, so a long job takes a while. You can pause it, resume it or cancel it while it runs, but a text that has already gone cannot be called back.
 
-## Is it made for other countries?
+## What should I check before I do?
 
-No, only for ordinary Pakistani mobile numbers. There is a web dashboard beside the Android app. Text the people who are expecting a delivery from you, and nobody else.
+The wording, then the names. Keep to people who expect to hear from you, and take off anyone who has asked you to stop.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# What a driver’s app remembers between stops.
+# Deciding where each value should live
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/strata-storage/
 
-Strata Storage An app for drivers has small things to keep: the last screen, the chosen units, a sign-in token. Every platform has its own place for them. Strata Storage puts one API over those places. Visit Strata Storage (opens in a new tab) Strata Storage guides (opens in a new tab)
+Strata Storage Strata Storage gives your web, iOS and Android code the same interface. What sits behind it is still a choice, and you make it value by value, starting with the ones that would hurt if they leaked. Visit Strata Storage (opens in a new tab) Strata Storage guides (opens in a new tab)
 Where it runs: Web, iOS and Android apps, from npm.
 
-## What does it cover?
+## What are the options in a browser?
 
-localStorage, IndexedDB and cookies in the browser, and native storage on iOS and Android. Your code makes the same call either way.
+localStorage, IndexedDB or cookies. As a rule of thumb, small preferences suit the first and larger records the second, while a cookie is for something the server has to read.
 
-## Where should the sign-in token go?
+## And for a password or a token?
 
-Into secure storage. That is the Keychain on iOS, and on Android the value is protected with a Keystore key (AES-256-GCM).
+Use secure values. iOS holds them in the Keychain. Android encrypts them with AES-256-GCM, under a key kept in the Keystore.
 
-## Does Waylock use it?
+## Where can I compare the adapters?
 
-This website does. What you choose under Appearance is kept in your browser through it. The package has zero dependencies.
+In its own guides, which take them in turn. Installing the package brings in nothing else, because it has no dependencies.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The lessons can come on the trip.
+# Recorded lessons, and a teacher who listens
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/tilawah/
 
-Tilawah Two weeks with grandparents abroad can still have lessons in them. Tilawah has recorded courses in Tajweed and Tafseer, and it keeps your progress through each one. Visit Tilawah (opens in a new tab)
+Tilawah There are two ways to learn here. Recorded lessons in Tajweed and Tafseer go at your own pace, and in a live session you recite while a teacher listens, at a time booked in your timezone. Visit Tilawah (opens in a new tab) Tilawah guides (opens in a new tab)
 Where it runs: Web.
 
-## We are changing timezone. When is the teacher free?
+## What happens when I make a mistake?
 
-Session times are shown in your own timezone, so nobody has to count the hours on their fingers.
+It is marked on the exact word of the ayah. Marked ayahs come back for revision, and each time one holds, the wait before the next is longer.
 
-## What is a live session for?
+## Can I practise from memory by myself?
 
-A teacher hears you recite, one to one. The recorded lessons fit whatever quiet half hour the visit allows.
+Yes. Cover the words of a Surah, recite, then tap an ayah to check it. When you want someone to listen, book a session.
 
-## Can a child have a profile?
+## I am setting this up for my children. What do I do?
 
-Yes, and a parent manages it. Their progress is kept too, so the first lesson back at home starts where the last one ended.
+You manage the profile of a younger learner yourself. Each child’s week appears on one page, so you do not have to open them in turn.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# The address painted on your van.
+# Making a link you can edit later
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/trizlink/
 
-Trizlink Van lettering is paid for once and read at every red light. The page behind it changes far more often. With Trizlink you can change where a short link goes, and its address stays the same. Visit Trizlink (opens in a new tab) Trizlink guides (opens in a new tab)
+Trizlink A short link has two halves: the address people type and the page it opens. Trizlink keeps the first half fixed and lets you edit the second. Visit Trizlink (opens in a new tab) Trizlink guides (opens in a new tab)
 Where it runs: Web and Android.
 
-## What should the link say?
+## How do I pick the ending?
 
-You choose the words at the end, so it can be your trade and your town. Keep it short enough to remember from the car behind.
+Use plain words that somebody could spell after hearing them once. Choose with care, because the ending is the half you print and hand out, and the page behind it is the half you can change next year.
 
-## What if we move to a new website?
+## Can I trust the click count?
 
-Point the link at the new one. The lettering on the van is still right.
+As a guide, yes. Trizlink counts on a best-effort basis, so use the figure to compare two links and not to settle an invoice.
 
-## Would a QR code be better?
+## Will it publish my social posts?
 
-On a parked van, perhaps. Every link has a QR code as well, so you can use both. A bio page keeps your other links together, and Trizlink is free to use on the web and Android.
+Not at present. You can draft a post there, but publishing is not switched on. A bio page with your links on it does work, and so does the QR code that comes with each link you make.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Fit the roof box with the video slowed down.
+# More control over a video in your browser
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/video-controls-plus/
 
-Video Controls Plus The video lasts four minutes and the fitting takes an hour, because the one part you need goes past too fast. Video Controls Plus is a browser extension with the controls the player left out. Visit Video Controls Plus (opens in a new tab) Video Controls Plus guides (opens in a new tab)
+Video Controls Plus Add the extension to Chrome, Firefox or Edge, then open a page with an HTML5 video. The controls it brings are for speed, looping, sound, picture and notes. Visit Video Controls Plus (opens in a new tab) Video Controls Plus guides (opens in a new tab)
 Where it runs: Chrome, Firefox and Edge.
 
-## How slow can it go?
+## What should I try first?
 
-Down to a tenth of normal speed. It goes up to 16 times as well, which gets you past the unboxing.
+Speed. The range runs from 0.1 to 16 times normal. Next, choose a start and an end and let that passage loop until you have followed every part of it.
 
-## Can it repeat just the awkward part?
+## Can I work it from the keyboard?
 
-Mark two points and it loops the passage between them while your hands are full. If you still cannot see which way the clamp turns, step through it frame by frame.
+Yes. There are more than 40 shortcuts, and the extension’s guides list every one. Learn the two or three you will use this week and leave the rest on the page.
 
-## What if I can hardly hear the presenter?
+## How do I keep something I have seen?
 
-It raises quiet audio up to 400 per cent. Write a note and it keeps the moment in the video it belongs to, so next summer you can go straight to the clamps.
+Take a screenshot, or write a note, which is saved with its time in the video. If the picture itself is the problem, there are filters and colour correction. It is a browser extension, though, so a video playing inside a phone app is out of its reach.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Room on the laptop for a week of dashcam video.
+# A first run of windowsweep
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/windowsweep/
 
-windowsweep The dashcam fills a card, the card goes into the Windows laptop, and the laptop says its disk is full. windowsweep looks for the space in caches and update leftovers, which you would never open by hand. Visit windowsweep (opens in a new tab) windowsweep guides (opens in a new tab)
+windowsweep Space on a Windows disk goes to things nobody saves on purpose: package caches, app caches, temp folders, old update files. windowsweep goes through them in 33 numbered sections, and it names a path before it does anything to it. Visit windowsweep (opens in a new tab) windowsweep guides (opens in a new tab)
 Where it runs: Windows, as a desktop app or from npx.
 
-## Could it delete the footage?
+## What do I type?
 
-It never picks one of your own large or old files for you. It will not touch documents, credentials or browser profiles at all.
+Open a terminal and run npx windowsweep. Ask for the dry run first and read the paths it prints, all the way down, before you let it remove one. If you would rather click than type, use the Windows desktop app.
 
-## Can I check before it runs?
+## Is anything off limits?
 
-Start with the dry run, which removes nothing. Every path is named before it is touched, so you can read the list over a coffee and stop there.
+Yes: documents, credentials and browser profiles. windowsweep refuses those outright.
 
-## Do I have to install something?
+## What about a big file of my own?
 
-No. One npx command runs it, and there is a desktop app if you would rather have a window. Cleaning up makes no network calls.
+You pick it, row by row. The tool can show you an old video you forgot about, but it will not tick the box for you.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
-# Before you paste a customer list anywhere.
+# Picking the right small tool
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/ztools/
 
-ZTools Addresses arrive in whatever shape the customer’s system makes. Tidying them usually means pasting names and streets into a web page, and you should know where they go. ZTools tells you on each tool. Visit ZTools (opens in a new tab) ZTools guides (opens in a new tab)
+ZTools Change a format, convert a file, encode a string, generate some text. ZTools has over 500 tools for jobs like these, so begin with the job you have and not at the top of the list. Visit ZTools (opens in a new tab) ZTools guides (opens in a new tab)
 Where it runs: Web, Android and Chrome.
 
-## Does the list leave my browser?
+## How do I tell which ones use a server?
 
-With many of the tools, no: they do their work in the browser. Others send your file or text to a server. Read what the tool says before you paste anything with a name in it.
+Each tool says so. Look for that line before you add a file, because some of them work inside the browser and the rest upload what you give them.
 
-## What kind of tools are there?
+## Can I open it away from my desk?
 
-More than 500 small ones, among them formatters, converters, encoders and generators. They suit the one-minute jobs that turn up just before you leave.
+Yes. Besides the website there is an Android app on Google Play, and an extension in the Chrome Web Store for the computer you work at.
 
-## Two of us want the first leg. Who drives?
+## Will it put my stops in order?
 
-Put both names in the random picker and let it choose. ZTools is on the web, on Google Play and in the Chrome Web Store.
+Leave that to Waylock; the delivery guides here show you how. ZTools is for the text, image and developer jobs around it.
 
-By the Waylock team · Last updated: 27 December 2026
+By the Waylock team · Last updated: 1 January 2027
 
 ---
 
