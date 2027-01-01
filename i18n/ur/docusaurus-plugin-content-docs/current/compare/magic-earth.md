@@ -9,11 +9,11 @@ slug: /compare/magic-earth
 
 # Magic Earth سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ نیویگیشن کی ایپ، آف لائن استعمال اور ادائیگی والے Premium لائسنس کے ساتھ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ نیویگیشن کی ایپ، آف لائن استعمال اور ادائیگی والے Premium لائسنس کے ساتھ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-20 دسمبر 2026 کو جو صفحے ہم نے دیکھے، ان پر Magic Earth کی کوئی قیمت نہیں تھی۔
+1 جنوری 2027 کو جو صفحے ہم نے دیکھے، ان پر Magic Earth کی کوئی قیمت نہیں تھی۔
 
 Waylock: مفت پلان ⁦$0⁩، Pro ⁦$9.99⁩ ماہانہ یا ⁦$99.90⁩ سالانہ۔ فیملی ⁦$26.97⁩ ماہانہ سے شروع ہوتا ہے۔ تفصیل [پلانز](https://waylock.aoneahsan.com/plans) میں ہے۔
 

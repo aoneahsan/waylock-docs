@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Roadtrippers سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ سفر کی منصوبہ بندی کی ایپ، جو راستے میں دیکھنے کی چیزیں تجویز کرتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ سفر کی منصوبہ بندی کی ایپ، جو راستے میں دیکھنے کی چیزیں تجویز کرتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Roadtrippers کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Roadtrippers کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Free: ⁦$0⁩ (ایک سفر میں 3 اسٹاپ)
 - Basic: ⁦$35.99⁩ سالانہ (ایک سفر میں 20 اسٹاپ؛ یا ⁦$11.99⁩ ماہانہ)

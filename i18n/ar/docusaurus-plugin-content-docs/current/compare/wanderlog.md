@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # الانتقال من Wanderlog إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق لبرنامج الرحلة يشمل المسارات والمحطات والإقامة والميزانيات. راجع <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق لبرنامج الرحلة يشمل المسارات والمحطات والإقامة والميزانيات. راجع <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-لا يعرض Wanderlog أي سعر في الصفحات التي راجعناها في 20 ديسمبر 2026.
+لا يعرض Wanderlog أي سعر في الصفحات التي راجعناها في 1 يناير 2027.
 
 أما Waylock: فالمجانية بسعر $0، وPro بسعر $9.99 في الشهر أو $99.90 في السنة. وتبدأ العائلية من $26.97 في الشهر. التفاصيل في صفحة [الباقات](https://waylock.aoneahsan.com/plans).
 

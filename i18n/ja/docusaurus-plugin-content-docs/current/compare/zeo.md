@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # Zeo Route Planner から Waylock への乗り換え
 
-2026年12月20日に確認しました。車両管理画面が付いた、ドライバー用アプリ。くわしくは <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。車両管理画面が付いた、ドライバー用アプリ。くわしくは <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Zeo Route Planner のページから、2026年12月20日に確認した内容です。
+Zeo Route Planner のページから、2027年1月1日に確認した内容です。
 
 - Fleet Management: 年 $599（ドライバー1席ごと）
 - Enterprise: 要見積もり

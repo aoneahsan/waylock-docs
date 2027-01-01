@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # Furkot سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ سفر کی منصوبہ بندی کی ایپ، جو آپ کی روزانہ کی حدوں سے رات رکنے کی جگہیں تجویز کرتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ سفر کی منصوبہ بندی کی ایپ، جو آپ کی روزانہ کی حدوں سے رات رکنے کی جگہیں تجویز کرتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-20 دسمبر 2026 کو جو صفحے ہم نے دیکھے، ان پر Furkot کی کوئی قیمت نہیں تھی۔
+1 جنوری 2027 کو جو صفحے ہم نے دیکھے، ان پر Furkot کی کوئی قیمت نہیں تھی۔
 
 Waylock: مفت پلان ⁦$0⁩، Pro ⁦$9.99⁩ ماہانہ یا ⁦$99.90⁩ سالانہ۔ فیملی ⁦$26.97⁩ ماہانہ سے شروع ہوتا ہے۔ تفصیل [پلانز](https://waylock.aoneahsan.com/plans) میں ہے۔
 

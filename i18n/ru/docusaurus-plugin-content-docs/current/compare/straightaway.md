@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # Переход с Straightaway на Waylock
 
-Проверено 20 декабря 2026 г. Приложение-планировщик маршрутов для водителей. Подробности на сайте <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>.
+Проверено 1 января 2027 г. Приложение-планировщик маршрутов для водителей. Подробности на сайте <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Straightaway, прочитанных 20 декабря 2026 г.:
+С собственных страниц Straightaway, прочитанных 1 января 2027 г.:
 
 - Starter: $0 (До 25 остановок)
 - Personal: $9.99 в месяц (До 250 остановок)

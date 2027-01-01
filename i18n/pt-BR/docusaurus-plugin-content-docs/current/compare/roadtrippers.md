@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Do Roadtrippers para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um planejador de viagens de carro que recomenda o que ver ao longo da rota. Os detalhes estão na página do próprio <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um planejador de viagens de carro que recomenda o que ver ao longo da rota. Os detalhes estão na página do próprio <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Roadtrippers, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Roadtrippers, lidas em 1º de janeiro de 2027:
 
 - Grátis: $0 (3 paradas por viagem)
 - Basic: $35.99 por ano (20 paradas por viagem; ou $11.99 por mês)

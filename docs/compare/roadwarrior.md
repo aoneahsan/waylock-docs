@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # Moving from RoadWarrior to Waylock
 
-Checked on 20 December 2026. A route planner for individual drivers and teams. See <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> for its own details.
+Checked on 1 January 2027. A route planner for individual drivers and teams. See <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From RoadWarrior's own pages, read on 20 December 2026:
+From RoadWarrior's own pages, read on 1 January 2027:
 
 - Basic: $0 (Up to 8 stops)
-- Pro: $14.99 a month (Up to 120 stops)
+- Pro: $15 a month (Up to 120 stops)
 - Pro: $120 a year (Up to 120 stops)
 - Teams: $49 a month (Base price with one driver seat; $20 a month for each added driver; up to 200 stops)
 

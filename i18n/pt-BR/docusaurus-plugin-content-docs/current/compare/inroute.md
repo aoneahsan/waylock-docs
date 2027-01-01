@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # Do inRoute para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um planejador de rotas para iPhone e iPad que considera o tempo, a altitude e as curvas. Os detalhes estão na página do próprio <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um planejador de rotas para iPhone e iPad que considera o tempo, a altitude e as curvas. Os detalhes estão na página do próprio <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do inRoute, lidas em 20 de dezembro de 2026:
+Das próprias páginas do inRoute, lidas em 1º de janeiro de 2027:
 
 - Grátis: $0 (8 locais)
 - Pro: $5.99 por mês (150 locais)
@@ -27,7 +27,7 @@ Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O F
 **O inRoute combina mais com você se o que importa é:**
 
 - Previsão do tempo e altitude ao longo da rota.
-- Um plano para a família à venda hoje.
+- O plano para a família atende até seis pessoas por $7.99 por mês.
 
 **O Waylock sai na frente em:**
 

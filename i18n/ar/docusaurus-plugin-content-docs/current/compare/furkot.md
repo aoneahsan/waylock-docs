@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # الانتقال من Furkot إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. مخطط رحلات بالسيارة يقترح أماكن المبيت من حدودك اليومية. راجع <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. مخطط رحلات بالسيارة يقترح أماكن المبيت من حدودك اليومية. راجع <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-لا يعرض Furkot أي سعر في الصفحات التي راجعناها في 20 ديسمبر 2026.
+لا يعرض Furkot أي سعر في الصفحات التي راجعناها في 1 يناير 2027.
 
 أما Waylock: فالمجانية بسعر $0، وPro بسعر $9.99 في الشهر أو $99.90 في السنة. وتبدأ العائلية من $26.97 في الشهر. التفاصيل في صفحة [الباقات](https://waylock.aoneahsan.com/plans).
 

@@ -9,11 +9,11 @@ slug: /compare/magic-earth
 
 # Passer de Magic Earth à Waylock
 
-Vérifié le 20 décembre 2026. Une application de navigation utilisable hors ligne, avec une licence Premium payante. Pour ses propres informations, voir <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink>.
+Vérifié le 1er janvier 2027. Une application de navigation utilisable hors ligne, avec une licence Premium payante. Pour ses propres informations, voir <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-Magic Earth n’affiche aucun prix sur les pages que nous avons vérifiées le 20 décembre 2026.
+Magic Earth n’affiche aucun prix sur les pages que nous avons vérifiées le 1er janvier 2027.
 
 Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 

@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # الانتقال من RoadWarrior إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. مخطط مسارات للسائقين الأفراد والفرق. راجع <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. مخطط مسارات للسائقين الأفراد والفرق. راجع <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات RoadWarrior نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات RoadWarrior نفسه، كما قُرئت في 1 يناير 2027:
 
 - Basic: $0 (حتى 8 محطات)
-- Pro: $14.99 في الشهر (حتى 120 محطة)
+- Pro: $15 في الشهر (حتى 120 محطة)
 - Pro: $120 في السنة (حتى 120 محطة)
 - Teams: $49 في الشهر (السعر الأساسي مع مقعد سائق واحد، و$20 في الشهر لكل سائق مضاف، وحتى 200 محطة)
 

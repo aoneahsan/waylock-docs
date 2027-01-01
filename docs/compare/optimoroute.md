@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # Moving from OptimoRoute to Waylock
 
-Checked on 20 December 2026. Route and schedule planning for fleets, priced per driver. See <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> for its own details.
+Checked on 1 January 2027. Route and schedule planning for fleets, priced per driver. See <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From OptimoRoute's own pages, read on 20 December 2026:
+From OptimoRoute's own pages, read on 1 January 2027:
 
 - Lite: $35.10 a month (Per driver, billed yearly; up to 700 orders at once)
 - Pro: $44.10 a month (Per driver, billed yearly; up to 1,000 orders at once)

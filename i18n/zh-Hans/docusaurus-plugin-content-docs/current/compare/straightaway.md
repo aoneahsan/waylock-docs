@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # 从 Straightaway 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款供司机使用的路线规划应用。它自己的详细说明，请看 <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款供司机使用的路线规划应用。它自己的详细说明，请看 <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Straightaway 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Straightaway 自己的页面，2027 年 1 月 1 日查阅：
 
 - Starter：$0（最多 25 个站点）
 - Personal：每月 $9.99（最多 250 个站点）

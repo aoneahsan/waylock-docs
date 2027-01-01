@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # Passer d’Organic Maps à Waylock
 
-Vérifié le 20 décembre 2026. Une application gratuite de cartes hors ligne. Pour ses propres informations, voir <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
+Vérifié le 1er janvier 2027. Une application gratuite de cartes hors ligne. Pour ses propres informations, voir <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages d’Organic Maps, lues le 20 décembre 2026 :
+D’après les pages d’Organic Maps, lues le 1er janvier 2027 :
 
 - Application : $0 (Gratuit pour tout le monde)
 

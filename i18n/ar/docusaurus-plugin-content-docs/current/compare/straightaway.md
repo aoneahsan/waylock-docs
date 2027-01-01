@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # الانتقال من Straightaway إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق لتخطيط المسارات للسائقين. راجع <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق لتخطيط المسارات للسائقين. راجع <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Straightaway نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Straightaway نفسه، كما قُرئت في 1 يناير 2027:
 
 - Starter: $0 (حتى 25 محطة)
 - Personal: $9.99 في الشهر (حتى 250 محطة)

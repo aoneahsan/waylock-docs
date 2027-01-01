@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # 从 Maposcope 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款给快递员用的多站点路线应用，按其 App Store 页面，适用于 Apple 设备。它自己的详细说明，请看 <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款给快递员用的多站点路线应用，按其 App Store 页面，适用于 Apple 设备。它自己的详细说明，请看 <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Maposcope 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Maposcope 自己的页面，2027 年 1 月 1 日查阅：
 
 - PRO：每月 $9.99（最多 500 个站点）
 - PRO：每年 $74.99（最多 500 个站点）

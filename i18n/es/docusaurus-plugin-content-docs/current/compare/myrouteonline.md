@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # Cambiarse de MyRouteOnline a Waylock
 
-Revisado el 20 de diciembre de 2026. Planificación de rutas en la web que se paga con créditos por dirección. Mira los detalles en la página de <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
+Revisado el 1 de enero de 2027. Planificación de rutas en la web que se paga con créditos por dirección. Mira los detalles en la página de <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de MyRouteOnline, leídas el 20 de diciembre de 2026:
+Según las propias páginas de MyRouteOnline, leídas el 1 de enero de 2027:
 
 - Basic: $19 al mes (50 créditos de direcciones)
 - Classic: $49 al mes (500 créditos de direcciones)

@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # Route4Me から Waylock への乗り換え
 
-2026年12月20日に確認しました。企業向けのルート計画ソフト。ドライバー用アプリは別にあります。くわしくは <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。企業向けのルート計画ソフト。ドライバー用アプリは別にあります。くわしくは <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Route4Me のページから、2026年12月20日に確認した内容です。
+Route4Me のページから、2027年1月1日に確認した内容です。
 
 - Route Optimization: 要見積もり
 - Business Optimization: 要見積もり

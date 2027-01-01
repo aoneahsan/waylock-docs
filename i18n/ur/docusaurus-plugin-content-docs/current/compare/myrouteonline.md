@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # MyRouteOnline سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ ویب پر راستوں کی منصوبہ بندی، جس کی ادائیگی پتوں کے کریڈٹ سے ہوتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ ویب پر راستوں کی منصوبہ بندی، جس کی ادائیگی پتوں کے کریڈٹ سے ہوتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-MyRouteOnline کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+MyRouteOnline کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Basic: ⁦$19⁩ ماہانہ (50 پتوں کے کریڈٹ)
 - Classic: ⁦$49⁩ ماہانہ (500 پتوں کے کریڈٹ)

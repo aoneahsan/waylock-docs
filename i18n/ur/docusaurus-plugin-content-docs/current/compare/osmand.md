@@ -9,11 +9,11 @@ slug: /compare/osmand
 
 # OsmAnd سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ OpenStreetMap پر بنی آف لائن نقشے اور نیویگیشن کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ OpenStreetMap پر بنی آف لائن نقشے اور نیویگیشن کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-20 دسمبر 2026 کو جو صفحے ہم نے دیکھے، ان پر OsmAnd کی کوئی قیمت نہیں تھی۔
+1 جنوری 2027 کو جو صفحے ہم نے دیکھے، ان پر OsmAnd کی کوئی قیمت نہیں تھی۔
 
 Waylock: مفت پلان ⁦$0⁩، Pro ⁦$9.99⁩ ماہانہ یا ⁦$99.90⁩ سالانہ۔ فیملی ⁦$26.97⁩ ماہانہ سے شروع ہوتا ہے۔ تفصیل [پلانز](https://waylock.aoneahsan.com/plans) میں ہے۔
 

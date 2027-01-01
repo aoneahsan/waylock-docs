@@ -9,11 +9,11 @@ slug: /compare/magic-earth
 
 # Переход с Magic Earth на Waylock
 
-Проверено 20 декабря 2026 г. Приложение для навигации, которое работает без сети, с платной лицензией Premium. Подробности на сайте <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink>.
+Проверено 1 января 2027 г. Приложение для навигации, которое работает без сети, с платной лицензией Premium. Подробности на сайте <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-На страницах Magic Earth, которые мы проверили 20 декабря 2026 г., цена не указана.
+На страницах Magic Earth, которые мы проверили 1 января 2027 г., цена не указана.
 
 Waylock: Бесплатный стоит $0, Pro стоит $9.99 в месяц или $99.90 в год. Семейный начинается от $26.97 в месяц. Подробности на странице [тарифов](https://waylock.aoneahsan.com/plans).
 

@@ -9,7 +9,7 @@ slug: /compare
 
 # Passer d’une autre application à Waylock
 
-Vérifié le 20 décembre 2026. Chaque page dit en quoi les deux diffèrent et par où commencer ici. La [comparaison complète](https://waylock.aoneahsan.com/compare) donne les prix et les lignes de fonctions.
+Vérifié le 1er janvier 2027. Chaque page dit en quoi les deux diffèrent et par où commencer ici. La [comparaison complète](https://waylock.aoneahsan.com/compare) donne les prix et les lignes de fonctions.
 
 ## Planificateurs d’itinéraires de livraison {/* #delivery-route-planners */}
 

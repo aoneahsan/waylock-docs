@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # Passer d’Upper Route Planner à Waylock
 
-Vérifié le 20 décembre 2026. La planification d’itinéraires pour les équipes de livraison, au prix par utilisateur. Pour ses propres informations, voir <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
+Vérifié le 1er janvier 2027. La planification d’itinéraires pour les équipes de livraison, au prix par utilisateur. Pour ses propres informations, voir <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages d’Upper Route Planner, lues le 20 décembre 2026 :
+D’après les pages d’Upper Route Planner, lues le 1er janvier 2027 :
 
 - Starter : $50 par mois (Par utilisateur ; 250 arrêts par itinéraire ; affiché à $40 avec 20 % de remise)
 - Professional : $60 par mois (Par utilisateur ; 500 arrêts par itinéraire ; affiché à $48 avec 20 % de remise)

@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # Moving from Wanderlog to Waylock
 
-Checked on 20 December 2026. A trip itinerary app with routes, stops, lodging and budgets. See <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> for its own details.
+Checked on 1 January 2027. A trip itinerary app with routes, stops, lodging and budgets. See <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> for its own details.
 
 ## What does each cost?
 
-Wanderlog shows no price on the pages we checked on 20 December 2026.
+Wanderlog shows no price on the pages we checked on 1 January 2027.
 
 Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 

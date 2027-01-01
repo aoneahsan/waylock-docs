@@ -9,7 +9,7 @@ slug: /compare
 
 # ほかのアプリから Waylock への乗り換え
 
-2026年12月20日に確認しました。それぞれのページで、Waylock との違いと、始める場所を説明しています。価格と機能の一覧は、[くわしい比較](https://waylock.aoneahsan.com/compare)にあります。
+2027年1月1日に確認しました。それぞれのページで、Waylock との違いと、始める場所を説明しています。価格と機能の一覧は、[くわしい比較](https://waylock.aoneahsan.com/compare)にあります。
 
 ## 配達用のルートプランナー {/* #delivery-route-planners */}
 

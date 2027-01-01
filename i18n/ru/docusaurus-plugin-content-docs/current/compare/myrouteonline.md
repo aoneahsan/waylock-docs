@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # Переход с MyRouteOnline на Waylock
 
-Проверено 20 декабря 2026 г. Планирование маршрутов в браузере с оплатой кредитами за адреса. Подробности на сайте <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
+Проверено 1 января 2027 г. Планирование маршрутов в браузере с оплатой кредитами за адреса. Подробности на сайте <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц MyRouteOnline, прочитанных 20 декабря 2026 г.:
+С собственных страниц MyRouteOnline, прочитанных 1 января 2027 г.:
 
 - Basic: $19 в месяц (50 кредитов на адреса)
 - Classic: $49 в месяц (500 кредитов на адреса)

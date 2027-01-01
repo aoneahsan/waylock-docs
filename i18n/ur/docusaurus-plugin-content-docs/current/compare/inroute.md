@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # inRoute سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ iPhone اور iPad کے لیے راستوں کی ایپ، جو موسم، اونچائی اور موڑوں کو بھی دیکھتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ iPhone اور iPad کے لیے راستوں کی ایپ، جو موسم، اونچائی اور موڑوں کو بھی دیکھتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-inRoute کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+inRoute کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Free: ⁦$0⁩ (8 مقامات)
 - Pro: ⁦$5.99⁩ ماہانہ (150 مقامات)
@@ -27,7 +27,7 @@ Waylock: مفت پلان ⁦$0⁩، Pro ⁦$9.99⁩ ماہانہ یا ⁦$99.90�
 **inRoute زیادہ مناسب ہے اگر آپ کو یہ چاہیے:**
 
 - راستے کا موسم اور اونچائی۔
-- ایسا فیملی پلان جو آج فروخت میں ہے۔
+- اس کا فیملی پلان ⁦$7.99⁩ ماہانہ میں چھ لوگوں تک کے لیے ہے۔
 
 **Waylock ان باتوں میں آگے ہے:**
 

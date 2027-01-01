@@ -9,7 +9,7 @@ slug: /compare
 
 # 从其他应用迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。每一页都说明两者有什么不同，以及在这里从哪里开始。[完整对比](https://waylock.aoneahsan.com/compare)列出了价格和各项功能。
+查阅于 2027 年 1 月 1 日。每一页都说明两者有什么不同，以及在这里从哪里开始。[完整对比](https://waylock.aoneahsan.com/compare)列出了价格和各项功能。
 
 ## 配送路线规划应用 {/* #delivery-route-planners */}
 

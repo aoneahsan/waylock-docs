@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # Moving from MyRouteOnline to Waylock
 
-Checked on 20 December 2026. Web route planning paid for by address credits. See <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> for its own details.
+Checked on 1 January 2027. Web route planning paid for by address credits. See <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From MyRouteOnline's own pages, read on 20 December 2026:
+From MyRouteOnline's own pages, read on 1 January 2027:
 
 - Basic: $19 a month (50 address credits)
 - Classic: $49 a month (500 address credits)

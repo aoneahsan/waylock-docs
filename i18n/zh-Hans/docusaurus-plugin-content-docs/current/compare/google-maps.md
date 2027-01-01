@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # 从 Google Maps 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。Google 自家的地图和路线应用，Waylock 也建立在它之上。它自己的详细说明，请看 <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>。
+查阅于 2027 年 1 月 1 日。Google 自家的地图和路线应用，Waylock 也建立在它之上。它自己的详细说明，请看 <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Google Maps 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Google Maps 自己的页面，2027 年 1 月 1 日查阅：
 
 - 应用：$0（最多 9 个站点，包括最终目的地）
 

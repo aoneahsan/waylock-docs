@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # MyRouteOnline से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। वेब पर रूट की योजना, जिसका भुगतान पतों के क्रेडिट से होता है। उसकी अपनी जानकारी <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। वेब पर रूट की योजना, जिसका भुगतान पतों के क्रेडिट से होता है। उसकी अपनी जानकारी <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-MyRouteOnline के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+MyRouteOnline के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - Basic: $19 प्रति माह (50 पतों के क्रेडिट)
 - Classic: $49 प्रति माह (500 पतों के क्रेडिट)

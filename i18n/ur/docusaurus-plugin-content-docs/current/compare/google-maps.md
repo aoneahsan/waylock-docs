@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Google Maps سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ Google کی اپنی نقشے اور راستے کی ایپ، اور وہی جس کے اوپر Waylock بنا ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ Google کی اپنی نقشے اور راستے کی ایپ، اور وہی جس کے اوپر Waylock بنا ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Google Maps کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Google Maps کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - ایپ: ⁦$0⁩ (زیادہ سے زیادہ 9 اسٹاپ، آخری منزل ملا کر)
 

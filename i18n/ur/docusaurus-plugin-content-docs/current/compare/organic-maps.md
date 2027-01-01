@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # Organic Maps سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ نقشوں کی مفت آف لائن ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ نقشوں کی مفت آف لائن ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Organic Maps کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Organic Maps کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - ایپ: ⁦$0⁩ (سب کے لیے مفت)
 

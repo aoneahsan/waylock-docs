@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Passer de Sygic GPS Navigation à Waylock
 
-Vérifié le 20 décembre 2026. Une application de navigation GPS qui marche hors ligne. Pour ses propres informations, voir <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
+Vérifié le 1er janvier 2027. Une application de navigation GPS qui marche hors ligne. Pour ses propres informations, voir <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Sygic GPS Navigation, lues le 20 décembre 2026 :
+D’après les pages de Sygic GPS Navigation, lues le 1er janvier 2027 :
 
 - Free : €0 (Sans limite de durée ; cartes hors ligne, sans la voix ni les instructions de virage)
 - Premium+ : €15.99 par an (Facturé à l’année ; affiché en baisse, au lieu de 19.99 €)

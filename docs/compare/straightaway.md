@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # Moving from Straightaway to Waylock
 
-Checked on 20 December 2026. A route planner app for drivers. See <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> for its own details.
+Checked on 1 January 2027. A route planner app for drivers. See <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Straightaway's own pages, read on 20 December 2026:
+From Straightaway's own pages, read on 1 January 2027:
 
 - Starter: $0 (Up to 25 stops)
 - Personal: $9.99 a month (Up to 250 stops)

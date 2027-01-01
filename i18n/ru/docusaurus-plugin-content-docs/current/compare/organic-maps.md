@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # Переход с Organic Maps на Waylock
 
-Проверено 20 декабря 2026 г. Бесплатное приложение с картами без сети. Подробности на сайте <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
+Проверено 1 января 2027 г. Бесплатное приложение с картами без сети. Подробности на сайте <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Organic Maps, прочитанных 20 декабря 2026 г.:
+С собственных страниц Organic Maps, прочитанных 1 января 2027 г.:
 
 - Приложение: $0 (Бесплатно для всех)
 

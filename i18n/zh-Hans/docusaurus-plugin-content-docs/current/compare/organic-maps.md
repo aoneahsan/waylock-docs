@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # 从 Organic Maps 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款免费的离线地图应用。它自己的详细说明，请看 <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款免费的离线地图应用。它自己的详细说明，请看 <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Organic Maps 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Organic Maps 自己的页面，2027 年 1 月 1 日查阅：
 
 - 应用：$0（所有人免费）
 

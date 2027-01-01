@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # الانتقال من Google Maps إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق الخرائط والاتجاهات من Google نفسها، وهو ما بُني Waylock فوقه. راجع <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق الخرائط والاتجاهات من Google نفسها، وهو ما بُني Waylock فوقه. راجع <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Google Maps نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Google Maps نفسه، كما قُرئت في 1 يناير 2027:
 
 - التطبيق: $0 (حتى 9 محطات، بما فيها الوجهة النهائية)
 

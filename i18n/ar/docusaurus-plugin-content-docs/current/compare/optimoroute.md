@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # الانتقال من OptimoRoute إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تخطيط المسارات والجداول للأساطيل، والسعر لكل سائق. راجع <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تخطيط المسارات والجداول للأساطيل، والسعر لكل سائق. راجع <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات OptimoRoute نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات OptimoRoute نفسه، كما قُرئت في 1 يناير 2027:
 
 - Lite: $35.10 في الشهر (لكل سائق، بفاتورة سنوية، وحتى 700 طلب دفعة واحدة)
 - Pro: $44.10 في الشهر (لكل سائق، بفاتورة سنوية، وحتى 1,000 طلب دفعة واحدة)

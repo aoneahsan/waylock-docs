@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Переход с Google Maps на Waylock
 
-Проверено 20 декабря 2026 г. Собственное приложение Google с картами и маршрутами, и на его основе построен Waylock. Подробности на сайте <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
+Проверено 1 января 2027 г. Собственное приложение Google с картами и маршрутами, и на его основе построен Waylock. Подробности на сайте <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Google Maps, прочитанных 20 декабря 2026 г.:
+С собственных страниц Google Maps, прочитанных 1 января 2027 г.:
 
 - Приложение: $0 (До 9 остановок, включая пункт назначения)
 

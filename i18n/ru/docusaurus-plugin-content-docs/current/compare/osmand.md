@@ -9,11 +9,11 @@ slug: /compare/osmand
 
 # Переход с OsmAnd на Waylock
 
-Проверено 20 декабря 2026 г. Приложение с картами и навигацией без сети на основе OpenStreetMap. Подробности на сайте <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink>.
+Проверено 1 января 2027 г. Приложение с картами и навигацией без сети на основе OpenStreetMap. Подробности на сайте <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-На страницах OsmAnd, которые мы проверили 20 декабря 2026 г., цена не указана.
+На страницах OsmAnd, которые мы проверили 1 января 2027 г., цена не указана.
 
 Waylock: Бесплатный стоит $0, Pro стоит $9.99 в месяц или $99.90 в год. Семейный начинается от $26.97 в месяц. Подробности на странице [тарифов](https://waylock.aoneahsan.com/plans).
 

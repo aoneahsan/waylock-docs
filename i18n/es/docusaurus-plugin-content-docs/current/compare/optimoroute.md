@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # Cambiarse de OptimoRoute a Waylock
 
-Revisado el 20 de diciembre de 2026. Planificación de rutas y horarios para flotas, con precio por conductor. Mira los detalles en la página de <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
+Revisado el 1 de enero de 2027. Planificación de rutas y horarios para flotas, con precio por conductor. Mira los detalles en la página de <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de OptimoRoute, leídas el 20 de diciembre de 2026:
+Según las propias páginas de OptimoRoute, leídas el 1 de enero de 2027:
 
 - Lite: $35.10 al mes (Por conductor, con cobro anual; hasta 700 pedidos a la vez)
 - Pro: $44.10 al mes (Por conductor, con cobro anual; hasta 1,000 pedidos a la vez)

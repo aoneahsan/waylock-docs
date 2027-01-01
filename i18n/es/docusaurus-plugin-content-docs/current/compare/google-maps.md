@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Cambiarse de Google Maps a Waylock
 
-Revisado el 20 de diciembre de 2026. La app de mapas e indicaciones de Google, y la base sobre la que está hecho Waylock. Mira los detalles en la página de <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
+Revisado el 1 de enero de 2027. La app de mapas e indicaciones de Google, y la base sobre la que está hecho Waylock. Mira los detalles en la página de <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de Google Maps, leídas el 20 de diciembre de 2026:
+Según las propias páginas de Google Maps, leídas el 1 de enero de 2027:
 
 - App: $0 (Hasta 9 paradas, con el destino final incluido)
 

@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Do Maposcope para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um app de rotas com várias paradas para entregadores, em aparelhos da Apple segundo a página na App Store. Os detalhes estão na página do próprio <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um app de rotas com várias paradas para entregadores, em aparelhos da Apple segundo a página na App Store. Os detalhes estão na página do próprio <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Maposcope, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Maposcope, lidas em 1º de janeiro de 2027:
 
 - PRO: $9.99 por mês (Até 500 paradas)
 - PRO: $74.99 por ano (Até 500 paradas)

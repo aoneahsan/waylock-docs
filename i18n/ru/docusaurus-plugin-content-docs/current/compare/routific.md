@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Переход с Routific на Waylock
 
-Проверено 20 декабря 2026 г. Планирование маршрутов для служб доставки, цена зависит от числа заказов. Подробности на сайте <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
+Проверено 1 января 2027 г. Планирование маршрутов для служб доставки, цена зависит от числа заказов. Подробности на сайте <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Routific, прочитанных 20 декабря 2026 г.:
+С собственных страниц Routific, прочитанных 1 января 2027 г.:
 
 - Free: $0 (До 100 заказов в месяц; без SMS)
 - Paid: $150 в месяц (Фиксированная цена, до 1 000 заказов в месяц)

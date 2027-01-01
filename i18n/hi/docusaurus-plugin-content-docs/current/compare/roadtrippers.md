@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Roadtrippers से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। सड़क यात्रा का प्लानर, जो आपके रूट पर देखने लायक जगहें सुझाता है। उसकी अपनी जानकारी <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। सड़क यात्रा का प्लानर, जो आपके रूट पर देखने लायक जगहें सुझाता है। उसकी अपनी जानकारी <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Roadtrippers के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Roadtrippers के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - मुफ़्त: $0 (एक सफ़र में 3 स्टॉप)
 - Basic: $35.99 सालाना (एक सफ़र में 20 स्टॉप; या $11.99 प्रति माह)

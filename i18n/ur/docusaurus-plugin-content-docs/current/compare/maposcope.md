@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Maposcope سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ کورئیرز کے لیے کئی اسٹاپ والی راستوں کی ایپ، اس کی App Store لسٹنگ کے مطابق Apple آلات پر۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ کورئیرز کے لیے کئی اسٹاپ والی راستوں کی ایپ، اس کی App Store لسٹنگ کے مطابق Apple آلات پر۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Maposcope کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Maposcope کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - PRO: ⁦$9.99⁩ ماہانہ (زیادہ سے زیادہ 500 اسٹاپ)
 - PRO: ⁦$74.99⁩ سالانہ (زیادہ سے زیادہ 500 اسٹاپ)

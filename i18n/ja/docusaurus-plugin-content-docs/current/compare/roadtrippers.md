@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Roadtrippers から Waylock への乗り換え
 
-2026年12月20日に確認しました。ルート沿いの見どころをすすめてくれる、ドライブ旅行のプランナー。くわしくは <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。ルート沿いの見どころをすすめてくれる、ドライブ旅行のプランナー。くわしくは <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Roadtrippers のページから、2026年12月20日に確認した内容です。
+Roadtrippers のページから、2027年1月1日に確認した内容です。
 
 - Free: $0（1旅程3か所）
 - Basic: 年 $35.99（1旅程20か所。月払いは $11.99）

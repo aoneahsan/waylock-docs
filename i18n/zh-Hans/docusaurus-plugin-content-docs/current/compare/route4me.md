@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # 从 Route4Me 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。面向企业的路线规划软件，另有单独的司机应用。它自己的详细说明，请看 <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>。
+查阅于 2027 年 1 月 1 日。面向企业的路线规划软件，另有单独的司机应用。它自己的详细说明，请看 <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Route4Me 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Route4Me 自己的页面，2027 年 1 月 1 日查阅：
 
 - Route Optimization：仅提供报价
 - Business Optimization：仅提供报价

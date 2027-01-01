@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # Do Waze para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um app de direção com informes da comunidade. Os detalhes estão na página do próprio <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um app de direção com informes da comunidade. Os detalhes estão na página do próprio <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-O Waze não mostra nenhum preço nas páginas que conferimos em 20 de dezembro de 2026.
+O Waze não mostra nenhum preço nas páginas que conferimos em 1º de janeiro de 2027.
 
 Waylock: o Grátis custa $0, e o Pro custa $9.99 por mês ou $99.90 por ano. O Família começa em $26.97 por mês. Os detalhes estão em [Planos](https://waylock.aoneahsan.com/plans).
 

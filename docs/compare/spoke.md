@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Moving from Spoke Route Planner to Waylock
 
-Checked on 20 December 2026. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> for its own details.
+Checked on 1 January 2027. A route optimiser for individual delivery drivers, formerly Circuit Route Planner. See <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Spoke Route Planner's own pages, read on 20 December 2026:
+From Spoke Route Planner's own pages, read on 1 January 2027:
 
 - Free: $0 (Up to 10 stops a route)
 - Lite: $9.99 a month (Unlimited stops a route)

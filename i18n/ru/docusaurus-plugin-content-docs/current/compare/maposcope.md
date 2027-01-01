@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Переход с Maposcope на Waylock
 
-Проверено 20 декабря 2026 г. Приложение для курьеров с маршрутами на много остановок, в App Store указано для устройств Apple. Подробности на сайте <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
+Проверено 1 января 2027 г. Приложение для курьеров с маршрутами на много остановок, в App Store указано для устройств Apple. Подробности на сайте <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Maposcope, прочитанных 20 декабря 2026 г.:
+С собственных страниц Maposcope, прочитанных 1 января 2027 г.:
 
 - PRO: $9.99 в месяц (До 500 остановок)
 - PRO: $74.99 в год (До 500 остановок)

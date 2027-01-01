@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Maposcope से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। कूरियर के लिए कई स्टॉप वाला रूट ऐप, App Store की अपनी लिस्टिंग के मुताबिक Apple डिवाइस पर। उसकी अपनी जानकारी <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। कूरियर के लिए कई स्टॉप वाला रूट ऐप, App Store की अपनी लिस्टिंग के मुताबिक Apple डिवाइस पर। उसकी अपनी जानकारी <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Maposcope के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Maposcope के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - PRO: $9.99 प्रति माह (500 स्टॉप तक)
 - PRO: $74.99 सालाना (500 स्टॉप तक)

@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # 从 OptimoRoute 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。为车队规划路线和排班，按司机人数计价。它自己的详细说明，请看 <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>。
+查阅于 2027 年 1 月 1 日。为车队规划路线和排班，按司机人数计价。它自己的详细说明，请看 <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 OptimoRoute 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 OptimoRoute 自己的页面，2027 年 1 月 1 日查阅：
 
 - Lite：每月 $35.10（每名司机，按年付费；一次最多 700 个订单）
 - Pro：每月 $44.10（每名司机，按年付费；一次最多 1,000 个订单）

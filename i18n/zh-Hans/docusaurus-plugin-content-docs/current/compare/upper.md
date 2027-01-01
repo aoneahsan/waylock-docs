@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # 从 Upper Route Planner 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。面向配送团队的路线规划，按用户计价。它自己的详细说明，请看 <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>。
+查阅于 2027 年 1 月 1 日。面向配送团队的路线规划，按用户计价。它自己的详细说明，请看 <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Upper Route Planner 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Upper Route Planner 自己的页面，2027 年 1 月 1 日查阅：
 
 - Starter：每月 $50（每位用户；每条路线 250 个站点；页面显示八折后 $40）
 - Professional：每月 $60（每位用户；每条路线 500 个站点；页面显示八折后 $48）

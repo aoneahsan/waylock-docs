@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # RoadWarrior から Waylock への乗り換え
 
-2026年12月20日に確認しました。個人のドライバーとチーム向けのルートプランナー。くわしくは <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。個人のドライバーとチーム向けのルートプランナー。くわしくは <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-RoadWarrior のページから、2026年12月20日に確認した内容です。
+RoadWarrior のページから、2027年1月1日に確認した内容です。
 
 - Basic: $0（8か所まで）
-- Pro: 月 $14.99（120か所まで）
+- Pro: 月 $15（120か所まで）
 - Pro: 年 $120（120か所まで）
 - Teams: 月 $49（ドライバー1席込みの基本料金。1人追加ごとに月 $20。200か所まで）
 

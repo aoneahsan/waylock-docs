@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # Passer d’inRoute à Waylock
 
-Vérifié le 20 décembre 2026. Un planificateur d’itinéraires pour iPhone et iPad qui tient compte de la météo, du relief et des virages. Pour ses propres informations, voir <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>.
+Vérifié le 1er janvier 2027. Un planificateur d’itinéraires pour iPhone et iPad qui tient compte de la météo, du relief et des virages. Pour ses propres informations, voir <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages d’inRoute, lues le 20 décembre 2026 :
+D’après les pages d’inRoute, lues le 1er janvier 2027 :
 
 - Free : $0 (8 lieux)
 - Pro : $5.99 par mois (150 lieux)
@@ -27,7 +27,7 @@ Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille c
 **inRoute vous convient mieux si vous voulez :**
 
 - La météo et le relief le long de l’itinéraire.
-- Une formule familiale en vente aujourd’hui.
+- Sa formule familiale couvre jusqu’à six personnes pour $7.99 par mois.
 
 **Waylock a l’avantage sur :**
 

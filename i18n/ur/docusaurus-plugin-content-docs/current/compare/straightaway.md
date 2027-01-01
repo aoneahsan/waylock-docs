@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # Straightaway سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ ڈرائیوروں کے لیے راستوں کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ ڈرائیوروں کے لیے راستوں کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Straightaway کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Straightaway کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Starter: ⁦$0⁩ (زیادہ سے زیادہ 25 اسٹاپ)
 - Personal: ⁦$9.99⁩ ماہانہ (زیادہ سے زیادہ 250 اسٹاپ)

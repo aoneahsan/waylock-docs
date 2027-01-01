@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # Do Straightaway para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um app planejador de rotas para motoristas. Os detalhes estão na página do próprio <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um app planejador de rotas para motoristas. Os detalhes estão na página do próprio <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Straightaway, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Straightaway, lidas em 1º de janeiro de 2027:
 
 - Starter: $0 (Até 25 paradas)
 - Personal: $9.99 por mês (Até 250 paradas)

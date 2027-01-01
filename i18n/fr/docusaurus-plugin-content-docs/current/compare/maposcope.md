@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Passer de Maposcope à Waylock
 
-Vérifié le 20 décembre 2026. Une application d’itinéraires à plusieurs arrêts pour coursiers, sur les appareils Apple d’après sa fiche App Store. Pour ses propres informations, voir <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
+Vérifié le 1er janvier 2027. Une application d’itinéraires à plusieurs arrêts pour coursiers, sur les appareils Apple d’après sa fiche App Store. Pour ses propres informations, voir <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Maposcope, lues le 20 décembre 2026 :
+D’après les pages de Maposcope, lues le 1er janvier 2027 :
 
 - PRO : $9.99 par mois (Jusqu’à 500 arrêts)
 - PRO : $74.99 par an (Jusqu’à 500 arrêts)

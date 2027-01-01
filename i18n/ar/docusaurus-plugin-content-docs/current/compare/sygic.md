@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # الانتقال من Sygic GPS Navigation إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق ملاحة GPS يعمل بلا اتصال. راجع <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق ملاحة GPS يعمل بلا اتصال. راجع <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Sygic GPS Navigation نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Sygic GPS Navigation نفسه، كما قُرئت في 1 يناير 2027:
 
 - مجانية: €0 (بلا حد زمني، وخرائط بلا اتصال، من دون صوت ولا تعليمات انعطاف)
 - Premium+: €15.99 في السنة (بفاتورة سنوية، ويظهر مخفّضًا من 19.99 €)

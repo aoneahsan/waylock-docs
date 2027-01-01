@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # 从 Zeo Route Planner 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款带车队管理面板的司机应用。它自己的详细说明，请看 <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款带车队管理面板的司机应用。它自己的详细说明，请看 <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Zeo Route Planner 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Zeo Route Planner 自己的页面，2027 年 1 月 1 日查阅：
 
 - Fleet Management：每年 $599（每个司机席位）
 - Enterprise：仅提供报价

@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # 从 inRoute 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款 iPhone 和 iPad 上的路线规划应用，会考虑天气、海拔和弯道。它自己的详细说明，请看 <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款 iPhone 和 iPad 上的路线规划应用，会考虑天气、海拔和弯道。它自己的详细说明，请看 <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 inRoute 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 inRoute 自己的页面，2027 年 1 月 1 日查阅：
 
 - Free：$0（8 个地点）
 - Pro：每月 $5.99（150 个地点）
@@ -27,7 +27,7 @@ Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26
 **如果你想要这些，inRoute 更合适**
 
 - 沿途的天气和海拔。
-- 今天就能买到的家庭套餐。
+- 它的家庭套餐每月 $7.99，最多可供六人使用。
 
 **Waylock 更有优势的地方**
 

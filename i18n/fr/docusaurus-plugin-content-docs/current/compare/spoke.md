@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Passer de Spoke Route Planner à Waylock
 
-Vérifié le 20 décembre 2026. Un optimiseur d’itinéraires pour livreurs indépendants, anciennement Circuit Route Planner. Pour ses propres informations, voir <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
+Vérifié le 1er janvier 2027. Un optimiseur d’itinéraires pour livreurs indépendants, anciennement Circuit Route Planner. Pour ses propres informations, voir <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Spoke Route Planner, lues le 20 décembre 2026 :
+D’après les pages de Spoke Route Planner, lues le 1er janvier 2027 :
 
 - Free : $0 (Jusqu’à 10 arrêts par itinéraire)
 - Lite : $9.99 par mois (Arrêts illimités par itinéraire)

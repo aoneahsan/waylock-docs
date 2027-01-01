@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # inRoute से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। iPhone और iPad का रूट प्लानर, जो मौसम, ऊँचाई और मोड़ों का ध्यान रखता है। उसकी अपनी जानकारी <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। iPhone और iPad का रूट प्लानर, जो मौसम, ऊँचाई और मोड़ों का ध्यान रखता है। उसकी अपनी जानकारी <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-inRoute के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+inRoute के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - मुफ़्त: $0 (8 जगहें)
 - Pro: $5.99 प्रति माह (150 जगहें)
@@ -27,7 +27,7 @@ Waylock: मुफ़्त $0, Pro $9.99 प्रति माह या $99.9
 **inRoute तब बेहतर है जब आपको चाहिए:**
 
 - रूट पर मौसम और ऊँचाई।
-- परिवार का प्लान आज बिक्री पर है।
+- इसका परिवार प्लान $7.99 प्रति माह में छह लोगों तक के लिए है।
 
 **Waylock यहाँ आगे है:**
 

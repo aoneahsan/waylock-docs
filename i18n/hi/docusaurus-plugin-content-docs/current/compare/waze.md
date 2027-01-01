@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # Waze से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। ड्राइविंग ऐप, जो लोगों की दी ख़बरों से चलता है। उसकी अपनी जानकारी <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। ड्राइविंग ऐप, जो लोगों की दी ख़बरों से चलता है। उसकी अपनी जानकारी <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-20 दिसंबर 2026 को हमारे जाँचे पेजों पर Waze की कोई कीमत नहीं दिखी।
+1 जनवरी 2027 को हमारे जाँचे पेजों पर Waze की कोई कीमत नहीं दिखी।
 
 Waylock: मुफ़्त $0, Pro $9.99 प्रति माह या $99.90 सालाना। परिवार प्लान $26.97 प्रति माह से शुरू होता है। पूरी जानकारी [प्लान](https://waylock.aoneahsan.com/plans) पर है।
 

@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Moving from Routific to Waylock
 
-Checked on 20 December 2026. Route planning for delivery businesses, priced by orders. See <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> for its own details.
+Checked on 1 January 2027. Route planning for delivery businesses, priced by orders. See <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Routific's own pages, read on 20 December 2026:
+From Routific's own pages, read on 1 January 2027:
 
 - Free: $0 (Up to 100 orders a month; no SMS)
 - Paid: $150 a month (Flat, up to 1,000 orders a month)

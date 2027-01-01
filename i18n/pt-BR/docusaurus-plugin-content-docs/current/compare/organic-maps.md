@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # Do Organic Maps para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um app grátis de mapas off-line. Os detalhes estão na página do próprio <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um app grátis de mapas off-line. Os detalhes estão na página do próprio <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Organic Maps, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Organic Maps, lidas em 1º de janeiro de 2027:
 
 - App: $0 (Grátis para todos)
 

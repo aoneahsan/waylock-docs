@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # الانتقال من Routific إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تخطيط مسارات لشركات التوصيل، والسعر حسب الطلبات. راجع <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تخطيط مسارات لشركات التوصيل، والسعر حسب الطلبات. راجع <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Routific نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Routific نفسه، كما قُرئت في 1 يناير 2027:
 
 - مجانية: $0 (حتى 100 طلب في الشهر، بلا رسائل SMS)
 - مدفوعة: $150 في الشهر (سعر ثابت، حتى 1,000 طلب في الشهر)

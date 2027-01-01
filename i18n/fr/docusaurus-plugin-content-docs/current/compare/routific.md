@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Passer de Routific à Waylock
 
-Vérifié le 20 décembre 2026. La planification d’itinéraires pour les entreprises de livraison, au prix par commandes. Pour ses propres informations, voir <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
+Vérifié le 1er janvier 2027. La planification d’itinéraires pour les entreprises de livraison, au prix par commandes. Pour ses propres informations, voir <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Routific, lues le 20 décembre 2026 :
+D’après les pages de Routific, lues le 1er janvier 2027 :
 
 - Free : $0 (Jusqu’à 100 commandes par mois ; sans SMS)
 - Paid : $150 par mois (Forfait, jusqu’à 1 000 commandes par mois)

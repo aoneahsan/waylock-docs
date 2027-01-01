@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Spoke Route Planner から Waylock への乗り換え
 
-2026年12月20日に確認しました。個人の配達ドライバー向けのルート最適化アプリ。以前の名前は Circuit Route Planner です。くわしくは <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。個人の配達ドライバー向けのルート最適化アプリ。以前の名前は Circuit Route Planner です。くわしくは <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Spoke Route Planner のページから、2026年12月20日に確認した内容です。
+Spoke Route Planner のページから、2027年1月1日に確認した内容です。
 
 - Free: $0（1ルート10か所まで）
 - Lite: 月 $9.99（1ルートの停車地は無制限）

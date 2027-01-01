@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # Moving from Zeo Route Planner to Waylock
 
-Checked on 20 December 2026. A driver app with a fleet dashboard. See <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> for its own details.
+Checked on 1 January 2027. A driver app with a fleet dashboard. See <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Zeo Route Planner's own pages, read on 20 December 2026:
+From Zeo Route Planner's own pages, read on 1 January 2027:
 
 - Fleet Management: $599 a year (Per driver seat)
 - Enterprise: Quote only

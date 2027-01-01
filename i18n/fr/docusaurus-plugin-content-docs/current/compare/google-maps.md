@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Passer de Google Maps à Waylock
 
-Vérifié le 20 décembre 2026. L’application de cartes et d’itinéraires de Google, celle sur laquelle Waylock est bâti. Pour ses propres informations, voir <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
+Vérifié le 1er janvier 2027. L’application de cartes et d’itinéraires de Google, celle sur laquelle Waylock est bâti. Pour ses propres informations, voir <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Google Maps, lues le 20 décembre 2026 :
+D’après les pages de Google Maps, lues le 1er janvier 2027 :
 
 - Application : $0 (Jusqu’à 9 arrêts, destination finale comprise)
 

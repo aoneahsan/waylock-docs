@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # الانتقال من Spoke Route Planner إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. أداة لتحسين المسارات لسائقي التوصيل الأفراد، وكان اسمها Circuit Route Planner. راجع <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. أداة لتحسين المسارات لسائقي التوصيل الأفراد، وكان اسمها Circuit Route Planner. راجع <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Spoke Route Planner نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Spoke Route Planner نفسه، كما قُرئت في 1 يناير 2027:
 
 - مجانية: $0 (حتى 10 محطات في المسار)
 - Lite: $9.99 في الشهر (محطات غير محدودة في المسار)

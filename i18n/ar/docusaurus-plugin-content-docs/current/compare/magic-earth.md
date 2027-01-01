@@ -9,11 +9,11 @@ slug: /compare/magic-earth
 
 # الانتقال من Magic Earth إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق ملاحة يعمل بلا اتصال مع ترخيص Premium مدفوع. راجع <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق ملاحة يعمل بلا اتصال مع ترخيص Premium مدفوع. راجع <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-لا يعرض Magic Earth أي سعر في الصفحات التي راجعناها في 20 ديسمبر 2026.
+لا يعرض Magic Earth أي سعر في الصفحات التي راجعناها في 1 يناير 2027.
 
 أما Waylock: فالمجانية بسعر $0، وPro بسعر $9.99 في الشهر أو $99.90 في السنة. وتبدأ العائلية من $26.97 في الشهر. التفاصيل في صفحة [الباقات](https://waylock.aoneahsan.com/plans).
 

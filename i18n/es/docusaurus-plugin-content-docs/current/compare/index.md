@@ -9,7 +9,7 @@ slug: /compare
 
 # Cambiarse a Waylock desde otra app
 
-Revisado el 20 de diciembre de 2026. Cada página dice en qué se diferencian las dos apps y por dónde empezar aquí. La [comparación completa](https://waylock.aoneahsan.com/compare) tiene los precios y las filas de funciones.
+Revisado el 1 de enero de 2027. Cada página dice en qué se diferencian las dos apps y por dónde empezar aquí. La [comparación completa](https://waylock.aoneahsan.com/compare) tiene los precios y las filas de funciones.
 
 ## Planificadores de rutas de entrega {/* #delivery-route-planners */}
 

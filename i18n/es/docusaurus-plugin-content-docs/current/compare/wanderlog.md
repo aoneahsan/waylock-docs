@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # Cambiarse de Wanderlog a Waylock
 
-Revisado el 20 de diciembre de 2026. Una app de itinerarios de viaje con rutas, paradas, alojamiento y presupuestos. Mira los detalles en la página de <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink>.
+Revisado el 1 de enero de 2027. Una app de itinerarios de viaje con rutas, paradas, alojamiento y presupuestos. Mira los detalles en la página de <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Wanderlog no muestra ningún precio en las páginas que revisamos el 20 de diciembre de 2026.
+Wanderlog no muestra ningún precio en las páginas que revisamos el 1 de enero de 2027.
 
 Waylock: Gratis cuesta $0 y Pro cuesta $9.99 al mes o $99.90 al año. Familia empieza en $26.97 al mes. Los detalles están en [Planes](https://waylock.aoneahsan.com/plans).
 

@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # الانتقال من Waze إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق قيادة يعتمد على بلاغات المستخدمين. راجع <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق قيادة يعتمد على بلاغات المستخدمين. راجع <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-لا يعرض Waze أي سعر في الصفحات التي راجعناها في 20 ديسمبر 2026.
+لا يعرض Waze أي سعر في الصفحات التي راجعناها في 1 يناير 2027.
 
 أما Waylock: فالمجانية بسعر $0، وPro بسعر $9.99 في الشهر أو $99.90 في السنة. وتبدأ العائلية من $26.97 في الشهر. التفاصيل في صفحة [الباقات](https://waylock.aoneahsan.com/plans).
 

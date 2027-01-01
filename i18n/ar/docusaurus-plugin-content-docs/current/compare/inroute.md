@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # الانتقال من inRoute إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. مخطط مسارات لأجهزة iPhone وiPad يراعي الطقس والارتفاع والمنحنيات. راجع <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. مخطط مسارات لأجهزة iPhone وiPad يراعي الطقس والارتفاع والمنحنيات. راجع <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات inRoute نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات inRoute نفسه، كما قُرئت في 1 يناير 2027:
 
 - مجانية: $0 (8 مواقع)
 - Pro: $5.99 في الشهر (150 موقعًا)
@@ -27,7 +27,7 @@ slug: /compare/inroute
 **inRoute أنسب لك إن أردت:**
 
 - الطقس والارتفاع على طول المسار.
-- باقة عائلية معروضة للبيع اليوم.
+- باقتها العائلية تغطي حتى ستة أشخاص مقابل $7.99 في الشهر.
 
 **يتقدم Waylock في:**
 

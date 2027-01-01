@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Do Google Maps para o Waylock
 
-Conferido em 20 de dezembro de 2026. O app de mapas e trajetos do próprio Google, sobre o qual o Waylock é feito. Os detalhes estão na página do próprio <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
+Conferido em 1º de janeiro de 2027. O app de mapas e trajetos do próprio Google, sobre o qual o Waylock é feito. Os detalhes estão na página do próprio <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Google Maps, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Google Maps, lidas em 1º de janeiro de 2027:
 
 - App: $0 (Até 9 paradas, com o destino final incluído)
 

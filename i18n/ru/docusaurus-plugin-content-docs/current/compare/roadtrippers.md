@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Переход с Roadtrippers на Waylock
 
-Проверено 20 декабря 2026 г. Планировщик автопутешествий, который советует, что посмотреть по пути. Подробности на сайте <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>.
+Проверено 1 января 2027 г. Планировщик автопутешествий, который советует, что посмотреть по пути. Подробности на сайте <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Roadtrippers, прочитанных 20 декабря 2026 г.:
+С собственных страниц Roadtrippers, прочитанных 1 января 2027 г.:
 
 - Free: $0 (3 остановки на поездку)
 - Basic: $35.99 в год (20 остановок на поездку; или $11.99 в месяц)

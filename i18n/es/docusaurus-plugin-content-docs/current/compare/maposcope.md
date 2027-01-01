@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Cambiarse de Maposcope a Waylock
 
-Revisado el 20 de diciembre de 2026. Una app de rutas con varias paradas para mensajeros, en dispositivos Apple según su ficha de la App Store. Mira los detalles en la página de <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
+Revisado el 1 de enero de 2027. Una app de rutas con varias paradas para mensajeros, en dispositivos Apple según su ficha de la App Store. Mira los detalles en la página de <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de Maposcope, leídas el 20 de diciembre de 2026:
+Según las propias páginas de Maposcope, leídas el 1 de enero de 2027:
 
 - PRO: $9.99 al mes (Hasta 500 paradas)
 - PRO: $74.99 al año (Hasta 500 paradas)

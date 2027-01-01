@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # Переход с Furkot на Waylock
 
-Проверено 20 декабря 2026 г. Планировщик автопутешествий, который предлагает ночёвки, исходя из ваших дневных пределов. Подробности на сайте <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>.
+Проверено 1 января 2027 г. Планировщик автопутешествий, который предлагает ночёвки, исходя из ваших дневных пределов. Подробности на сайте <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-На страницах Furkot, которые мы проверили 20 декабря 2026 г., цена не указана.
+На страницах Furkot, которые мы проверили 1 января 2027 г., цена не указана.
 
 Waylock: Бесплатный стоит $0, Pro стоит $9.99 в месяц или $99.90 в год. Семейный начинается от $26.97 в месяц. Подробности на странице [тарифов](https://waylock.aoneahsan.com/plans).
 

@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # الانتقال من Zeo Route Planner إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق للسائق مع لوحة تحكم للأسطول. راجع <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق للسائق مع لوحة تحكم للأسطول. راجع <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Zeo Route Planner نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Zeo Route Planner نفسه، كما قُرئت في 1 يناير 2027:
 
 - Fleet Management: $599 في السنة (لكل مقعد سائق)
 - Enterprise: بعرض سعر فقط

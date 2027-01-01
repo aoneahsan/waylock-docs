@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # Переход с Waze на Waylock
 
-Проверено 20 декабря 2026 г. Приложение для водителей, в котором о дороге сообщает сообщество. Подробности на сайте <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>.
+Проверено 1 января 2027 г. Приложение для водителей, в котором о дороге сообщает сообщество. Подробности на сайте <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-На страницах Waze, которые мы проверили 20 декабря 2026 г., цена не указана.
+На страницах Waze, которые мы проверили 1 января 2027 г., цена не указана.
 
 Waylock: Бесплатный стоит $0, Pro стоит $9.99 в месяц или $99.90 в год. Семейный начинается от $26.97 в месяц. Подробности на странице [тарифов](https://waylock.aoneahsan.com/plans).
 

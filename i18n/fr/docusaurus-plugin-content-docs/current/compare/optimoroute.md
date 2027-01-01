@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # Passer d’OptimoRoute à Waylock
 
-Vérifié le 20 décembre 2026. La planification d’itinéraires et d’horaires pour les flottes, au prix par conducteur. Pour ses propres informations, voir <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
+Vérifié le 1er janvier 2027. La planification d’itinéraires et d’horaires pour les flottes, au prix par conducteur. Pour ses propres informations, voir <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages d’OptimoRoute, lues le 20 décembre 2026 :
+D’après les pages d’OptimoRoute, lues le 1er janvier 2027 :
 
 - Lite : $35.10 par mois (Par conducteur, facturé à l’année ; jusqu’à 700 commandes à la fois)
 - Pro : $44.10 par mois (Par conducteur, facturé à l’année ; jusqu’à 1 000 commandes à la fois)

@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Routific سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ ڈیلیوری کے کاروبار کے لیے راستوں کی منصوبہ بندی، قیمت آرڈرز کے حساب سے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ ڈیلیوری کے کاروبار کے لیے راستوں کی منصوبہ بندی، قیمت آرڈرز کے حساب سے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Routific کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Routific کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Free: ⁦$0⁩ (ایک مہینے میں زیادہ سے زیادہ 100 آرڈر؛ SMS نہیں)
 - Paid: ⁦$150⁩ ماہانہ (ایک ہی قیمت، ایک مہینے میں زیادہ سے زیادہ 1,000 آرڈر)

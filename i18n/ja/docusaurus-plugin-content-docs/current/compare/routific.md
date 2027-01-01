@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Routific から Waylock への乗り換え
 
-2026年12月20日に確認しました。配達会社向けのルート計画。料金は注文数で決まります。くわしくは <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。配達会社向けのルート計画。料金は注文数で決まります。くわしくは <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Routific のページから、2026年12月20日に確認した内容です。
+Routific のページから、2027年1月1日に確認した内容です。
 
 - Free: $0（月100件の注文まで、SMS なし）
 - Paid: 月 $150（定額、月1,000件の注文まで）

@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # Wanderlog से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। यात्रा कार्यक्रम का ऐप, जिसमें रूट, स्टॉप, ठहरने की जगह और बजट हैं। उसकी अपनी जानकारी <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। यात्रा कार्यक्रम का ऐप, जिसमें रूट, स्टॉप, ठहरने की जगह और बजट हैं। उसकी अपनी जानकारी <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-20 दिसंबर 2026 को हमारे जाँचे पेजों पर Wanderlog की कोई कीमत नहीं दिखी।
+1 जनवरी 2027 को हमारे जाँचे पेजों पर Wanderlog की कोई कीमत नहीं दिखी।
 
 Waylock: मुफ़्त $0, Pro $9.99 प्रति माह या $99.90 सालाना। परिवार प्लान $26.97 प्रति माह से शुरू होता है। पूरी जानकारी [प्लान](https://waylock.aoneahsan.com/plans) पर है।
 

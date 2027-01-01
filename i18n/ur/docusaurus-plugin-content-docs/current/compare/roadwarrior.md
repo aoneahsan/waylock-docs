@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # RoadWarrior سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ اکیلے ڈرائیوروں اور ٹیموں کے لیے راستوں کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ اکیلے ڈرائیوروں اور ٹیموں کے لیے راستوں کی ایپ۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-RoadWarrior کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+RoadWarrior کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Basic: ⁦$0⁩ (زیادہ سے زیادہ 8 اسٹاپ)
-- Pro: ⁦$14.99⁩ ماہانہ (زیادہ سے زیادہ 120 اسٹاپ)
+- Pro: ⁦$15⁩ ماہانہ (زیادہ سے زیادہ 120 اسٹاپ)
 - Pro: ⁦$120⁩ سالانہ (زیادہ سے زیادہ 120 اسٹاپ)
 - Teams: ⁦$49⁩ ماہانہ (بنیادی قیمت ایک ڈرائیور کی نشست کے ساتھ؛ ہر مزید ڈرائیور کے ⁦$20⁩ ماہانہ؛ زیادہ سے زیادہ 200 اسٹاپ)
 

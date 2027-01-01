@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # الانتقال من MyRouteOnline إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تخطيط مسارات على الويب، يُدفع ثمنه برصيد من العناوين. راجع <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تخطيط مسارات على الويب، يُدفع ثمنه برصيد من العناوين. راجع <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات MyRouteOnline نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات MyRouteOnline نفسه، كما قُرئت في 1 يناير 2027:
 
 - Basic: $19 في الشهر (رصيد 50 عنوانًا)
 - Classic: $49 في الشهر (رصيد 500 عنوان)

@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # Passer de Route4Me à Waylock
 
-Vérifié le 20 décembre 2026. Un logiciel de planification d’itinéraires pour entreprises, avec une application à part pour les conducteurs. Pour ses propres informations, voir <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>.
+Vérifié le 1er janvier 2027. Un logiciel de planification d’itinéraires pour entreprises, avec une application à part pour les conducteurs. Pour ses propres informations, voir <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de Route4Me, lues le 20 décembre 2026 :
+D’après les pages de Route4Me, lues le 1er janvier 2027 :
 
 - Route Optimization : Sur devis
 - Business Optimization : Sur devis

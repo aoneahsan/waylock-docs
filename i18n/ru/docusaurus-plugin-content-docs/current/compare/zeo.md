@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # Переход с Zeo Route Planner на Waylock
 
-Проверено 20 декабря 2026 г. Приложение для водителя с панелью управления автопарком. Подробности на сайте <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>.
+Проверено 1 января 2027 г. Приложение для водителя с панелью управления автопарком. Подробности на сайте <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Zeo Route Planner, прочитанных 20 декабря 2026 г.:
+С собственных страниц Zeo Route Planner, прочитанных 1 января 2027 г.:
 
 - Fleet Management: $599 в год (За место водителя)
 - Enterprise: цена по запросу

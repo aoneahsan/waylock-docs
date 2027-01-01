@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # 从 Sygic GPS Navigation 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款可离线使用的 GPS 导航应用。它自己的详细说明，请看 <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款可离线使用的 GPS 导航应用。它自己的详细说明，请看 <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Sygic GPS Navigation 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Sygic GPS Navigation 自己的页面，2027 年 1 月 1 日查阅：
 
 - Free：€0（没有时间限制；离线地图，不含语音和转弯指引）
 - Premium+：每年 €15.99（按年付费；页面显示由 19.99 € 降价）

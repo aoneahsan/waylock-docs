@@ -9,11 +9,11 @@ slug: /compare/inroute
 
 # inRoute から Waylock への乗り換え
 
-2026年12月20日に確認しました。天気、標高、カーブを考えに入れる、iPhone と iPad 用のルートプランナー。くわしくは <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。天気、標高、カーブを考えに入れる、iPhone と iPad 用のルートプランナー。くわしくは <NewTabLink href="https://apps.apple.com/app/id703796787" rel="noopener noreferrer nofollow">inRoute</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-inRoute のページから、2026年12月20日に確認した内容です。
+inRoute のページから、2027年1月1日に確認した内容です。
 
 - Free: $0（8地点）
 - Pro: 月 $5.99（150地点）
@@ -27,7 +27,7 @@ Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 で�
 **inRoute のほうが合うのは、次を求める場合です。**
 
 - ルート沿いの天気と標高。
-- 家族用プランをすでに販売中。
+- 家族用プランは、月 $7.99 で6人まで使えます。
 
 **Waylock が優れている点:**
 

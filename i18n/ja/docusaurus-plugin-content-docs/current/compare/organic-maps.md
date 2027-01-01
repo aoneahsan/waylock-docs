@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # Organic Maps から Waylock への乗り換え
 
-2026年12月20日に確認しました。無料のオフライン地図アプリ。くわしくは <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。無料のオフライン地図アプリ。くわしくは <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Organic Maps のページから、2026年12月20日に確認した内容です。
+Organic Maps のページから、2027年1月1日に確認した内容です。
 
 - アプリ: $0（誰でも無料）
 

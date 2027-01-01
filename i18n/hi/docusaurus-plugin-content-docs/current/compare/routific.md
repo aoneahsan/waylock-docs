@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Routific से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। डिलीवरी कारोबारों के लिए रूट की योजना, कीमत ऑर्डर के हिसाब से। उसकी अपनी जानकारी <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। डिलीवरी कारोबारों के लिए रूट की योजना, कीमत ऑर्डर के हिसाब से। उसकी अपनी जानकारी <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Routific के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Routific के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - मुफ़्त: $0 (महीने में 100 ऑर्डर तक; SMS नहीं)
 - पैसे वाला प्लान: $150 प्रति माह (एक तय कीमत, महीने में 1,000 ऑर्डर तक)

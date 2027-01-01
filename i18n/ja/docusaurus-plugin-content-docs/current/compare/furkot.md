@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # Furkot から Waylock への乗り換え
 
-2026年12月20日に確認しました。1日に走れる上限から、泊まる場所を提案するドライブ旅行のプランナー。くわしくは <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。1日に走れる上限から、泊まる場所を提案するドライブ旅行のプランナー。くわしくは <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-2026年12月20日に確認した Furkot のページに、価格の表示はありません。
+2027年1月1日に確認した Furkot のページに、価格の表示はありません。
 
 Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からです。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
 

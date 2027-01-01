@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # 从 Roadtrippers 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款自驾行程规划工具，会推荐沿途值得看的地方。它自己的详细说明，请看 <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款自驾行程规划工具，会推荐沿途值得看的地方。它自己的详细说明，请看 <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Roadtrippers 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Roadtrippers 自己的页面，2027 年 1 月 1 日查阅：
 
 - Free：$0（每次行程 3 个站点）
 - Basic：每年 $35.99（每次行程 20 个站点；或每月 $11.99）

@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # الانتقال من Upper Route Planner إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تخطيط مسارات لفرق التوصيل، والسعر لكل مستخدم. راجع <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تخطيط مسارات لفرق التوصيل، والسعر لكل مستخدم. راجع <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Upper Route Planner نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Upper Route Planner نفسه، كما قُرئت في 1 يناير 2027:
 
 - Starter: $50 في الشهر (لكل مستخدم، 250 محطة في المسار، ويظهر بسعر $40 بعد خصم 20%)
 - Professional: $60 في الشهر (لكل مستخدم، 500 محطة في المسار، ويظهر بسعر $48 بعد خصم 20%)

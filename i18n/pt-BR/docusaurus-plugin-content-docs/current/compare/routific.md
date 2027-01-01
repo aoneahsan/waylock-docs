@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # Do Routific para o Waylock
 
-Conferido em 20 de dezembro de 2026. Planejamento de rotas para empresas de entrega, com preço por pedidos. Os detalhes estão na página do próprio <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Planejamento de rotas para empresas de entrega, com preço por pedidos. Os detalhes estão na página do próprio <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Routific, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Routific, lidas em 1º de janeiro de 2027:
 
 - Grátis: $0 (Até 100 pedidos por mês; sem SMS)
 - Pago: $150 por mês (Valor fixo, até 1.000 pedidos por mês)

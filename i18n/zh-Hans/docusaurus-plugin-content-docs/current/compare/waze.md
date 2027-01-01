@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # 从 Waze 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款由司机社区上报路况的驾驶应用。它自己的详细说明，请看 <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款由司机社区上报路况的驾驶应用。它自己的详细说明，请看 <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-我们在 2026 年 12 月 20 日查看的页面上，Waze 没有标出价格。
+我们在 2027 年 1 月 1 日查看的页面上，Waze 没有标出价格。
 
 Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 

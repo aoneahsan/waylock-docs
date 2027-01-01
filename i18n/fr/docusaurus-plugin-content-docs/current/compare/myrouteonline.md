@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # Passer de MyRouteOnline à Waylock
 
-Vérifié le 20 décembre 2026. La planification d’itinéraires sur le web, payée en crédits d’adresses. Pour ses propres informations, voir <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
+Vérifié le 1er janvier 2027. La planification d’itinéraires sur le web, payée en crédits d’adresses. Pour ses propres informations, voir <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-D’après les pages de MyRouteOnline, lues le 20 décembre 2026 :
+D’après les pages de MyRouteOnline, lues le 1er janvier 2027 :
 
 - Basic : $19 par mois (50 crédits d’adresses)
 - Classic : $49 par mois (500 crédits d’adresses)

@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Do Sygic GPS Navigation para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um app de navegação por GPS que funciona sem internet. Os detalhes estão na página do próprio <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um app de navegação por GPS que funciona sem internet. Os detalhes estão na página do próprio <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Sygic GPS Navigation, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Sygic GPS Navigation, lidas em 1º de janeiro de 2027:
 
 - Grátis: €0 (Sem limite de tempo; mapas off-line, sem voz nem instruções de curva)
 - Premium+: €15.99 por ano (Cobrado por ano; aparece com desconto, de 19.99 €)

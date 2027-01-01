@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # الانتقال من Route4Me إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. برنامج لتخطيط المسارات للشركات، مع تطبيق منفصل للسائق. راجع <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. برنامج لتخطيط المسارات للشركات، مع تطبيق منفصل للسائق. راجع <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Route4Me نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Route4Me نفسه، كما قُرئت في 1 يناير 2027:
 
 - Route Optimization: بعرض سعر فقط
 - Business Optimization: بعرض سعر فقط

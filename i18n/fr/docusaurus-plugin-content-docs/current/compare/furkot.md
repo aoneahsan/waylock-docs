@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # Passer de Furkot à Waylock
 
-Vérifié le 20 décembre 2026. Un planificateur de voyages en voiture qui propose des étapes pour la nuit selon vos limites de la journée. Pour ses propres informations, voir <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>.
+Vérifié le 1er janvier 2027. Un planificateur de voyages en voiture qui propose des étapes pour la nuit selon vos limites de la journée. Pour ses propres informations, voir <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-Furkot n’affiche aucun prix sur les pages que nous avons vérifiées le 20 décembre 2026.
+Furkot n’affiche aucun prix sur les pages que nous avons vérifiées le 1er janvier 2027.
 
 Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 

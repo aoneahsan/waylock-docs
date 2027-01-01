@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # Moving from Route4Me to Waylock
 
-Checked on 20 December 2026. Route planning software for businesses, with a separate driver app. See <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> for its own details.
+Checked on 1 January 2027. Route planning software for businesses, with a separate driver app. See <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Route4Me's own pages, read on 20 December 2026:
+From Route4Me's own pages, read on 1 January 2027:
 
 - Route Optimization: Quote only
 - Business Optimization: Quote only

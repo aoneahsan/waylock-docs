@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # الانتقال من Roadtrippers إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. مخطط رحلات بالسيارة يوصي بأماكن تستحق المشاهدة على طول مسارك. راجع <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. مخطط رحلات بالسيارة يوصي بأماكن تستحق المشاهدة على طول مسارك. راجع <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Roadtrippers نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Roadtrippers نفسه، كما قُرئت في 1 يناير 2027:
 
 - مجانية: $0 (3 محطات في الرحلة)
 - Basic: $35.99 في السنة (20 محطة في الرحلة، أو $11.99 في الشهر)

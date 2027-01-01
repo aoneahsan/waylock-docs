@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # Переход с Wanderlog на Waylock
 
-Проверено 20 декабря 2026 г. Приложение для плана путешествия: маршруты, остановки, жильё и бюджет. Подробности на сайте <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink>.
+Проверено 1 января 2027 г. Приложение для плана путешествия: маршруты, остановки, жильё и бюджет. Подробности на сайте <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-На страницах Wanderlog, которые мы проверили 20 декабря 2026 г., цена не указана.
+На страницах Wanderlog, которые мы проверили 1 января 2027 г., цена не указана.
 
 Waylock: Бесплатный стоит $0, Pro стоит $9.99 в месяц или $99.90 в год. Семейный начинается от $26.97 в месяц. Подробности на странице [тарифов](https://waylock.aoneahsan.com/plans).
 

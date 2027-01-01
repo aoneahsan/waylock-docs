@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # 从 MyRouteOnline 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。网页上的路线规划工具，按地址点数付费。它自己的详细说明，请看 <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>。
+查阅于 2027 年 1 月 1 日。网页上的路线规划工具，按地址点数付费。它自己的详细说明，请看 <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 MyRouteOnline 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 MyRouteOnline 自己的页面，2027 年 1 月 1 日查阅：
 
 - Basic：每月 $19（50 个地址点数）
 - Classic：每月 $49（500 个地址点数）

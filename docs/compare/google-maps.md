@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Moving from Google Maps to Waylock
 
-Checked on 20 December 2026. Google's own map and directions app, and what Waylock is built over. See <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> for its own details.
+Checked on 1 January 2027. Google's own map and directions app, and what Waylock is built over. See <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Google Maps's own pages, read on 20 December 2026:
+From Google Maps's own pages, read on 1 January 2027:
 
 - App: $0 (Up to 9 stops, final destination included)
 

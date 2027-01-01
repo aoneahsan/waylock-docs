@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # Do Upper Route Planner para o Waylock
 
-Conferido em 20 de dezembro de 2026. Planejamento de rotas para equipes de entrega, com preço por usuário. Os detalhes estão na página do próprio <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Planejamento de rotas para equipes de entrega, com preço por usuário. Os detalhes estão na página do próprio <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Upper Route Planner, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Upper Route Planner, lidas em 1º de janeiro de 2027:
 
 - Starter: $50 por mês (Por usuário; 250 paradas por rota; aparece a $40 com 20% de desconto)
 - Professional: $60 por mês (Por usuário; 500 paradas por rota; aparece a $48 com 20% de desconto)

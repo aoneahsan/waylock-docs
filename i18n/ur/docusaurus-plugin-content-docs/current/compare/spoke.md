@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Spoke Route Planner سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ ڈیلیوری کے اکیلے ڈرائیوروں کے لیے راستوں کی بہترین ترتیب نکالنے والی ایپ، جس کا پہلا نام Circuit Route Planner تھا۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ ڈیلیوری کے اکیلے ڈرائیوروں کے لیے راستوں کی بہترین ترتیب نکالنے والی ایپ، جس کا پہلا نام Circuit Route Planner تھا۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Spoke Route Planner کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Spoke Route Planner کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Free: ⁦$0⁩ (ایک راستے میں زیادہ سے زیادہ 10 اسٹاپ)
 - Lite: ⁦$9.99⁩ ماہانہ (ایک راستے میں لامحدود اسٹاپ)

@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # 从 RoadWarrior 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款供单个司机和团队使用的路线规划工具。它自己的详细说明，请看 <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款供单个司机和团队使用的路线规划工具。它自己的详细说明，请看 <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 RoadWarrior 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 RoadWarrior 自己的页面，2027 年 1 月 1 日查阅：
 
 - Basic：$0（最多 8 个站点）
-- Pro：每月 $14.99（最多 120 个站点）
+- Pro：每月 $15（最多 120 个站点）
 - Pro：每年 $120（最多 120 个站点）
 - Teams：每月 $49（基础价格，含一个司机席位；每增加一名司机每月 $20；最多 200 个站点）
 

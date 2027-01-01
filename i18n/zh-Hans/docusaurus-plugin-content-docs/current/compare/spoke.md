@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # 从 Spoke Route Planner 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款供单个配送司机使用的路线优化工具，前身是 Circuit Route Planner。它自己的详细说明，请看 <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款供单个配送司机使用的路线优化工具，前身是 Circuit Route Planner。它自己的详细说明，请看 <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Spoke Route Planner 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Spoke Route Planner 自己的页面，2027 年 1 月 1 日查阅：
 
 - Free：$0（每条路线最多 10 个站点）
 - Lite：每月 $9.99（每条路线站点不限）

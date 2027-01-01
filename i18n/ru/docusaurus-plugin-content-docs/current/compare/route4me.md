@@ -9,11 +9,11 @@ slug: /compare/route4me
 
 # Переход с Route4Me на Waylock
 
-Проверено 20 декабря 2026 г. Программа планирования маршрутов для бизнеса с отдельным приложением для водителей. Подробности на сайте <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>.
+Проверено 1 января 2027 г. Программа планирования маршрутов для бизнеса с отдельным приложением для водителей. Подробности на сайте <NewTabLink href="https://route4me.com" rel="noopener noreferrer nofollow">Route4Me</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Route4Me, прочитанных 20 декабря 2026 г.:
+С собственных страниц Route4Me, прочитанных 1 января 2027 г.:
 
 - Route Optimization: цена по запросу
 - Business Optimization: цена по запросу

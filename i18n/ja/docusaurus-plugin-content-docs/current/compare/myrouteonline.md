@@ -9,11 +9,11 @@ slug: /compare/myrouteonline
 
 # MyRouteOnline から Waylock への乗り換え
 
-2026年12月20日に確認しました。住所クレジットを買って使う、ウェブのルート計画。くわしくは <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。住所クレジットを買って使う、ウェブのルート計画。くわしくは <NewTabLink href="https://www.myrouteonline.com" rel="noopener noreferrer nofollow">MyRouteOnline</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-MyRouteOnline のページから、2026年12月20日に確認した内容です。
+MyRouteOnline のページから、2027年1月1日に確認した内容です。
 
 - Basic: 月 $19（住所クレジット50件）
 - Classic: 月 $49（住所クレジット500件）

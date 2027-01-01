@@ -9,11 +9,11 @@ slug: /compare/osmand
 
 # Passer d’OsmAnd à Waylock
 
-Vérifié le 20 décembre 2026. Une application de cartes et de navigation hors ligne, bâtie sur OpenStreetMap. Pour ses propres informations, voir <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink>.
+Vérifié le 1er janvier 2027. Une application de cartes et de navigation hors ligne, bâtie sur OpenStreetMap. Pour ses propres informations, voir <NewTabLink href="https://osmand.net" rel="noopener noreferrer nofollow">OsmAnd</NewTabLink>.
 
 ## Combien coûte chacun ? {/* #what-does-each-cost */}
 
-OsmAnd n’affiche aucun prix sur les pages que nous avons vérifiées le 20 décembre 2026.
+OsmAnd n’affiche aucun prix sur les pages que nous avons vérifiées le 1er janvier 2027.
 
 Waylock : Gratuit est à $0, Pro à $9.99 par mois ou $99.90 par an. Famille commence à $26.97 par mois. Le détail est sur la page [Formules](https://waylock.aoneahsan.com/plans).
 

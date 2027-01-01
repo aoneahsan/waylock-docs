@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # OptimoRoute سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ گاڑیوں کے بیڑوں کے لیے راستے اور شیڈول کی منصوبہ بندی، قیمت فی ڈرائیور۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ گاڑیوں کے بیڑوں کے لیے راستے اور شیڈول کی منصوبہ بندی، قیمت فی ڈرائیور۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-OptimoRoute کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+OptimoRoute کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Lite: ⁦$35.10⁩ ماہانہ (فی ڈرائیور، سالانہ بل؛ ایک وقت میں زیادہ سے زیادہ 700 آرڈر)
 - Pro: ⁦$44.10⁩ ماہانہ (فی ڈرائیور، سالانہ بل؛ ایک وقت میں زیادہ سے زیادہ 1,000 آرڈر)

@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Переход с Sygic GPS Navigation на Waylock
 
-Проверено 20 декабря 2026 г. Приложение GPS-навигации, которое работает без сети. Подробности на сайте <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
+Проверено 1 января 2027 г. Приложение GPS-навигации, которое работает без сети. Подробности на сайте <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Sygic GPS Navigation, прочитанных 20 декабря 2026 г.:
+С собственных страниц Sygic GPS Navigation, прочитанных 1 января 2027 г.:
 
 - Free: €0 (Без ограничения по времени; карты без сети, без голоса и указаний о поворотах)
 - Premium+: €15.99 в год (При оплате за год; показана цена со скидкой с 19.99 €)

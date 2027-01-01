@@ -9,11 +9,11 @@ slug: /compare/wanderlog
 
 # Wanderlog から Waylock への乗り換え
 
-2026年12月20日に確認しました。ルート、停車地、宿、予算をまとめる旅程表アプリ。くわしくは <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。ルート、停車地、宿、予算をまとめる旅程表アプリ。くわしくは <NewTabLink href="https://wanderlog.com/road-trip-planner" rel="noopener noreferrer nofollow">Wanderlog</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-2026年12月20日に確認した Wanderlog のページに、価格の表示はありません。
+2027年1月1日に確認した Wanderlog のページに、価格の表示はありません。
 
 Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からです。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
 

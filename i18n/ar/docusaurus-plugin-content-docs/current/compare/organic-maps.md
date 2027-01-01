@@ -9,11 +9,11 @@ slug: /compare/organic-maps
 
 # الانتقال من Organic Maps إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق خرائط مجاني يعمل بلا اتصال. راجع <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق خرائط مجاني يعمل بلا اتصال. راجع <NewTabLink href="https://organicmaps.app" rel="noopener noreferrer nofollow">Organic Maps</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Organic Maps نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Organic Maps نفسه، كما قُرئت في 1 يناير 2027:
 
 - التطبيق: $0 (مجاني للجميع)
 

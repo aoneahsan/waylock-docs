@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Do Spoke Route Planner para o Waylock
 
-Conferido em 20 de dezembro de 2026. Um otimizador de rotas para entregadores autônomos, antes chamado Circuit Route Planner. Os detalhes estão na página do próprio <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
+Conferido em 1º de janeiro de 2027. Um otimizador de rotas para entregadores autônomos, antes chamado Circuit Route Planner. Os detalhes estão na página do próprio <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
 
 ## Quanto custa cada um? {/* #what-does-each-cost */}
 
-Das próprias páginas do Spoke Route Planner, lidas em 20 de dezembro de 2026:
+Das próprias páginas do Spoke Route Planner, lidas em 1º de janeiro de 2027:
 
 - Grátis: $0 (Até 10 paradas por rota)
 - Lite: $9.99 por mês (Paradas ilimitadas por rota)

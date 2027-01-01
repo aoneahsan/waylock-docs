@@ -9,11 +9,11 @@ slug: /compare/routific
 
 # 从 Routific 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。面向配送企业的路线规划，按订单计价。它自己的详细说明，请看 <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>。
+查阅于 2027 年 1 月 1 日。面向配送企业的路线规划，按订单计价。它自己的详细说明，请看 <NewTabLink href="https://www.routific.com" rel="noopener noreferrer nofollow">Routific</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-以下来自 Routific 自己的页面，2026 年 12 月 20 日查阅：
+以下来自 Routific 自己的页面，2027 年 1 月 1 日查阅：
 
 - Free：$0（每月最多 100 个订单；无短信）
 - Paid：每月 $150（固定价格，每月最多 1,000 个订单）

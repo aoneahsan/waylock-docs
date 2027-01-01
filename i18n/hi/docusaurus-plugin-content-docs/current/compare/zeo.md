@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # Zeo Route Planner से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। ड्राइवर ऐप, साथ में गाड़ियों के बेड़े का डैशबोर्ड। उसकी अपनी जानकारी <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। ड्राइवर ऐप, साथ में गाड़ियों के बेड़े का डैशबोर्ड। उसकी अपनी जानकारी <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Zeo Route Planner के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Zeo Route Planner के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - Fleet Management: $599 सालाना (हर ड्राइवर सीट के लिए)
 - Enterprise: कीमत पूछने पर

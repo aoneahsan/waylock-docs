@@ -9,11 +9,11 @@ slug: /compare/spoke
 
 # Переход с Spoke Route Planner на Waylock
 
-Проверено 20 декабря 2026 г. Оптимизатор маршрутов для отдельных водителей доставки, раньше назывался Circuit Route Planner. Подробности на сайте <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
+Проверено 1 января 2027 г. Оптимизатор маршрутов для отдельных водителей доставки, раньше назывался Circuit Route Planner. Подробности на сайте <NewTabLink href="https://spoke.com/route-planner" rel="noopener noreferrer nofollow">Spoke Route Planner</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Spoke Route Planner, прочитанных 20 декабря 2026 г.:
+С собственных страниц Spoke Route Planner, прочитанных 1 января 2027 г.:
 
 - Free: $0 (До 10 остановок на маршрут)
 - Lite: $9.99 в месяц (Остановок на маршрут без ограничений)

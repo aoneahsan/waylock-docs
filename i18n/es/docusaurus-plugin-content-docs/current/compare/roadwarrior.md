@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # Cambiarse de RoadWarrior a Waylock
 
-Revisado el 20 de diciembre de 2026. Un planificador de rutas para conductores individuales y equipos. Mira los detalles en la página de <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>.
+Revisado el 1 de enero de 2027. Un planificador de rutas para conductores individuales y equipos. Mira los detalles en la página de <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de RoadWarrior, leídas el 20 de diciembre de 2026:
+Según las propias páginas de RoadWarrior, leídas el 1 de enero de 2027:
 
 - Basic: $0 (Hasta 8 paradas)
-- Pro: $14.99 al mes (Hasta 120 paradas)
+- Pro: $15 al mes (Hasta 120 paradas)
 - Pro: $120 al año (Hasta 120 paradas)
 - Teams: $49 al mes (Precio base con un lugar de conductor; $20 al mes por cada conductor adicional; hasta 200 paradas)
 

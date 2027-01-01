@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # Maposcope から Waylock への乗り換え
 
-2026年12月20日に確認しました。配達員向けの複数停車地ルートアプリ。App Store の掲載では Apple の端末用です。くわしくは <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。配達員向けの複数停車地ルートアプリ。App Store の掲載では Apple の端末用です。くわしくは <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Maposcope のページから、2026年12月20日に確認した内容です。
+Maposcope のページから、2027年1月1日に確認した内容です。
 
 - PRO: 月 $9.99（500か所まで）
 - PRO: 年 $74.99（500か所まで）

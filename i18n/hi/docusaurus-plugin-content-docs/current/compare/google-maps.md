@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Google Maps से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। Google का अपना नक्शे और रास्ते का ऐप, और वही जिस पर Waylock बना है। उसकी अपनी जानकारी <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। Google का अपना नक्शे और रास्ते का ऐप, और वही जिस पर Waylock बना है। उसकी अपनी जानकारी <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Google Maps के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Google Maps के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - ऐप: $0 (मंज़िल मिलाकर 9 स्टॉप तक)
 

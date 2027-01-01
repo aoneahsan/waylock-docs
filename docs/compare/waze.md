@@ -9,11 +9,11 @@ slug: /compare/waze
 
 # Moving from Waze to Waylock
 
-Checked on 20 December 2026. A community-reported driving app. See <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> for its own details.
+Checked on 1 January 2027. A community-reported driving app. See <NewTabLink href="https://www.waze.com" rel="noopener noreferrer nofollow">Waze</NewTabLink> for its own details.
 
 ## What does each cost?
 
-Waze shows no price on the pages we checked on 20 December 2026.
+Waze shows no price on the pages we checked on 1 January 2027.
 
 Waylock: Free is $0, Pro is $9.99 a month or $99.90 a year. Family starts at $26.97 a month. [Plans](https://waylock.aoneahsan.com/plans) has the detail.
 

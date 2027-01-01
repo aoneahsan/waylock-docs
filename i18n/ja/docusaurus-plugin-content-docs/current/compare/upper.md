@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # Upper Route Planner から Waylock への乗り換え
 
-2026年12月20日に確認しました。配達チーム向けのルート計画。料金は1ユーザーごとです。くわしくは <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。配達チーム向けのルート計画。料金は1ユーザーごとです。くわしくは <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Upper Route Planner のページから、2026年12月20日に確認した内容です。
+Upper Route Planner のページから、2027年1月1日に確認した内容です。
 
 - Starter: 月 $50（1ユーザーごと、1ルート250か所。20%引きの $40 と表示）
 - Professional: 月 $60（1ユーザーごと、1ルート500か所。20%引きの $48 と表示）

@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # OptimoRoute から Waylock への乗り換え
 
-2026年12月20日に確認しました。車両を多く持つ会社向けの、ルートと日程の計画。料金はドライバーごとです。くわしくは <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。車両を多く持つ会社向けの、ルートと日程の計画。料金はドライバーごとです。くわしくは <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-OptimoRoute のページから、2026年12月20日に確認した内容です。
+OptimoRoute のページから、2027年1月1日に確認した内容です。
 
 - Lite: 月 $35.10（ドライバー1人ごと、年払い。一度に700件の注文まで）
 - Pro: 月 $44.10（ドライバー1人ごと、年払い。一度に1,000件の注文まで）

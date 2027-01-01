@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # Переход с RoadWarrior на Waylock
 
-Проверено 20 декабря 2026 г. Планировщик маршрутов для отдельных водителей и команд. Подробности на сайте <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>.
+Проверено 1 января 2027 г. Планировщик маршрутов для отдельных водителей и команд. Подробности на сайте <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц RoadWarrior, прочитанных 20 декабря 2026 г.:
+С собственных страниц RoadWarrior, прочитанных 1 января 2027 г.:
 
 - Basic: $0 (До 8 остановок)
-- Pro: $14.99 в месяц (До 120 остановок)
+- Pro: $15 в месяц (До 120 остановок)
 - Pro: $120 в год (До 120 остановок)
 - Teams: $49 в месяц (Базовая цена с одним местом водителя; $20 в месяц за каждого следующего водителя; до 200 остановок)
 

@@ -9,11 +9,11 @@ slug: /compare/magic-earth
 
 # Magic Earth から Waylock への乗り換え
 
-2026年12月20日に確認しました。オフラインで使えて、有料の Premium ライセンスがあるナビアプリ。くわしくは <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。オフラインで使えて、有料の Premium ライセンスがあるナビアプリ。くわしくは <NewTabLink href="https://www.magicearth.com" rel="noopener noreferrer nofollow">Magic Earth</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-2026年12月20日に確認した Magic Earth のページに、価格の表示はありません。
+2027年1月1日に確認した Magic Earth のページに、価格の表示はありません。
 
 Waylock は、無料プランが $0、Pro が月 $9.99 または年 $99.90 です。ファミリーは月 $26.97 からです。くわしくは[プラン](https://waylock.aoneahsan.com/plans)のページにあります。
 

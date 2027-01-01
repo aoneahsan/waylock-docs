@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # Переход с OptimoRoute на Waylock
 
-Проверено 20 декабря 2026 г. Планирование маршрутов и расписаний для автопарков, цена за водителя. Подробности на сайте <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
+Проверено 1 января 2027 г. Планирование маршрутов и расписаний для автопарков, цена за водителя. Подробности на сайте <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц OptimoRoute, прочитанных 20 декабря 2026 г.:
+С собственных страниц OptimoRoute, прочитанных 1 января 2027 г.:
 
 - Lite: $35.10 в месяц (За водителя, при оплате за год; до 700 заказов сразу)
 - Pro: $44.10 в месяц (За водителя, при оплате за год; до 1 000 заказов сразу)

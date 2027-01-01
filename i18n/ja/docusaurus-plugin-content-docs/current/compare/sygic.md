@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Sygic GPS Navigation から Waylock への乗り換え
 
-2026年12月20日に確認しました。オフラインで使える GPS ナビアプリ。くわしくは <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。オフラインで使える GPS ナビアプリ。くわしくは <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Sygic GPS Navigation のページから、2026年12月20日に確認した内容です。
+Sygic GPS Navigation のページから、2027年1月1日に確認した内容です。
 
 - Free: €0（期間の制限なし。オフライン地図あり、音声と曲がり角の案内なし）
 - Premium+: 年 €15.99（年払い。19.99 € からの割引として表示）

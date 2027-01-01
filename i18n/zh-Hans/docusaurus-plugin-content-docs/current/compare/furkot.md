@@ -9,11 +9,11 @@ slug: /compare/furkot
 
 # 从 Furkot 迁移到 Waylock
 
-查阅于 2026 年 12 月 20 日。一款自驾行程规划工具，会按你每天的驾驶上限建议过夜地点。它自己的详细说明，请看 <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>。
+查阅于 2027 年 1 月 1 日。一款自驾行程规划工具，会按你每天的驾驶上限建议过夜地点。它自己的详细说明，请看 <NewTabLink href="https://trips.furkot.com" rel="noopener noreferrer nofollow">Furkot</NewTabLink>。
 
 ## 两者各要多少钱？ {/* #what-does-each-cost */}
 
-我们在 2026 年 12 月 20 日查看的页面上，Furkot 没有标出价格。
+我们在 2027 年 1 月 1 日查看的页面上，Furkot 没有标出价格。
 
 Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26.97 起。详情请看[套餐](https://waylock.aoneahsan.com/plans)。
 

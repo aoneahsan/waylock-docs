@@ -9,7 +9,7 @@ slug: /compare
 
 # Vindo de outro app para o Waylock
 
-Conferido em 20 de dezembro de 2026. Cada página diz no que os dois diferem e por onde começar aqui. A [comparação completa](https://waylock.aoneahsan.com/compare) tem os preços e as linhas de recursos.
+Conferido em 1º de janeiro de 2027. Cada página diz no que os dois diferem e por onde começar aqui. A [comparação completa](https://waylock.aoneahsan.com/compare) tem os preços e as linhas de recursos.
 
 ## Planejadores de rotas de entrega {/* #delivery-route-planners */}
 

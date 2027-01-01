@@ -9,11 +9,11 @@ slug: /compare/optimoroute
 
 # OptimoRoute से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। बेड़ों के लिए रूट और समय की योजना, कीमत हर ड्राइवर के हिसाब से। उसकी अपनी जानकारी <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। बेड़ों के लिए रूट और समय की योजना, कीमत हर ड्राइवर के हिसाब से। उसकी अपनी जानकारी <NewTabLink href="https://optimoroute.com" rel="noopener noreferrer nofollow">OptimoRoute</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-OptimoRoute के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+OptimoRoute के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - Lite: $35.10 प्रति माह (हर ड्राइवर के लिए, सालाना बिल; एक बार में 700 ऑर्डर तक)
 - Pro: $44.10 प्रति माह (हर ड्राइवर के लिए, सालाना बिल; एक बार में 1,000 ऑर्डर तक)

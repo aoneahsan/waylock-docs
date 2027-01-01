@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # Переход с Upper Route Planner на Waylock
 
-Проверено 20 декабря 2026 г. Планирование маршрутов для команд доставки, цена за пользователя. Подробности на сайте <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
+Проверено 1 января 2027 г. Планирование маршрутов для команд доставки, цена за пользователя. Подробности на сайте <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink>.
 
 ## Сколько стоит каждое? {/* #what-does-each-cost */}
 
-С собственных страниц Upper Route Planner, прочитанных 20 декабря 2026 г.:
+С собственных страниц Upper Route Planner, прочитанных 1 января 2027 г.:
 
 - Starter: $50 в месяц (За пользователя; 250 остановок на маршрут; показана цена $40 со скидкой 20%)
 - Professional: $60 в месяц (За пользователя; 500 остановок на маршрут; показана цена $48 со скидкой 20%)

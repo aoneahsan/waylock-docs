@@ -9,11 +9,11 @@ slug: /compare/google-maps
 
 # Google Maps から Waylock への乗り換え
 
-2026年12月20日に確認しました。Google の地図と経路のアプリ。Waylock もこの上に作られています。くわしくは <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。Google の地図と経路のアプリ。Waylock もこの上に作られています。くわしくは <NewTabLink href="https://www.google.com/maps" rel="noopener noreferrer nofollow">Google Maps</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Google Maps のページから、2026年12月20日に確認した内容です。
+Google Maps のページから、2027年1月1日に確認した内容です。
 
 - アプリ: $0（最終目的地を含めて9か所まで）
 

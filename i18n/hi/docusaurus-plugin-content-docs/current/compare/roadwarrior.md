@@ -9,14 +9,14 @@ slug: /compare/roadwarrior
 
 # RoadWarrior से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। अकेले ड्राइवरों और टीमों के लिए रूट प्लानर। उसकी अपनी जानकारी <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। अकेले ड्राइवरों और टीमों के लिए रूट प्लानर। उसकी अपनी जानकारी <NewTabLink href="https://roadwarrior.app" rel="noopener noreferrer nofollow">RoadWarrior</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-RoadWarrior के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+RoadWarrior के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - Basic: $0 (8 स्टॉप तक)
-- Pro: $14.99 प्रति माह (120 स्टॉप तक)
+- Pro: $15 प्रति माह (120 स्टॉप तक)
 - Pro: $120 सालाना (120 स्टॉप तक)
 - Teams: $49 प्रति माह (मूल कीमत में एक ड्राइवर सीट; हर और ड्राइवर के लिए $20 प्रति माह; 200 स्टॉप तक)
 

@@ -9,11 +9,11 @@ slug: /compare/upper
 
 # Moving from Upper Route Planner to Waylock
 
-Checked on 20 December 2026. Route planning for delivery teams, priced per user. See <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> for its own details.
+Checked on 1 January 2027. Route planning for delivery teams, priced per user. See <NewTabLink href="https://www.upperinc.com" rel="noopener noreferrer nofollow">Upper Route Planner</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Upper Route Planner's own pages, read on 20 December 2026:
+From Upper Route Planner's own pages, read on 1 January 2027:
 
 - Starter: $50 a month (Per user; 250 stops a route; shown at $40 with 20% off)
 - Professional: $60 a month (Per user; 500 stops a route; shown at $48 with 20% off)

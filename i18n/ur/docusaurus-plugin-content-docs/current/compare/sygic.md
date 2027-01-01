@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Sygic GPS Navigation سے Waylock پر آنا
 
-20 دسمبر 2026 کو جانچا گیا۔ GPS نیویگیشن کی ایپ جو آف لائن چلتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> دیکھیں۔
+1 جنوری 2027 کو جانچا گیا۔ GPS نیویگیشن کی ایپ جو آف لائن چلتی ہے۔ اس کی اپنی تفصیل کے لیے <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> دیکھیں۔
 
 ## دونوں کی قیمت کیا ہے؟ {/* #what-does-each-cost */}
 
-Sygic GPS Navigation کے اپنے صفحوں سے، 20 دسمبر 2026 کو پڑھا گیا:
+Sygic GPS Navigation کے اپنے صفحوں سے، 1 جنوری 2027 کو پڑھا گیا:
 
 - Free: ⁦€0⁩ (وقت کی کوئی حد نہیں؛ آف لائن نقشے، آواز اور موڑ کی ہدایات کے بغیر)
 - Premium+: ⁦€15.99⁩ سالانہ (سالانہ بل؛ ⁦19.99 €⁩ سے کم کر کے دکھایا گیا)

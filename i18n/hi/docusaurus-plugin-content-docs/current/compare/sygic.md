@@ -9,11 +9,11 @@ slug: /compare/sygic
 
 # Sygic GPS Navigation से Waylock पर आना
 
-20 दिसंबर 2026 को जाँचा गया। ऑफ़लाइन चलने वाला GPS नेविगेशन ऐप। उसकी अपनी जानकारी <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> पर देखें।
+1 जनवरी 2027 को जाँचा गया। ऑफ़लाइन चलने वाला GPS नेविगेशन ऐप। उसकी अपनी जानकारी <NewTabLink href="https://www.sygic.com/gps-navigation" rel="noopener noreferrer nofollow">Sygic GPS Navigation</NewTabLink> पर देखें।
 
 ## किसकी कीमत कितनी है? {/* #what-does-each-cost */}
 
-Sygic GPS Navigation के अपने पेजों से, 20 दिसंबर 2026 को पढ़े गए:
+Sygic GPS Navigation के अपने पेजों से, 1 जनवरी 2027 को पढ़े गए:
 
 - मुफ़्त: €0 (समय की कोई सीमा नहीं; ऑफ़लाइन नक्शे, आवाज़ और मोड़ के निर्देशों के बिना)
 - Premium+: €15.99 सालाना (सालाना बिल; 19.99 € से घटाकर दिखाई गई)

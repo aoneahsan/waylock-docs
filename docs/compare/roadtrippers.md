@@ -9,11 +9,11 @@ slug: /compare/roadtrippers
 
 # Moving from Roadtrippers to Waylock
 
-Checked on 20 December 2026. A road-trip planner that recommends things to see along your route. See <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> for its own details.
+Checked on 1 January 2027. A road-trip planner that recommends things to see along your route. See <NewTabLink href="https://roadtrippers.com" rel="noopener noreferrer nofollow">Roadtrippers</NewTabLink> for its own details.
 
 ## What does each cost?
 
-From Roadtrippers's own pages, read on 20 December 2026:
+From Roadtrippers's own pages, read on 1 January 2027:
 
 - Free: $0 (3 stops a trip)
 - Basic: $35.99 a year (20 stops a trip; or $11.99 a month)

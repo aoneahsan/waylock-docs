@@ -9,11 +9,11 @@ slug: /compare/maposcope
 
 # الانتقال من Maposcope إلى Waylock
 
-جرت المراجعة في 20 ديسمبر 2026. تطبيق مسارات متعددة المحطات لعمال التوصيل، على أجهزة Apple بحسب صفحته في App Store. راجع <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> لمعرفة تفاصيله من مصدرها.
+جرت المراجعة في 1 يناير 2027. تطبيق مسارات متعددة المحطات لعمال التوصيل، على أجهزة Apple بحسب صفحته في App Store. راجع <NewTabLink href="https://apps.apple.com/app/id1502155614" rel="noopener noreferrer nofollow">Maposcope</NewTabLink> لمعرفة تفاصيله من مصدرها.
 
 ## كم يكلف كل منهما؟ {/* #what-does-each-cost */}
 
-من صفحات Maposcope نفسه، كما قُرئت في 20 ديسمبر 2026:
+من صفحات Maposcope نفسه، كما قُرئت في 1 يناير 2027:
 
 - PRO: $9.99 في الشهر (حتى 500 محطة)
 - PRO: $74.99 في السنة (حتى 500 محطة)

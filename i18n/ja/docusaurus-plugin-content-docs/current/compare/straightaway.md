@@ -9,11 +9,11 @@ slug: /compare/straightaway
 
 # Straightaway から Waylock への乗り換え
 
-2026年12月20日に確認しました。ドライバー向けのルートプランナーアプリ。くわしくは <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> をご覧ください。
+2027年1月1日に確認しました。ドライバー向けのルートプランナーアプリ。くわしくは <NewTabLink href="https://www.getstraightaway.com" rel="noopener noreferrer nofollow">Straightaway</NewTabLink> をご覧ください。
 
 ## 料金はそれぞれいくらですか？ {/* #what-does-each-cost */}
 
-Straightaway のページから、2026年12月20日に確認した内容です。
+Straightaway のページから、2027年1月1日に確認した内容です。
 
 - Starter: $0（25か所まで）
 - Personal: 月 $9.99（250か所まで）

@@ -9,11 +9,11 @@ slug: /compare/zeo
 
 # Cambiarse de Zeo Route Planner a Waylock
 
-Revisado el 20 de diciembre de 2026. Una app para conductores con un panel para la flota. Mira los detalles en la página de <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>.
+Revisado el 1 de enero de 2027. Una app para conductores con un panel para la flota. Mira los detalles en la página de <NewTabLink href="https://zeorouteplanner.com" rel="noopener noreferrer nofollow">Zeo Route Planner</NewTabLink>.
 
 ## ¿Cuánto cuesta cada una? {/* #what-does-each-cost */}
 
-Según las propias páginas de Zeo Route Planner, leídas el 20 de diciembre de 2026:
+Según las propias páginas de Zeo Route Planner, leídas el 1 de enero de 2027:
 
 - Fleet Management: $599 al año (Por lugar de conductor)
 - Enterprise: solo con cotización
