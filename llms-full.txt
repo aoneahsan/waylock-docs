@@ -9,8 +9,8 @@
 Source: https://waylock-docs.aoneahsan.com/
 
 Guides / Overview
-The Waylock field guide By the Waylock team · Last updated: 2 January 2027 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's route controls, how to install the Android app and where its release stands. Get Waylock: Download the app (opens in a new tab) · Waylock website (opens in a new tab) · All apps
-Check release status ↗
+The Waylock field guide By the Waylock team · Last updated: 2 January 2027 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's route controls, how to install the Android app and where its release stands. Get Waylock: Waylock website (opens in a new tab) · All apps
+Download the app (opens in a new tab)
 03 · HELD
 
 Release status
@@ -279,7 +279,7 @@ No place matched this range Widen the range by the step offered, or change the r
 Route choices are temporarily at capacity The off-route choices could not load right now. Your locked route stays visible; try again when stopped.
 A return path is unavailable There is no way back to the locked route from here, so there is no timed default either. Choose the new route or keep the locked line as a reference.
 The outcome was not saved Try saving it again before moving on to the next stop, so History holds the right result.
-Update Waylock to keep going A newer version is required. The Update button opens the download page: install the new version over the old one, without uninstalling first. Your saved stops stay in History while you do.
+Update Waylock to keep going A newer version is required. Tap Update now and the app downloads and installs it. Version 1.7.0 opens the download page instead: install the new version over the old one, without uninstalling first. Your saved stops stay in History while you do.
 Still stuck? Email the code, your phone model, your Android version and the step you were on. Never send a password, an access key or a sign-in token. Account and data
 
 ## What your plan changes in these guides
@@ -354,7 +354,7 @@ Each date below comes from a commit in one of Waylock's repositories or from a d
 - 19 November 2026 Version 1.5.0 (code 5) is built, with a fix for signed builds that crashed when the map opened.
 - 21 November 2026 Developer access goes live: access keys, an API, a connection for assistants such as Claude and ChatGPT, signed webhooks and two-step sign-in.
 - 25 December 2026 Version 1.6.0 (code 6) is built, in ten languages.
-- 2 January 2027 Waylock opens to everyone. Version 1.7.0 (code 7) can be downloaded from the website.
+- 2 January 2027 Waylock opens to everyone. Version 1.8.0 (code 8) can be downloaded from the website.
 - Not dated yet A Google Play listing. Until then, the app comes from the download page (opens in a new tab) .
 
 ## How Waylock is built
@@ -3003,7 +3003,7 @@ By the Waylock team · Last updated: 2 January 2027
 
 Waylock for Android is open to everyone. Download it from the Waylock website (opens in a new tab) ; it is not on Google Play yet. It needs Android 8.0 or newer. Create your account with Google on the website (opens in a new tab) or in the app. Free needs no payment. Pro and Family are bought on the website (opens in a new tab) through Polar, not in the app.
 
-The current Android app is version 1.7.0 (code 7). Some of its route controls have not finished their checks on a physical phone. Until those checks finish, these guides describe how the controls are designed to behave.
+The current Android app is version 1.8.0 (code 8). Some of its route controls have not finished their checks on a physical phone. Until those checks finish, these guides describe how the controls are designed to behave.
 
 ## How do I install Waylock?
 
@@ -3015,7 +3015,9 @@ The current Android app is version 1.7.0 (code 7). Some of its route controls ha
 
 ## How do I update it?
 
-The app tells you when a newer version is out, and its Update button opens the download page. Install the new version over the old one. Don't uninstall first.
+The app tells you when a newer version is out. Tap Update now: it downloads the new version, checks it and asks Android to install it. The first time, Android asks you to let Waylock install apps.
+
+Version 1.7.0 opens the download page instead. Install the new version over the old one. Don't uninstall first.
 
 ## What changes when Waylock comes to Google Play?
 
