@@ -39,7 +39,6 @@ Um navegador lembrado nunca dispensa:
 - O próprio Google.
 - Mostrar de novo uma chave salva ou o segredo de assinatura de um webhook. Isso sempre pede um código novo.
 - Permitir que um [assistente](./assistants.md) altere ou exclua qualquer coisa.
-- A Administração, para a equipe do Waylock.
 
 O navegador é lembrado por um cookie que só o servidor do Waylock consegue ler. Ele aparece em Login em duas etapas, em **Navegadores lembrados** no site e em **Dispositivos lembrados** no app, onde **Esquecer** ou **Esquecer todos** faz com que peça um código da próxima vez. Sair da conta também esquece aquele navegador.
 
@@ -71,4 +70,4 @@ Escreva para o suporte em [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com).
 
 Escolha **Desligar duas etapas** e digite um código. Os navegadores e dispositivos lembrados também são esquecidos.
 
-Contas da equipe mantêm as duas etapas ligadas; se alguém da equipe ficou sem o celular, uma pessoa de nível mais alto da administração refaz a configuração na Administração. A Administração pede um código novo a cada login da equipe, mesmo num navegador lembrado.
+Contas da equipe mantêm as duas etapas ligadas; se alguém da equipe ficou sem o celular, uma pessoa de nível mais alto da administração refaz a configuração na Administração.

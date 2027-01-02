@@ -39,7 +39,6 @@ A remembered browser never skips:
 - Google itself.
 - Showing a saved key or webhook signing secret again. That always asks for a fresh code.
 - Allowing an [assistant](./assistants.md) to change or delete anything.
-- Admin, for Waylock staff.
 
 The browser is remembered by a cookie only Waylock's server can read. It's listed on Two-step sign-in, under **Remembered browsers** on the website and **Remembered devices** in the app, where **Forget** or **Forget all** makes it ask for a code next time. Signing out forgets that browser too.
 
@@ -71,4 +70,4 @@ Write to support at [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com).
 
 Choose **Turn off two-step** and type a code. Your remembered browsers and devices are forgotten too.
 
-Staff accounts keep two-step on; if a staff member's phone is gone, a more senior admin resets it from Admin. Admin asks for a fresh code at every staff sign-in, even on a remembered browser.
+Staff accounts keep two-step on; if a staff member's phone is gone, a more senior admin resets it from Admin.

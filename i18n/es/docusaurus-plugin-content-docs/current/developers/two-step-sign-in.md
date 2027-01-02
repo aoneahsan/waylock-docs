@@ -39,7 +39,6 @@ Un navegador recordado nunca se salta:
 - El propio Google.
 - Mostrar otra vez una clave guardada o el secreto de firma de un webhook. Eso siempre pide un código nuevo.
 - Permitir que un [asistente](./assistants.md) cambie o elimine algo.
-- Administración, para el equipo de Waylock.
 
 El navegador se recuerda con una cookie que solo puede leer el servidor de Waylock. Aparece en Inicio de sesión en dos pasos, en **Navegadores recordados** en el sitio web y en **Dispositivos recordados** en la app, donde **Olvidar** u **Olvidar todos** hace que pida un código la próxima vez. Cerrar sesión también olvida ese navegador.
 
@@ -71,4 +70,4 @@ Escribe a soporte a [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com).
 
 Elige **Desactivar los dos pasos** y escribe un código. También se olvidan tus navegadores y dispositivos recordados.
 
-Las cuentas del equipo mantienen los dos pasos activados; si alguien del equipo ya no tiene su teléfono, otra persona de administración con un cargo superior los restablece desde Administración. Administración pide un código nuevo en cada inicio de sesión del equipo, incluso en un navegador recordado.
+Las cuentas del equipo mantienen los dos pasos activados; si alguien del equipo ya no tiene su teléfono, otra persona de administración con un cargo superior los restablece desde Administración.

@@ -39,7 +39,6 @@ Un navigateur mémorisé n’est jamais dispensé de :
 - Google lui-même.
 - Réafficher une clé enregistrée ou un secret de signature de webhook. Cela demande toujours un nouveau code.
 - Autoriser un [assistant](./assistants.md) à modifier ou supprimer quoi que ce soit.
-- Admin, pour l’équipe Waylock.
 
 Le navigateur est mémorisé par un cookie que seul le serveur de Waylock peut lire. Il est listé dans Connexion en deux étapes, sous **Navigateurs mémorisés** sur le site web et **Appareils mémorisés** dans l’application, où **Oublier** ou **Tout oublier** lui fait redemander un code la prochaine fois. Se déconnecter fait aussi oublier ce navigateur.
 
@@ -71,4 +70,4 @@ L’application d’authentification de l’ancien téléphone ne marche plus po
 
 Choisissez **Désactiver les deux étapes** et tapez un code. Vos navigateurs et appareils mémorisés sont oubliés aussi.
 
-Les comptes de l’équipe gardent les deux étapes activées ; si un membre de l’équipe n’a plus son téléphone, un admin de rang supérieur les réinitialise depuis Admin. Admin demande un nouveau code à chaque connexion de l’équipe, même sur un navigateur mémorisé.
+Les comptes de l’équipe gardent les deux étapes activées ; si un membre de l’équipe n’a plus son téléphone, un admin de rang supérieur les réinitialise depuis Admin.
