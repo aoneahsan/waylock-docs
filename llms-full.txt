@@ -9,21 +9,21 @@
 Source: https://waylock-docs.aoneahsan.com/
 
 Guides / Overview
-The Waylock field guide By the Waylock team · Last updated: 27 December 2026 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's planned route controls and where its Android release stands. Get Waylock: Waylock website (opens in a new tab) · All apps
+The Waylock field guide By the Waylock team · Last updated: 2 January 2027 Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them. You may need one delivery stop to stay in place, or a clear choice after a wrong turn. These guides explain Waylock's route controls, how to install the Android app and where its release stands. Get Waylock: Download the app (opens in a new tab) · Waylock website (opens in a new tab) · All apps
 Check release status ↗
 03 · HELD
 
 Release status
 
-## Is Waylock available yet?
+## Is Waylock available?
 
-Waylock is in internal testing. Public installation is not available yet. These guides change when a release does. Device checks on the route controls remain open, so until those checks pass, these guides describe planned controls rather than steps you can rely on.
+Waylock for Android is open to everyone. Download it from the Waylock website; it is not on Google Play yet. Some route controls have not finished their checks on a physical phone, and the release-status guide says where that stands.
 Read the current release status ↗
 W
 
 ## What Waylock is for
 
-Waylock is an Android route planner for people who drive to several places in a day and need some of those places to stay put. A courier may need one drop to stay third in the run whatever happens to the rest; a family errand run may need the pharmacy before the school gate. Waylock lets you hold a chosen stop in its position while it reorders the others, look for a matching stop within a distance range of where you start or of the stop before, and keep your chosen route drawn on the map after a wrong turn, while Google's navigation does the turn-by-turn guiding underneath. These guides explain how each of those controls is meant to work, what the Android release can and cannot do today, and where your account and data live. Waylock is in internal testing: invited testers install it through a private opt-in link, and public installation is not available yet. Device checks on the route controls are still open, so read the guides as a description of planned behaviour, never as a promise about arrival times or the shortest route. Plans are bought on the website, not in the app.
+Waylock is an Android route planner for people who drive to several places in a day and need some of those places to stay put. A courier may need one drop to stay third in the run whatever happens to the rest; a family errand run may need the pharmacy before the school gate. Waylock lets you hold a chosen stop in its position while it reorders the others, look for a matching stop within a distance range of where you start or of the stop before, and keep your chosen route drawn on the map after a wrong turn, while Google's navigation does the turn-by-turn guiding underneath. These guides explain how each of those controls works, what the Android app can and cannot do today, and where your account and data live. Waylock for Android is open to everyone. Download it from the Waylock website; it is not on Google Play yet. Anyone can create an account with Google, on the website or in the app, and Free needs no payment. Pro and Family are bought on the website, not in the app. Some route controls have not finished their checks on a physical phone, so read the guides as a description of how the app is designed to behave, never as a promise about arrival times or the shortest route.
 
 01 / First steps
 
@@ -31,12 +31,17 @@ Waylock is an Android route planner for people who drive to several places in a 
 
 -
 
-### Check where the release stands
+### Download the app (opens in a new tab)
 
-The release-status guide lists what is left before a public Google Play listing.
+For phones on Android 8.0 or newer, from the Waylock website. It is not on Google Play yet.
 -
 
-### Read how the route controls are meant to work
+### Check where the release stands
+
+What you can install today, how updates work and what is still being checked.
+-
+
+### Read how the route controls work
 
 Stop lock, distance range and the locked route after a wrong turn, with their limits.
 -
@@ -44,17 +49,12 @@ Stop lock, distance range and the locked route after a wrong turn, with their li
 ### Compare the plans on the website (opens in a new tab)
 
 Free costs nothing. Pro is $9.99 a month or $99.90 a year, bought through Polar on the website.
--
-
-### See where Waylock can be installed (opens in a new tab)
-
-The download page links to Google Play once open testing begins. For now, only invited testers can install.
 
 02 / Planning
 
 ## Which route control do you want to understand?
 
-Start with route controls . Three choices are planned:
+Start with route controls . There are three:
 01
 
 ### Hold a delivery stop
@@ -71,12 +71,12 @@ Read guide ↗ 03
 
 Review your chosen route as an overlay while Google Navigation SDK may reroute guidance, then choose a way back or a new route when stopped.
 Read guide ↗
-The controls still need device and released-app verification. Check an estimated order and its constraints before setting off. Times are estimates.
+Some of these controls have not finished their checks on a physical phone. Check an estimated order and its constraints before setting off. Times are estimates.
 03 / Reading list
 
 ## Popular guides
 
-- Release status Internal testing, and the checks still open.
+- Release status Install, update, and the checks still open.
 - Route controls Hold a stop, pick one in range, recover from a wrong turn.
 - Account and data Legal pages, support and the signed-in deletion path.
 - Moving from another app One page for each of twenty route and road trip apps.
@@ -98,12 +98,12 @@ Privacy Policy ↗ (opens in a new tab) Terms of Service ↗ (opens in a new tab
 
 ## What you need before the first route
 
-An Android phone on Android 8.0 or newer, a Google account signed in on that phone, and an invitation to the internal test. Waylock is installed from Google Play through a private opt-in link; there is no public listing and no file to download yet. You sign in with Google and nothing else. If the phone has no Google account, sign-in stops with code G02, so add one in Android settings first. A working connection matters too: the map, place search and routes are all requests to Google, and your plans are saved to your Waylock account. Waylock asks for three permissions, each at the moment it needs it. Location is asked for when guidance needs your position, and you can still plan stops without it. Notifications are asked for only if you turn them on in Settings. The microphone is asked for when you tap Speak in the Assistant.
+An Android phone on Android 8.0 or newer, and a Google account signed in on that phone. Download Waylock from the Waylock website and open the file. Android may ask once to allow installs from your browser: allow it, go back and tap Install. Waylock is not on Google Play yet. You sign in with Google and nothing else. If the phone has no Google account, sign-in stops with code G02, so add one in Android settings first. A working connection matters too: the map, place search and routes are all requests to Google, and your plans are saved to your Waylock account. Waylock asks for three permissions, each at the moment it needs it. Location is asked for when guidance needs your position, and you can still plan stops without it. Notifications are asked for only if you turn them on in Settings. The microphone is asked for when you tap Speak in the Assistant.
 06 / First run
 
 ## Your first ten minutes in the app
 
-This is the order the screens come in on a fresh install of the testing build.
+This is the order the screens come in on a fresh install.
 
 -
 
@@ -238,7 +238,7 @@ A started trip is saved with each stop's outcome. Picking it up needs a fresh ro
 
 ### One account on the website and in the app
 
-Plans are bought on the website and reach the app once payment is confirmed and you are signed in with the same Google account. Account deletion also starts on the website, from a signed-in page.
+You can create your account with Google on the website or in the app; it is the same account. Plans are bought on the website and reach the app once payment is confirmed and you are signed in with the same Google account. Account deletion also starts on the website, from a signed-in page.
 
 ## Glossary of Waylock terms
 
@@ -279,7 +279,7 @@ No place matched this range Widen the range by the step offered, or change the r
 Route choices are temporarily at capacity The off-route choices could not load right now. Your locked route stays visible; try again when stopped.
 A return path is unavailable There is no way back to the locked route from here, so there is no timed default either. Choose the new route or keep the locked line as a reference.
 The outcome was not saved Try saving it again before moving on to the next stop, so History holds the right result.
-Update Waylock to keep going A newer build is required. Take the update the screen offers; your saved stops stay in History while you do.
+Update Waylock to keep going A newer version is required. The Update button opens the download page: install the new version over the old one, without uninstalling first. Your saved stops stay in History while you do.
 Still stuck? Email the code, your phone model, your Android version and the step you were on. Never send a password, an access key or a sign-in token. Account and data
 
 ## What your plan changes in these guides
@@ -288,11 +288,11 @@ Free costs nothing. It plans a run on your phone with held stops and First and L
 
 ## How these guides are written and kept
 
-Every guide here describes the Android build in internal testing. The screens and messages are taken from the app itself, but none of the route controls has passed the device checks a release claim needs, so read the steps as how the app is designed to behave. Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow. The guides come in ten languages, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below. Release status · Updates · Every guide
+Every guide here describes the current Android app. The screens and messages are taken from the app itself, but some route controls have not finished their checks on a physical phone, so read the steps as how the app is designed to behave. Each page shows the date it last changed, and a dated change also appears on the Updates page and in the RSS feed. When the release status moves, the release-status guide changes first and the rest follow. The guides come in ten languages, the same as the app and the website. Waylock is built by Ahsan Mahmood under the Zaions name, and the team answers at the support address below. Release status · Updates · Every guide
 
 ## Questions people ask first
 
-Can I install Waylock today? Only as an invited tester. Waylock is in internal testing, and testers install it from Google Play through a private opt-in link. Public installation is not available yet; the release-status guide changes when that does.
+Can I install Waylock today? Yes. Waylock for Android is open to everyone. Download it from the Waylock website; it is not on Google Play yet. You need Android 8.0 or newer. Open the downloaded file; if Android asks, allow installs from your browser, go back and tap Install.
 Which phones will Waylock run on? Waylock is an Android app and needs Android 8.0 or newer.
 What do the Waylock plans cost? Free costs nothing. Pro is $9.99 a month or $99.90 a year. Family is from $26.97 a month for three seats at $8.99 a seat. Plans are bought on the website through Polar, not in the app.
 Will Waylock find the fastest route or promise an arrival time? No. A stop order and its times are estimates, and Google's navigation may reroute guidance on the road. Check the order and its constraints before you set off.
@@ -308,7 +308,7 @@ For an ordinary product, account or legal question, email aoneahsan@gmail.com . 
 
 Source: https://waylock-docs.aoneahsan.com/about-developer/
 
-ABOUT THE DEVELOPER Ahsan Mahmood (aoneahsan) started Waylock while planning a road trip for a holiday. He wanted to ask for a petrol station within the next 5 km and keep the route he had already chosen. Google Maps is good, and it doesn't do that. If you are reading these guides to decide whether to rely on a planned control, this page says who is behind Waylock and what has actually happened so far, by date. By the Waylock team · Last updated: 26 December 2026 Visit Ahsan's portfolio (opens in a new tab) Zaions, where he publishes his products (opens in a new tab)
+ABOUT THE DEVELOPER Ahsan Mahmood (aoneahsan) started Waylock while planning a road trip for a holiday. He wanted to ask for a petrol station within the next 5 km and keep the route he had already chosen. Google Maps is good, and it doesn't do that. If you are reading these guides to decide whether to rely on a route control, this page says who is behind Waylock and what has actually happened so far, by date. By the Waylock team · Last updated: 2 January 2027 Visit Ahsan's portfolio (opens in a new tab) Zaions, where he publishes his products (opens in a new tab)
 
 ## Why Waylock exists
 
@@ -337,7 +337,7 @@ What he likes least in other apps is a wrong turn quietly replacing the route yo
 - The way back to it
 - The road you're on now, which you can make your main route
 
-These are his plans for the app, not a list of finished features. Waylock is in internal testing, and public installation is not available yet.
+These are his plans for the app, not a list of finished features. Waylock for Android is open to everyone. Download it from the Waylock website; it is not on Google Play yet.
 
 ## Waylock so far, by date
 
@@ -349,12 +349,13 @@ Each date below comes from a commit in one of Waylock's repositories or from a d
 - 22 October 2026 First commit of the Waylock website, with account deletion from a signed-in page built in from the start.
 - 30 October 2026 The Android build reaches version 1.2.0 (version code 2).
 - 8 November 2026 The Waylock website and these guides go public.
-- 9 November 2026 Google Play Protect blocks a sideloaded install on a Xiaomi phone, so the public APK is withdrawn. Invited testers move to Google Play internal testing.
+- 9 November 2026 Google Play Protect blocks an install from outside Google Play on a Xiaomi phone, so the website's download is taken down.
 - 17 November 2026 The Waylock website can be added to a phone's home screen. Nothing is cached for offline use.
 - 19 November 2026 Version 1.5.0 (code 5) is built, with a fix for signed builds that crashed when the map opened.
 - 21 November 2026 Developer access goes live: access keys, an API, a connection for assistants such as Claude and ChatGPT, signed webhooks and two-step sign-in.
 - 25 December 2026 Version 1.6.0 (code 6) is built, in ten languages.
-- Not dated yet Open testing on Google Play. The availability page (opens in a new tab) will link to it when it begins.
+- 2 January 2027 Waylock opens to everyone. Version 1.7.0 (code 7) can be downloaded from the website.
+- Not dated yet A Google Play listing. Until then, the app comes from the download page (opens in a new tab) .
 
 ## How Waylock is built
 
@@ -382,7 +383,12 @@ Questions about Waylock go to support (opens in a new tab) or to aoneahsan@gmail
 
 Source: https://waylock-docs.aoneahsan.com/apps/
 
-Waylock for Android is in internal testing, so it is not listed here yet. Read about it on the website, and keep these guides a tab away. Waylock website
+The Android app plans and drives the route. The website holds your account, plan and payment, and these guides explain the rest. The app is downloaded from the Waylock website; it is not on Google Play yet. Android app
+
+## The Android app
+
+Plan the stops, hold the ones that cannot move and drive the route. For Android 8.0 or newer.
+Download the app Waylock website
 
 ## The website
 
@@ -391,7 +397,7 @@ Open the website Guides
 
 ## These guides
 
-The planned route controls and where the Android release stands.
+How the route controls work, how to install the app and where the Android release stands.
 You're reading them
 
 ---
@@ -451,10 +457,10 @@ A Windows cleanup that names each path first and offers a dry run that removes n
 More about windowsweep windowsweep guides (opens in a new tab)
 -
 
-## AchatAI (opens in a new tab)
+## AChat (opens in a new tab)
 
 Messaging by username, invite link or QR code; its guides explain who can reach you.
-More about AchatAI AchatAI guides (opens in a new tab)
+More about AChat AChat guides (opens in a new tab)
 -
 
 ## ClearHire (opens in a new tab)
@@ -554,11 +560,11 @@ More about LearnQuest LearnQuest guides (opens in a new tab)
 
 ---
 
-# How people reach you on AchatAI
+# How people reach you on AChat
 
 Source: https://waylock-docs.aoneahsan.com/ecosystem/achat/
 
-AchatAI Your phone number has no part in this one. You choose what to give people so that they can reach you, and personal chats, groups and communities all sit in the same app. Visit AchatAI (opens in a new tab) AchatAI guides (opens in a new tab)
+AChat Your phone number has no part in this one. You choose what to give people so that they can reach you, and personal chats, groups and communities all sit in the same app. Visit AChat (opens in a new tab) AChat guides (opens in a new tab)
 Where it runs: Web and Android.
 
 ## What do I hand over so someone can find me?
@@ -575,7 +581,7 @@ No. It waits until you are connected again. If the other person needs to know ri
 
 - More about windowsweep
 - More about ClearHire
-By the Waylock team · Last updated: 1 January 2027
+By the Waylock team · Last updated: 2 January 2027
 
 ---
 
@@ -673,9 +679,9 @@ Whichever the advert asks for, since the builder exports both PDF and DOCX. If a
 
 No. Your history appears nowhere until you publish a profile or a resume link. Take your time over the dates.
 
-- More about AchatAI
+- More about AChat
 - More about NetCage
-By the Waylock team · Last updated: 1 January 2027
+By the Waylock team · Last updated: 2 January 2027
 
 ---
 
@@ -1149,8 +1155,8 @@ Yes: documents, credentials and browser profiles. windowsweep refuses those outr
 You pick it, row by row. The tool can show you an old video you forgot about, but it will not tick the box for you.
 
 - More about ZTools
-- More about AchatAI
-By the Waylock team · Last updated: 1 January 2027
+- More about AChat
+By the Waylock team · Last updated: 2 January 2027
 
 ---
 
@@ -1285,7 +1291,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1331,7 +1337,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1381,7 +1387,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1421,7 +1427,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1465,7 +1471,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1511,7 +1517,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1557,7 +1563,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1599,7 +1605,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1639,7 +1645,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1691,7 +1697,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1743,7 +1749,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1797,7 +1803,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1841,7 +1847,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1891,7 +1897,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1939,7 +1945,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -1987,7 +1993,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -2033,7 +2039,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -2073,7 +2079,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -2113,7 +2119,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -2159,7 +2165,7 @@ The full comparison (opens in a new tab) has both sets of prices and every featu
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-- Waylock is in internal testing. Public installation is not available yet.
+- Waylock is not on Google Play yet. You download it from the Waylock website (opens in a new tab) .
 
 - Sign in with Google.
 
@@ -2175,7 +2181,7 @@ Waylock's controls are built, and their device checks are still open. Google's n
 
 Source: https://waylock-docs.aoneahsan.com/guide/developers/
 
-By the Waylock team · Last updated: 26 December 2026
+By the Waylock team · Last updated: 2 January 2027
 
 Your saved places, route plans, stops and trip stop requests can be read and changed from outside Waylock, by tools you connect yourself. A depot spreadsheet with an access key, an assistant such as Claude planning with your routes, or your dispatch system hearing the moment a stop is marked delivered. You set each one up on Other apps : on the website under Account → Other apps (opens in a new tab) , or in the Android app under Settings → Other apps . Both show the same list, so removing something in one place removes it in both.
 
@@ -2231,7 +2237,7 @@ Keys, signing secrets and connected assistants are worth protecting. Two-step si
 
 ## Where things stand
 
-The API, the MCP address, webhooks and two-step sign-in have been live since 21 November 2026. The Android app itself is in internal testing (see release status ), so most people reach Other apps on the website. Changes to this section are listed in the changelog .
+The API, the MCP address, webhooks and two-step sign-in have been live since 21 November 2026. Waylock for Android is open to everyone too (see release status ), so you can use Other apps on the website or in the app. Changes to this section are listed in the changelog .
 
 ---
 
@@ -2989,37 +2995,53 @@ Free holds 3 webhook addresses at once, Pro 20 and Family 40.
 
 ---
 
-# Is Waylock available yet?
+# Is Waylock available?
 
 Source: https://waylock-docs.aoneahsan.com/guide/release-status/
 
-By the Waylock team · Last updated: 26 December 2026
+By the Waylock team · Last updated: 2 January 2027
 
-Waylock is in internal testing. Public installation is not available yet. Invited testers install through Google Play using the private opt-in link. This page will link to Google Play when open testing or production begins. Plans are bought on the website (opens in a new tab) through Polar, not in the app.
+Waylock for Android is open to everyone. Download it from the Waylock website (opens in a new tab) ; it is not on Google Play yet. It needs Android 8.0 or newer. Create your account with Google on the website (opens in a new tab) or in the app. Free needs no payment. Pro and Family are bought on the website (opens in a new tab) through Polar, not in the app.
 
-The current Android build identifies itself as version 1.6.0 (code 6), but its route controls still need device checks before these guides can give steps, and Play submission remains open. These guides describe intended controls, not instructions proven on a device.
+The current Android app is version 1.7.0 (code 7). Some of its route controls have not finished their checks on a physical phone. Until those checks finish, these guides describe how the controls are designed to behave.
+
+## How do I install Waylock?
+
+- Open the download page (opens in a new tab) on your phone and download the app.
+
+- Open the downloaded file. Android may ask once to allow installs from your browser. Allow it and go back.
+
+- Tap Install.
+
+## How do I update it?
+
+The app tells you when a newer version is out, and its Update button opens the download page. Install the new version over the old one. Don't uninstall first.
+
+## What changes when Waylock comes to Google Play?
+
+If you installed from the website, you'll need to uninstall that copy once before installing from Google Play. The two copies are signed with different keys, so Android can't put one over the other.
 
 ## Where can I check again?
 
-Revisit this page for a dated update. For an ordinary product question, email the Waylock team . We will update the page after checking the public listing and released app.
+This page changes when the release does, and it will link to Google Play once Waylock is there. For an ordinary product question, email the Waylock team .
 
 ---
 
-# How are Waylock routes meant to work?
+# How do Waylock's route controls work?
 
 Source: https://waylock-docs.aoneahsan.com/guide/route-controls/
 
-By the Waylock team · Last updated: 21 December 2026
+By the Waylock team · Last updated: 2 January 2027
 
-Waylock is intended to let you hold a delivery stop in place, choose a range for a trip stop and decide what to do after a wrong turn. Device proof is still missing. Before treating these as available steps, check the release status .
+Waylock lets you hold a delivery stop in place, choose a range for a trip stop and decide what to do after a wrong turn. Some of these controls have not finished their checks on a physical phone. Before you rely on one, check the release status .
 
 ## How would I keep a delivery stop in position?
 
-A stop lock is intended to keep one chosen delivery stop in place while the planner reorders other stops around it, subject to the limits you set. Review the estimated order while stopped, before you set off. Times are estimates.
+A stop lock keeps one chosen delivery stop in place while the planner reorders other stops around it, subject to the limits you set. Review the estimated order while stopped, before you set off. Times are estimates.
 
 ## How would I choose a stop within a distance range?
 
-The Trip planner is intended to find a matching stop within a range measured along the route from the origin or a previous stop. Check the proposed place and route before guidance. A search can find no match.
+The Trip planner finds a matching stop within a range measured along the route from the origin or a previous stop. Check the proposed place and route before guidance. A search can find no match.
 
 ## What would happen after a wrong turn?
 
@@ -3027,7 +3049,7 @@ Your chosen route is designed to stay visible as an overlay while the Google Nav
 
 ## What steps and recovery can this guide give?
 
-None yet. The device test must show the actual stop-lock, Trip planner and route-choice controls before the guide can name steps a driver can follow. It must also show what remains safe after a failed route calculation and how the driver recovers. Until then, check the release status .
+The guide home walks through a first delivery run, a first trip and the choice after a wrong turn, screen by screen. What to do when a route calculation fails has not been checked on a physical phone yet. Until it has, stop before you choose, and check the release status .
 
 ---
 
@@ -3035,7 +3057,7 @@ None yet. The device test must show the actual stop-lock, Trip planner and route
 
 Source: https://waylock-docs.aoneahsan.com/guide/white-label/
 
-By the Waylock team · Last updated: 21 December 2026
+By the Waylock team · Last updated: 2 January 2027
 
 A white-label licence puts the Waylock Android app in your drivers' hands under your company's name, logo and colours. The Waylock team builds your copy, runs the services behind it and keeps it updated. You run the deliveries.
 
@@ -3061,7 +3083,7 @@ The licence price page (opens in a new tab) and the buyout page (opens in a new 
 
 - Questions buyers ask
 
-Waylock is in Google Play internal testing and is not public yet. A licensed copy is published under the buyer's own developer account.
+Waylock for Android is open to everyone from the Waylock website (opens in a new tab) and is not on Google Play yet. A licensed copy is published under the buyer's own developer account.
 
 ---
 
