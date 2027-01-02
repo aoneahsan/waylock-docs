@@ -39,7 +39,7 @@ A [comparação completa](https://waylock.aoneahsan.com/compare/spoke) tem os pr
 
 O Waylock ainda não importa dados de outros apps, então você começa do zero.
 
-1. O Waylock está em teste interno. A instalação pública ainda não está disponível.
+1. O Waylock ainda não está no Google Play. Você baixa pelo [site do Waylock](https://waylock.aoneahsan.com/download).
 2. Entre com o Google.
 3. No Planejador de entregas, adicione suas paradas, mantenha no lugar as que não podem mudar e peça a ordem.
 4. Fique com o Spoke Route Planner até ter testado uma rota.

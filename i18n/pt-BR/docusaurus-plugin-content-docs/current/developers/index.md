@@ -82,4 +82,4 @@ Vale a pena proteger chaves, segredos de assinatura e assistentes conectados. O 
 
 ## Em que ponto estamos {/* #where-things-stand */}
 
-A API, o endereço MCP, os webhooks e o login em duas etapas estão no ar desde 21 de novembro de 2026. O app Android em si está em teste interno (veja a [situação do lançamento](../release-status.md)), então a maioria das pessoas acessa Outros apps pelo site. As mudanças nesta seção ficam no [registro de mudanças](./changelog.md).
+A API, o endereço MCP, os webhooks e o login em duas etapas estão no ar desde 21 de novembro de 2026. O Waylock para Android também está aberto a todos (veja a [situação do lançamento](../release-status.md)), então você pode usar Outros apps no site ou no app. As mudanças nesta seção ficam no [registro de mudanças](./changelog.md).

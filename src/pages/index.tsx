@@ -5,7 +5,7 @@ import Interpolate from '@docusaurus/Interpolate';
 import words from '@words/home.json';
 import {GuideByline} from '../components/ReleaseFacts';
 import Head from '@docusaurus/Head';
-import {PRIMARY_PLATFORM} from '@site/src/data/platforms';
+import {PRIMARY_PLATFORM, platformHref} from '@site/src/data/platforms';
 import {homeCopy, homeIntro, homeQuestions, popularGuides, startSteps, type HomeLink} from '../content/home';
 import {pageUrl} from '../i18n/current';
 import {homeDefinition} from '../content/home-guide';
@@ -80,7 +80,7 @@ export default function Home(): React.JSX.Element {
                 <GuideByline path="/"/>
                 <p className="lead">{homeDefinition}</p>
                 <p className="lead">{words['home.intro']}</p>
-                <p className="lead">{words['home.getWaylock']} <NewTabLink href={PRIMARY_PLATFORM.href}>{words['home.website']}</NewTabLink> · <Link to="/apps">{words['home.allApps']}</Link></p>
+                <p className="lead">{words['home.getWaylock']} <NewTabLink href={PRIMARY_PLATFORM.href}>{words['home.download']}</NewTabLink> · <NewTabLink href={platformHref('web')}>{words['home.website']}</NewTabLink> · <Link to="/apps">{words['home.allApps']}</Link></p>
                 <a className="text-link" href="#availability">{words['home.checkStatus']}<span className="go" aria-hidden="true">↗</span></a>
               </div>
               <div className="route-drawing" dir="ltr" aria-hidden="true"><svg viewBox="0 0 380 300"><path className="grid" d="M30 0V300M130 0V300M270 0V300M0 50H380M0 180H380M0 250H380"/><path className="path" d="M35 248 C93 221 75 65 145 90 S225 228 345 38"/><circle cx="35" cy="248" r="12"/><circle cx="145" cy="90" r="12"/><circle cx="345" cy="38" r="12"/></svg><span className="held">03 · {words['home.held']}</span></div>

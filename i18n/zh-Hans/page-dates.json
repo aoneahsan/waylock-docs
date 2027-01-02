@@ -1,18 +1,18 @@
 {
   "/": {
-    "updated": "2026-12-27",
-    "words": "6b5a2150486c2a87",
-    "source": "5295b532827f0e89"
+    "updated": "2027-01-02",
+    "words": "6c5bcc6f1d096768",
+    "source": "e66f4f640210c5c8"
   },
   "/guide/release-status/": {
-    "updated": "2026-12-26",
-    "words": "cddf4e7d51d48c61",
-    "source": "ae8a8f8cf876f689"
+    "updated": "2027-01-02",
+    "words": "fed534c6a7497848",
+    "source": "28ec234486e57207"
   },
   "/guide/route-controls/": {
-    "updated": "2026-12-25",
-    "words": "125079bdcc6dfc6d",
-    "source": "f2d8ba0d2b0b1800"
+    "updated": "2027-01-02",
+    "words": "7fcfbd78b1ac0167",
+    "source": "54ff09590c6722c6"
   },
   "/guide/account-and-data/": {
     "updated": "2026-12-25",
@@ -20,34 +20,34 @@
     "source": "76a3f6cd96a91762"
   },
   "/sitemap/": {
-    "updated": "2026-12-25",
-    "words": "7b4b60f31c89e1ef",
-    "source": "66e6e3a206e1bd5b"
+    "updated": "2027-01-02",
+    "words": "cc08321a11c682e1",
+    "source": "463fc3be58e00e47"
   },
   "/feed/": {
-    "updated": "2026-12-25",
-    "words": "14190ca5b1ef4a4b",
-    "source": "7a990009be54add0"
+    "updated": "2027-01-02",
+    "words": "3145347b317d5a3d",
+    "source": "7118e76f4244ced1"
   },
   "/apps/": {
-    "updated": "2026-12-25",
-    "words": "a0da1dce19d4dcb7",
-    "source": "7b9c60e629f1e117"
+    "updated": "2027-01-02",
+    "words": "b6feeecbe06ca188",
+    "source": "cc209fdd60c83643"
   },
   "/ecosystem/": {
-    "updated": "2027-01-01",
-    "words": "2ee4b9eb9aea5c84",
-    "source": "a22004a8d8de0dd1"
+    "updated": "2027-01-02",
+    "words": "6f0b16ba8aa705bc",
+    "source": "368ba79ddde8dce5"
   },
   "/about-developer/": {
-    "updated": "2026-12-26",
-    "words": "feef5321b8535d56",
-    "source": "06f9175d5b36ea74"
+    "updated": "2027-01-02",
+    "words": "8335a94e7fc4895d",
+    "source": "9dea7199428ddb6f"
   },
   "/guide/white-label/": {
-    "updated": "2026-12-25",
-    "words": "c4d6b4628356a640",
-    "source": "bb06700cc63012fa"
+    "updated": "2027-01-02",
+    "words": "42aa3bf725c22605",
+    "source": "f062ce89f703bf7f"
   },
   "/guide/white-label/delivery/": {
     "updated": "2026-12-25",
@@ -75,9 +75,9 @@
     "source": "558f3d438b84d6fd"
   },
   "/guide/developers/": {
-    "updated": "2026-12-26",
-    "words": "0c8d359212205e16",
-    "source": "9992588adb4417ec"
+    "updated": "2027-01-02",
+    "words": "5c94386590657bc2",
+    "source": "1de1dcef93fe54ec"
   },
   "/guide/developers/access-keys/": {
     "updated": "2026-12-25",
@@ -115,109 +115,109 @@
     "source": "b07013a595bdd0b3"
   },
   "/guide/compare/furkot/": {
-    "updated": "2027-01-01",
-    "words": "c90505ebcdf3dac2",
-    "source": "759bc942bfbf58c8"
+    "updated": "2027-01-02",
+    "words": "8b9573ac19459e02",
+    "source": "d0b7770704a3519e"
   },
   "/guide/compare/google-maps/": {
-    "updated": "2027-01-01",
-    "words": "8ec4c74929f28ce0",
-    "source": "18ad1492bcf8b12a"
+    "updated": "2027-01-02",
+    "words": "d1f2d4ad5c96d974",
+    "source": "908a3fb22b8bf356"
   },
   "/guide/compare/inroute/": {
-    "updated": "2027-01-01",
-    "words": "8e1e603491debec2",
-    "source": "f1886bdb0c84cbd8"
+    "updated": "2027-01-02",
+    "words": "80492a62f2ae0a36",
+    "source": "d37e034ac535b8a9"
   },
   "/guide/compare/magic-earth/": {
-    "updated": "2027-01-01",
-    "words": "0b8e9b81022a400b",
-    "source": "6544026a83fd70a6"
+    "updated": "2027-01-02",
+    "words": "9a27323636795cc1",
+    "source": "ff13b4780e9af2e0"
   },
   "/guide/compare/maposcope/": {
-    "updated": "2027-01-01",
-    "words": "8ce0d42b26047a1c",
-    "source": "c78302f20eca8d5d"
+    "updated": "2027-01-02",
+    "words": "2c3d9af6ce8c260d",
+    "source": "67f0e15c4773425d"
   },
   "/guide/compare/myrouteonline/": {
-    "updated": "2027-01-01",
-    "words": "774de124c6e3d52b",
-    "source": "2ddffd1367b78f20"
+    "updated": "2027-01-02",
+    "words": "a67068df792ec4de",
+    "source": "2fd4529beeb1918d"
   },
   "/guide/compare/optimoroute/": {
-    "updated": "2027-01-01",
-    "words": "c2befac10739dada",
-    "source": "af006efd598b3196"
+    "updated": "2027-01-02",
+    "words": "87bebbf42250434b",
+    "source": "0abd1a325244cca6"
   },
   "/guide/compare/organic-maps/": {
-    "updated": "2027-01-01",
-    "words": "56f03333da305122",
-    "source": "6cc4a3c6bcd049f3"
+    "updated": "2027-01-02",
+    "words": "c31d96307beae1c6",
+    "source": "c2056dc7c02bf99d"
   },
   "/guide/compare/osmand/": {
-    "updated": "2027-01-01",
-    "words": "5bace2d7098c0a25",
-    "source": "044abeb1b20e9f96"
+    "updated": "2027-01-02",
+    "words": "468a9764da054801",
+    "source": "ef144f6679356aa0"
   },
   "/guide/compare/roadtrippers/": {
-    "updated": "2027-01-01",
-    "words": "9a5942dcb94204d3",
-    "source": "f74fff125cf32852"
+    "updated": "2027-01-02",
+    "words": "edb8de45df061f7c",
+    "source": "b08ae43896e50ed2"
   },
   "/guide/compare/roadwarrior/": {
-    "updated": "2027-01-01",
-    "words": "720f51cb80b30945",
-    "source": "3d533878e8a73b41"
+    "updated": "2027-01-02",
+    "words": "3f97618227c5fe9d",
+    "source": "6bfbc696b149a1ba"
   },
   "/guide/compare/route4me/": {
-    "updated": "2027-01-01",
-    "words": "9fe0a1db015a29bc",
-    "source": "4a15e0a822df9ec0"
+    "updated": "2027-01-02",
+    "words": "9a67d227ee125ffe",
+    "source": "d214240d12408e21"
   },
   "/guide/compare/routific/": {
-    "updated": "2027-01-01",
-    "words": "7604cf2737ed9752",
-    "source": "ee1be3a3a7fdaf1f"
+    "updated": "2027-01-02",
+    "words": "2da01d7f88dae751",
+    "source": "f1833b26a917572c"
   },
   "/guide/compare/spoke/": {
-    "updated": "2027-01-01",
-    "words": "575a94feb9c08707",
-    "source": "b121742ef494b03f"
+    "updated": "2027-01-02",
+    "words": "9e7b74e570b815dc",
+    "source": "57d0b16c1cfb33d4"
   },
   "/guide/compare/straightaway/": {
-    "updated": "2027-01-01",
-    "words": "900e0bce1b8b680d",
-    "source": "82951c32c06ee0cd"
+    "updated": "2027-01-02",
+    "words": "d50753e2a9ad7581",
+    "source": "893621eae4e19c4d"
   },
   "/guide/compare/sygic/": {
-    "updated": "2027-01-01",
-    "words": "648e7011be5187f5",
-    "source": "4177e0a01dfd51f5"
+    "updated": "2027-01-02",
+    "words": "5faa147e666e9f09",
+    "source": "4ab2a94f51d9f693"
   },
   "/guide/compare/upper/": {
-    "updated": "2027-01-01",
-    "words": "8e6d5e5526b6ef0e",
-    "source": "61543ffcabb6de79"
+    "updated": "2027-01-02",
+    "words": "edcd80dd2b005d1a",
+    "source": "bb807a7a43ebd398"
   },
   "/guide/compare/wanderlog/": {
-    "updated": "2027-01-01",
-    "words": "d2bf417ba8b18fff",
-    "source": "f1b1a12907ddb0cd"
+    "updated": "2027-01-02",
+    "words": "49ab831d606a008f",
+    "source": "8301a795bf7197e7"
   },
   "/guide/compare/waze/": {
-    "updated": "2027-01-01",
-    "words": "02c1f9c203b32821",
-    "source": "e663b1bd98b41a30"
+    "updated": "2027-01-02",
+    "words": "4770f065c8723ab5",
+    "source": "84039b6177cbebc4"
   },
   "/guide/compare/zeo/": {
-    "updated": "2027-01-01",
-    "words": "eb26e8dbfdfde11a",
-    "source": "fc08a1450b084091"
+    "updated": "2027-01-02",
+    "words": "49e8756dba1e52e0",
+    "source": "6a3abb36d63b768f"
   },
   "/ecosystem/achat/": {
-    "updated": "2027-01-01",
-    "words": "78e7d514931c9a6c",
-    "source": "de42fde029aad64b"
+    "updated": "2027-01-02",
+    "words": "5f162f80ad10143e",
+    "source": "78d59c1a3da3580b"
   },
   "/ecosystem/aoneahsan-portfolio/": {
     "updated": "2027-01-01",
@@ -235,9 +235,9 @@
     "source": "ee5d8fa5f680e368"
   },
   "/ecosystem/clearhire/": {
-    "updated": "2027-01-01",
-    "words": "30ee7d53dac7b8f9",
-    "source": "8b3b5c212447605c"
+    "updated": "2027-01-02",
+    "words": "bdffdc05e622f6e4",
+    "source": "c1571bb4fb4991b1"
   },
   "/ecosystem/eatthis/": {
     "updated": "2027-01-01",
@@ -330,9 +330,9 @@
     "source": "27d34cde50003827"
   },
   "/ecosystem/windowsweep/": {
-    "updated": "2027-01-01",
-    "words": "da139e9ee488b88b",
-    "source": "f26246cc966d3626"
+    "updated": "2027-01-02",
+    "words": "0bda8c16144b61fd",
+    "source": "bd59aba84aa5fff9"
   },
   "/ecosystem/ztools/": {
     "updated": "2027-01-01",

@@ -4,7 +4,7 @@ import words from '@words/home.json';
  * The guide home's working sections (21 December 2026): setup, the first run, first tasks, concepts, a glossary,
  * a troubleshooting map and how plans touch the guides. Every line comes from the Android app's own strings
  * (waylock/feature/*, waylock/app/src/main/res/values/strings.xml), the website's /plans and /privacy, and the
- * other guides here. Screens are described as the internal-testing build has them; device checks remain open.
+ * other guides here. Screens are described as the current app has them; some route controls still wait for a check on a phone.
  */
 
 export const homeDefinition = words['home.definition'];

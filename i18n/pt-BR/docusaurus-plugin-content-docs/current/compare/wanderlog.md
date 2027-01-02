@@ -33,7 +33,7 @@ A [comparação completa](https://waylock.aoneahsan.com/compare/wanderlog) tem o
 
 O Waylock ainda não importa dados de outros apps, então você começa do zero.
 
-1. O Waylock está em teste interno. A instalação pública ainda não está disponível.
+1. O Waylock ainda não está no Google Play. Você baixa pelo [site do Waylock](https://waylock.aoneahsan.com/download).
 2. Entre com o Google.
 3. No Planejador de viagens, defina de onde você sai e aonde chega, e peça uma parada pela distância ao longo da estrada.
 4. Fique com o Wanderlog até ter testado uma rota.

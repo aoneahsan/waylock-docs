@@ -1,10 +1,11 @@
 /**
  * Every place Waylock is released — the ONLY place a store or surface URL lives in this docs site
  * (standard aoneahsan-cccs-platform-links). Each surface passed its release proof on `verified`:
- * the website and this site answered 200. The Android app is in internal testing, so it is not listed.
+ * the website, its download page and this site answered 200. Android links the download page, never a file, and is
+ * primary because Waylock is a phone app. Google Play joins the list when the listing is live.
  * Its words are in i18n/<language>/words/apps.json, under the surface's id.
  */
-export type PlatformId = 'web' | 'docs';
+export type PlatformId = 'android' | 'web' | 'docs';
 
 export interface Platform {
   id: PlatformId;
@@ -14,7 +15,8 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', href: 'https://waylock.aoneahsan.com', primary: true, verified: '2026-11-20'},
+  {id: 'android', href: 'https://waylock.aoneahsan.com/download', primary: true, verified: '2027-01-02'},
+  {id: 'web', href: 'https://waylock.aoneahsan.com', verified: '2026-11-20'},
   {id: 'docs', href: 'https://waylock-docs.aoneahsan.com', verified: '2026-11-20'},
 ];
 

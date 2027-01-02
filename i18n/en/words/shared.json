@@ -52,8 +52,8 @@
   "notice.terms": "By using Waylock, you agree to our {privacy} and {terms}.",
   "guide.byline": "By the Waylock team · Last updated: {date}",
   "guide.checkedOn": " as of {date}",
-  "guide.build.version": "The current Android build identifies itself as version {version} (code {code}), but its route controls still need device checks before these guides can give steps, and Play submission remains open.",
-  "guide.build": "The current Android build's route controls still need device checks before these guides can give steps, and Play submission remains open.",
+  "guide.build.version": "The current Android app is version {version} (code {code}). Some of its route controls have not finished their checks on a physical phone.",
+  "guide.build": "Some route controls in the current Android app have not finished their checks on a physical phone.",
   "language.name": "Language",
   "language.choose": "Read Waylock in"
 }

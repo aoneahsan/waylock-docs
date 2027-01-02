@@ -82,4 +82,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## 今の状況 {/* #where-things-stand */}
 
-API、MCP アドレス、Webhook、2段階ログインは、2026年11月21日から公開しています。Android アプリは内部テスト中のため（[公開状況](../release-status.md)）、多くの人はウェブサイトの「他のアプリ」を使います。ここの変更は、[変更履歴](./changelog.md)に載せています。
+API、MCP アドレス、Webhook、2段階ログインは、2026年11月21日から公開しています。Android 版 Waylock もどなたでも使えるので（[公開状況](../release-status.md)）、「他のアプリ」はウェブサイトでもアプリでも使えます。ここの変更は、[変更履歴](./changelog.md)に載せています。

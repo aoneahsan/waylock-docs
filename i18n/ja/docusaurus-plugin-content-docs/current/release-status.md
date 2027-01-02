@@ -1,7 +1,7 @@
 ---
 id: release-status
-title: Waylock はもう使えますか？
-description: "Android 版 Waylock の公開状況。招待制の内部テスト、残っている実機確認、Google Play に掲載されるまでに必要なことをまとめています。"
+title: "Waylock は使えますか？"
+description: "Android 版 Waylock は、どなたでも Waylock ウェブサイトから入手できます。インストールとアップデートの方法、まだ確認中のこと、Google Play の状況をまとめています。"
 sidebar_label: 公開状況
 sidebar_position: 1
 slug: /release-status
@@ -9,14 +9,28 @@ slug: /release-status
 
 import {BuildStatus, GuideByline} from '@site/src/components/ReleaseFacts';
 
-# Waylock はもう使えますか？
+# Waylock は使えますか？
 
 <GuideByline path="/guide/release-status/" />
 
-Waylock は内部テスト中です。一般向けのインストールはまだできません。招待されたテスターは、非公開の参加リンクを使って Google Play からインストールします。オープンテストか正式公開が始まったら、このページから Google Play へリンクします。プランはアプリの中ではなく、[ウェブサイト](https://waylock.aoneahsan.com/plans)で Polar を通じて購入します。
+Android 版 Waylock は、どなたでも使えます。[Waylock ウェブサイトからダウンロード](https://waylock.aoneahsan.com/download)してください。Google Play にはまだありません。Android 8.0 以降が必要です。アカウントは、[ウェブサイト](https://waylock.aoneahsan.com/account)かアプリで、Google を使って作ります。無料プランに支払いはいりません。Pro とファミリーは、アプリの中ではなく、[ウェブサイト](https://waylock.aoneahsan.com/plans)で Polar を通じて購入します。
 
-<BuildStatus /> このガイドに書いてあるのは予定している操作で、実機で確かめた手順ではありません。
+<BuildStatus /> 確認が終わるまで、このガイドでは、操作がどう動く設計かを説明しています。
+
+## Waylock はどうやってインストールしますか？ {/* #how-do-i-install-waylock */}
+
+1. スマホで[ダウンロードページ](https://waylock.aoneahsan.com/download)を開き、アプリをダウンロードします。
+2. ダウンロードしたファイルを開きます。ブラウザからのインストールを許可するか、Android が一度だけ聞くことがあります。許可して戻ります。
+3. 「インストール」をタップします。
+
+## アップデートするには？ {/* #how-do-i-update-it */}
+
+新しいバージョンが出るとアプリが知らせ、「アップデート」ボタンでダウンロードページが開きます。古いバージョンの上から新しいバージョンをインストールしてください。先にアンインストールする必要はありません。
+
+## Waylock が Google Play に載ると、何が変わりますか？ {/* #what-changes-when-waylock-comes-to-google-play */}
+
+ウェブサイトからインストールした場合は、Google Play からインストールする前に、一度だけアンインストールが必要です。2つは別々の鍵で署名されているため、Android は上書きでインストールできません。
 
 ## 次はどこで確認できますか？ {/* #where-can-i-check-again */}
 
-このページをまた見てください。変更があれば、日付付きで載せます。製品についての一般的な質問は、[Waylock チーム](mailto:aoneahsan@gmail.com)へメールしてください。公開されたページとアプリを確認してから、このページを更新します。
+公開に動きがあれば、このページも変わります。Waylock が Google Play に載ったら、ここからリンクします。製品についての一般的な質問は、[Waylock チーム](mailto:aoneahsan@gmail.com)へメールしてください。

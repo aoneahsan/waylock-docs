@@ -52,8 +52,8 @@
   "notice.terms": "使用 Waylock 即表示你同意我们的{privacy}和{terms}。",
   "guide.byline": "Waylock 团队 · 最后更新：{date}",
   "guide.checkedOn": "（截至 {date}）",
-  "guide.build.version": "当前的 Android 版本标识为 {version}（代码 {code}），但其中的路线操作仍需在设备上检查，这些指南才能给出具体步骤；提交 Google Play 一事也尚未完成。",
-  "guide.build": "当前 Android 版本中的路线操作仍需在设备上检查，这些指南才能给出具体步骤；提交 Google Play 一事也尚未完成。",
+  "guide.build.version": "当前的 Android 应用是版本 {version}（代码 {code}）。其中部分路线操作还没有完成在真机上的检查。",
+  "guide.build": "当前 Android 应用中，部分路线操作还没有完成在真机上的检查。",
   "language.name": "语言",
   "language.choose": "选择 Waylock 的阅读语言"
 }

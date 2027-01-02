@@ -32,4 +32,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 - [Проверка лицензии](/guide/white-label/verify)
 - [Вопросы покупателей](/guide/white-label/faq)
 
-Waylock проходит внутреннее тестирование в Google Play и пока не открыт для всех. Лицензионная копия публикуется под собственным аккаунтом разработчика покупателя.
+Waylock для Android открыт для всех на [сайте Waylock](https://waylock.aoneahsan.com/download), а в Google Play его пока нет. Лицензионная копия публикуется под собственным аккаунтом разработчика покупателя.

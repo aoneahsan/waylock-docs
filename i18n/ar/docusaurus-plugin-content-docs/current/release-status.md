@@ -1,7 +1,7 @@
 ---
 id: release-status
-title: هل Waylock متاح الآن؟
-description: "أين وصل إصدار Waylock لنظام Android: اختبار داخلي بالدعوة، وفحوص الأجهزة التي ما زالت مفتوحة، وما يجب أن يحدث قبل الظهور على Google Play."
+title: "هل Waylock متاح؟"
+description: "Waylock لنظام Android متاح للجميع من موقع Waylock. كيف تثبّته وتحدّثه، وما الذي ما زال قيد الفحص، وأين وصل أمر Google Play."
 sidebar_label: حالة الإصدار
 sidebar_position: 1
 slug: /release-status
@@ -9,14 +9,28 @@ slug: /release-status
 
 import {BuildStatus, GuideByline} from '@site/src/components/ReleaseFacts';
 
-# هل Waylock متاح الآن؟
+# هل Waylock متاح؟
 
 <GuideByline path="/guide/release-status/" />
 
-Waylock في مرحلة الاختبار الداخلي. والتثبيت العام غير متاح بعد. يثبّته المختبرون المدعوون من Google Play عبر رابط الاشتراك الخاص. وستضع هذه الصفحة رابط Google Play حين يبدأ الاختبار المفتوح أو الإصدار العام. تُشترى الباقات من [الموقع](https://waylock.aoneahsan.com/plans) عبر Polar، لا من داخل التطبيق.
+Waylock لنظام Android متاح للجميع. [نزّله من موقع Waylock](https://waylock.aoneahsan.com/download)، فهو غير متوفر على Google Play بعد. يحتاج إلى Android 8.0 أو أحدث. أنشئ حسابك بواسطة Google من [الموقع](https://waylock.aoneahsan.com/account) أو من التطبيق. الباقة المجانية لا تحتاج إلى أي دفع. أما Pro والباقة العائلية فتُشتريان من [الموقع](https://waylock.aoneahsan.com/plans) عبر Polar، لا من داخل التطبيق.
 
-<BuildStatus /> تصف هذه الأدلة أدوات مقصودة، لا تعليمات أُثبتت على جهاز.
+<BuildStatus /> وحتى تكتمل تلك الفحوص، تصف هذه الأدلة كيف صُمّمت الأدوات لتعمل.
+
+## كيف أثبّت Waylock؟ {/* #how-do-i-install-waylock */}
+
+1. افتح [صفحة التنزيل](https://waylock.aoneahsan.com/download) على هاتفك ونزّل التطبيق.
+2. افتح الملف الذي نزّلته. قد يطلب منك Android مرة واحدة السماح بالتثبيت من متصفحك. اسمح بذلك ثم ارجع.
+3. اضغط «تثبيت».
+
+## كيف أحدّثه؟ {/* #how-do-i-update-it */}
+
+يخبرك التطبيق حين يصدر إصدار أحدث، ويفتح زر «تحديث» فيه صفحة التنزيل. ثبّت الإصدار الجديد فوق القديم. لا تُزل التطبيق أولًا.
+
+## ما الذي يتغيّر حين يصل Waylock إلى Google Play؟ {/* #what-changes-when-waylock-comes-to-google-play */}
+
+إن ثبّته من الموقع، فستحتاج إلى إزالة تلك النسخة مرة واحدة قبل التثبيت من Google Play. فالنسختان موقّعتان بمفتاحين مختلفين، ولا يستطيع Android تثبيت إحداهما فوق الأخرى.
 
 ## أين أراجع الحالة لاحقًا؟ {/* #where-can-i-check-again */}
 
-عُد إلى هذه الصفحة لتجد تحديثًا مؤرّخًا. ولأي سؤال عادي عن المنتج، راسل [فريق Waylock](mailto:aoneahsan@gmail.com). سنحدّث الصفحة بعد أن نراجع صفحة المتجر العامة والتطبيق المنشور.
+تتغيّر هذه الصفحة حين يتغيّر الإصدار، وستجد فيها رابط Google Play حين يصبح Waylock هناك. ولأي سؤال عادي عن المنتج، راسل [فريق Waylock](mailto:aoneahsan@gmail.com).

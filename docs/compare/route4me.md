@@ -41,7 +41,7 @@ The [full comparison](https://waylock.aoneahsan.com/compare/route4me) has both s
 
 Waylock has no import from other apps yet, so this is a fresh start.
 
-1. Waylock is in internal testing. Public installation is not available yet.
+1. Waylock is not on Google Play yet. You download it from the [Waylock website](https://waylock.aoneahsan.com/download).
 2. Sign in with Google.
 3. On the Delivery planner, add your stops, hold any that must keep their place, and get the order.
 4. Keep Route4Me until you have tried a route.

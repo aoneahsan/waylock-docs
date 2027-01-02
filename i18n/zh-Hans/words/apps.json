@@ -1,15 +1,19 @@
 {
+  "android.name": "Android 应用",
+  "android.title": "Android 应用",
+  "android.text": "规划站点，固定不能动的站点，再按路线行驶。适用于 Android 8.0 或更新版本。",
+  "android.cta": "下载应用",
   "web.name": "Waylock 网站",
   "web.title": "网站",
   "web.text": "Waylock 是做什么的、有哪些套餐，还有你的账户。",
   "web.cta": "打开网站",
   "docs.name": "指南",
   "docs.title": "这些指南",
-  "docs.text": "计划中的路线操作，以及 Android 版的发布进展。",
+  "docs.text": "路线操作怎样运作、怎样安装应用，以及 Android 版的发布进展。",
   "docs.cta": "阅读指南",
   "page.title": "获取 Waylock",
-  "page.metaTitle": "获取 Waylock：网站和这些指南",
-  "page.description": "Waylock 目前已发布的所有地方：网站和这些指南。Android 应用正在 Google Play 内部测试，所以还没有列在这里。",
-  "page.lead": "Android 版 Waylock 正在内部测试，所以还没有列在这里。你可以先到网站了解它，再把这些指南留在旁边的标签页里。",
+  "page.metaTitle": "获取 Waylock：Android 应用、网站和这些指南",
+  "page.description": "Waylock 目前已发布的所有地方：从 Waylock 网站下载的 Android 应用、网站本身和这些指南。还没有在 Google Play 上架。",
+  "page.lead": "Android 应用负责规划和行驶路线。网站上有你的账户、套餐和付款，其余的由这些指南说明。应用从 Waylock 网站下载；它还没有在 Google Play 上架。",
   "page.here": "你正在阅读"
 }

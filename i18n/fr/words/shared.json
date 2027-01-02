@@ -52,8 +52,8 @@
   "notice.terms": "En utilisant Waylock, vous acceptez notre {privacy} et nos {terms}.",
   "guide.byline": "Par l’équipe Waylock · Dernière mise à jour : {date}",
   "guide.checkedOn": " au {date}",
-  "guide.build.version": "La version Android actuelle porte le numéro {version} (code {code}), mais ses commandes d’itinéraire doivent encore être vérifiées sur appareil avant que ces guides puissent donner des étapes, et l’envoi sur Play reste à faire.",
-  "guide.build": "Les commandes d’itinéraire de la version Android actuelle doivent encore être vérifiées sur appareil avant que ces guides puissent donner des étapes, et l’envoi sur Play reste à faire.",
+  "guide.build.version": "L’application Android actuelle est la version {version} (code {code}). Certaines de ses commandes d’itinéraire n’ont pas encore passé toutes leurs vérifications sur un vrai téléphone.",
+  "guide.build": "Certaines commandes d’itinéraire de l’application Android actuelle n’ont pas encore passé toutes leurs vérifications sur un vrai téléphone.",
   "language.name": "Langue",
   "language.choose": "Lire Waylock en"
 }

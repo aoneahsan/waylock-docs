@@ -13,10 +13,10 @@ export const homeIntro = [
 export type HomeLink = {title: string; text: string; href: string; external?: boolean};
 
 export const startSteps: HomeLink[] = [
+  {title: words['home.step.download.title'], text: words['home.step.download.text'], href: 'https://waylock.aoneahsan.com/download', external: true},
   {title: words['home.step.release.title'], text: words['home.step.release.text'], href: '/guide/release-status/'},
   {title: words['home.step.routes.title'], text: words['home.step.routes.text'], href: '/guide/route-controls/'},
   {title: words['home.step.plans.title'], text: words['home.step.plans.text'], href: 'https://waylock.aoneahsan.com/plans', external: true},
-  {title: words['home.step.download.title'], text: words['home.step.download.text'], href: 'https://waylock.aoneahsan.com/download', external: true},
 ];
 
 export const popularGuides: HomeLink[] = [

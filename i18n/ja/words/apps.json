@@ -1,15 +1,19 @@
 {
+  "android.name": "Android アプリ",
+  "android.title": "Android アプリ",
+  "android.text": "停車地を計画し、動かせない停車地を固定して、ルートを走ります。Android 8.0 以降向けです。",
+  "android.cta": "アプリをダウンロード",
   "web.name": "Waylock ウェブサイト",
   "web.title": "ウェブサイト",
   "web.text": "Waylock でできること、プラン、アカウント。",
   "web.cta": "ウェブサイトを開く",
   "docs.name": "ガイド",
   "docs.title": "このガイド",
-  "docs.text": "計画中のルート操作と、Android 版の公開状況。",
+  "docs.text": "ルート操作の動き、アプリのインストール方法、Android 版の公開状況。",
   "docs.cta": "ガイドを読む",
   "page.title": "Waylock を入手",
-  "page.metaTitle": "Waylock を入手: ウェブサイトとこのガイド",
-  "page.description": "今 Waylock が公開されている場所は、ウェブサイトとこのガイドです。Android アプリは Google Play で内部テスト中のため、まだここには載せていません。",
-  "page.lead": "Android 版 Waylock は内部テスト中のため、まだここには載せていません。ウェブサイトで内容を読み、このガイドも別のタブに開いておいてください。",
+  "page.metaTitle": "Waylock を入手: Android アプリ、ウェブサイト、このガイド",
+  "page.description": "今 Waylock が公開されている場所は、Waylock ウェブサイトからダウンロードする Android アプリ、ウェブサイト、このガイドです。Google Play にはまだありません。",
+  "page.lead": "ルートの計画と運転は Android アプリで行います。アカウント、プラン、支払いはウェブサイトにあり、そのほかはこのガイドで説明します。アプリは Waylock ウェブサイトからダウンロードします。Google Play にはまだありません。",
   "page.here": "今読んでいるページです"
 }

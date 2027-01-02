@@ -32,4 +32,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 - [检查授权](/guide/white-label/verify)
 - [买家常问的问题](/guide/white-label/faq)
 
-Waylock 正在 Google Play 内部测试，尚未公开。授权版本在买家自己的开发者账户下发布。
+Android 版 Waylock 已向所有人开放，可从 [Waylock 网站](https://waylock.aoneahsan.com/download)下载，还没有在 Google Play 上架。授权版本在买家自己的开发者账户下发布。

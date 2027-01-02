@@ -6,6 +6,7 @@
 import {existsSync, readdirSync, readFileSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {findRetiredWords} from './content-lint.ts';
 import {contentPolicy} from './content-policy.mts';
 import {DEFAULT_LOCALE, LOCALES, PUBLISHED, alternates, localeBase, pagePath, websiteHref, type LocaleId} from '../i18n/locales.ts';
 
@@ -149,7 +150,7 @@ function checkAbout(html: string, nodes: Node[], where: string): void {
   const main = html.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? '';
   const button = tags(main, 'a').map(attributes).find(found => found.href === 'https://aoneahsan.com/');
   if (!button || button.target !== '_blank' || button.rel !== 'noopener') fail(where, 'the portfolio button is not a followed new-tab link to https://aoneahsan.com/');
-  // The app has no public release: no publication date may be claimed anywhere on the page.
+  // The page is about a person and a product in progress: no publication date may be claimed anywhere on it.
   if (/datePublished/.test(html)) fail(where, 'a datePublished is claimed');
   const days = tags(main, 'time').map(attributes).map(found => found.datetime ?? '').filter(day => day);
   const stops = days.slice(1);
@@ -302,6 +303,7 @@ function run(): void {
     if (page === '/about-developer/') checkAbout(html, nodes, route);
   }
   checkLanguages(canonicals, titles);
+  for (const {path, found} of findRetiredWords(outDir, ['.'])) fail(path, `says "${found}", which was retired when Waylock opened to everyone`);
   for (const {route, item} of crumbs) if (!canonicals.has(item)) fail(route, `breadcrumb data names ${item}, which is not a page's own address`);
   for (const id of PUBLISHED) for (const product of products) if (!canonicals.has(`${host}${localeBase(id)}ecosystem/${product.id}/`)) fail(`${localeBase(id)}ecosystem/${product.id}/`, 'the product has no page');
   const named = new Set([...sitemap.matchAll(/hreflang="([^"]+)"/g)].map(([, lang]) => lang));

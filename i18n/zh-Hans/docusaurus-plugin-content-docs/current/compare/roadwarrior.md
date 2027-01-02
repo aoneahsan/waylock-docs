@@ -40,7 +40,7 @@ Waylock：免费版 $0，Pro 每月 $9.99 或每年 $99.90。家庭版每月 $26
 
 Waylock 目前还不能从其他应用导入，所以要重新开始。
 
-1. Waylock 正在内部测试。目前还不能公开安装。
+1. Waylock 还没有在 Google Play 上架。请从 [Waylock 网站](https://waylock.aoneahsan.com/download)下载。
 2. 用 Google 登录。
 3. 在配送规划中添加站点，固定那些必须留在原位的，然后得到顺序。
 4. 试过一条路线之前，先留着 RoadWarrior。

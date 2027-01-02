@@ -37,7 +37,7 @@ La [comparación completa](https://waylock.aoneahsan.com/compare/zeo) tiene los 
 
 Waylock todavía no importa datos de otras apps, así que empiezas de cero.
 
-1. Waylock está en pruebas internas. La instalación pública todavía no está disponible.
+1. Waylock todavía no está en Google Play. Se descarga desde el [sitio web de Waylock](https://waylock.aoneahsan.com/download).
 2. Inicia sesión con Google.
 3. En el Planificador de entregas, agrega tus paradas, deja fijas las que no pueden moverse y obtén el orden.
 4. Conserva Zeo Route Planner hasta que hayas probado una ruta.

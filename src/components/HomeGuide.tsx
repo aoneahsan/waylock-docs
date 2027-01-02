@@ -20,7 +20,7 @@ function Terms({rows}: {rows: GuideTerm[]}): React.JSX.Element {
   return <dl>{rows.map(row => <div key={row.term}><dt>{row.term}</dt><dd>{row.text}</dd></div>)}</dl>;
 }
 
-/** Setup, first run and the two first tasks: what a new tester reads before the first route. */
+/** Setup, first run and the two first tasks: what a new driver reads before the first route. */
 export function HomeGettingStarted(): React.JSX.Element {
   return <>
     <section id="setup" className="guide-about" aria-labelledby="setup-title">

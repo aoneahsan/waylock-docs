@@ -7,7 +7,7 @@
   "kind": "product",
   "tagline": "Keep the stops you chose",
   "definition": "Waylock is an Android route planner for drivers with several stops in a day: hold the stops that cannot move, and Waylock puts the rest in order around them.",
-  "description": "Waylock for Android holds the delivery stops that cannot move, orders the rest and keeps your chosen route on the map. In internal testing, not yet public.",
+  "description": "Waylock for Android holds the delivery stops that cannot move, orders the rest and keeps your chosen route on the map. Download it from the Waylock website.",
   "primaryKeyword": "android route planner",
   "secondaryKeywords": [
     "delivery route planner",
@@ -119,9 +119,9 @@
     },
     {
       "label": "Release",
-      "value": "Play internal testing by invitation; no public install yet",
+      "value": "Open to everyone from the Waylock website; not on Google Play yet",
       "source": "/download",
-      "checkedOn": "2026-12-21"
+      "checkedOn": "2027-01-02"
     },
     {
       "label": "Publisher",

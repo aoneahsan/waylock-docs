@@ -33,7 +33,7 @@ La [comparaison complète](https://waylock.aoneahsan.com/compare/magic-earth) do
 
 Waylock n’importe encore rien d’autres applications : vous repartez donc de zéro.
 
-1. Waylock est en test interne. L’installation publique n’est pas encore disponible.
+1. Waylock n’est pas encore sur Google Play. Il se télécharge depuis le [site web de Waylock](https://waylock.aoneahsan.com/download).
 2. Connectez-vous avec Google.
 3. Dans le Planificateur de trajets, fixez le départ et l’arrivée, puis demandez un arrêt selon la distance sur la route.
 4. Gardez Magic Earth jusqu’à ce que vous ayez essayé un itinéraire.

@@ -32,4 +32,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 - [لائسنس کی جانچ](/guide/white-label/verify)
 - [خریدار جو سوال پوچھتے ہیں](/guide/white-label/faq)
 
-Waylock، Google Play کی اندرونی ٹیسٹنگ میں ہے اور ابھی عام لوگوں کے لیے نہیں۔ لائسنس والی کاپی خریدار کے اپنے ڈویلپر اکاؤنٹ سے شائع ہوتی ہے۔
+Android کے لیے Waylock سب کے لیے کھلا ہے، [Waylock کی ویب سائٹ](https://waylock.aoneahsan.com/download) سے، اور ابھی Google Play پر نہیں ہے۔ لائسنس والی کاپی خریدار کے اپنے ڈویلپر اکاؤنٹ سے شائع ہوتی ہے۔

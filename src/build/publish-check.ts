@@ -26,7 +26,7 @@ const required = [
 export async function checkPublication({siteDir, outDir}: {siteDir: string; outDir: string}): Promise<void> {
   const gate = JSON.parse(readFileSync(join(siteDir, 'src/content/publication.json'), 'utf8')) as Gate;
   const pending = required.filter(key => gate[key] !== true);
-  for (const [flag, line] of [['signedDeviceRouteProof', 'Device proof is still missing.'],
+  for (const [flag, line] of [['signedDeviceRouteProof', 'have not finished their checks on a physical phone'],
     ['hostedDeletionAndStatusProof', 'has not yet passed a live deletion test']] as const) {
     const claimed = ['release-status', 'route-controls', 'account-and-data']
       .some(page => readFileSync(join(siteDir, `docs/${page}.md`), 'utf8').includes(line));

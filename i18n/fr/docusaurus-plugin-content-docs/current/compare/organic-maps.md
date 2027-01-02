@@ -35,7 +35,7 @@ La [comparaison complète](https://waylock.aoneahsan.com/compare/organic-maps) d
 
 Waylock n’importe encore rien d’autres applications : vous repartez donc de zéro.
 
-1. Waylock est en test interne. L’installation publique n’est pas encore disponible.
+1. Waylock n’est pas encore sur Google Play. Il se télécharge depuis le [site web de Waylock](https://waylock.aoneahsan.com/download).
 2. Connectez-vous avec Google.
 3. Dans le Planificateur de trajets, fixez le départ et l’arrivée, puis demandez un arrêt selon la distance sur la route.
 4. Gardez Organic Maps jusqu’à ce que vous ayez essayé un itinéraire.

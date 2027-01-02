@@ -1,15 +1,19 @@
 {
+  "android.name": "Android app",
+  "android.title": "The Android app",
+  "android.text": "Plan the stops, hold the ones that cannot move and drive the route. For Android 8.0 or newer.",
+  "android.cta": "Download the app",
   "web.name": "Waylock website",
   "web.title": "The website",
   "web.text": "What Waylock is for, its plans, and your account.",
   "web.cta": "Open the website",
   "docs.name": "Guides",
   "docs.title": "These guides",
-  "docs.text": "The planned route controls and where the Android release stands.",
+  "docs.text": "How the route controls work, how to install the app and where the Android release stands.",
   "docs.cta": "Read the guides",
   "page.title": "Get Waylock",
-  "page.metaTitle": "Get Waylock: the website and these guides",
-  "page.description": "Every place Waylock is released today: the website and these guides. The Android app is in Google Play internal testing, so it is not listed here yet.",
-  "page.lead": "Waylock for Android is in internal testing, so it is not listed here yet. Read about it on the website, and keep these guides a tab away.",
+  "page.metaTitle": "Get Waylock: the Android app, the website and these guides",
+  "page.description": "Every place Waylock is released today: the Android app, downloaded from the Waylock website, the website itself and these guides. Not on Google Play yet.",
+  "page.lead": "The Android app plans and drives the route. The website holds your account, plan and payment, and these guides explain the rest. The app is downloaded from the Waylock website; it is not on Google Play yet.",
   "page.here": "You're reading them"
 }

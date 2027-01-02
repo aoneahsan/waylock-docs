@@ -32,4 +32,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 - [التحقق من ترخيص](/guide/white-label/verify)
 - [أسئلة يطرحها المشترون](/guide/white-label/faq)
 
-Waylock في مرحلة الاختبار الداخلي على Google Play وليس متاحًا للعموم بعد. وتُنشر النسخة المرخّصة من حساب المطوّر الخاص بالمشتري.
+Waylock لنظام Android متاح للجميع من [موقع Waylock](https://waylock.aoneahsan.com/download)، وهو غير متوفر على Google Play بعد. وتُنشر النسخة المرخّصة من حساب المطوّر الخاص بالمشتري.

@@ -32,4 +32,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 - [ライセンスを確認する](/guide/white-label/verify)
 - [購入を考える方からの質問](/guide/white-label/faq)
 
-Waylock は Google Play で内部テスト中で、まだ一般公開していません。ライセンス版は、購入した方自身のデベロッパーアカウントで公開します。
+Android 版 Waylock は、どなたでも [Waylock ウェブサイト](https://waylock.aoneahsan.com/download)から入手できます。Google Play にはまだありません。ライセンス版は、購入した方自身のデベロッパーアカウントで公開します。

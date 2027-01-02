@@ -52,8 +52,8 @@
   "notice.terms": "Ao usar o Waylock, você concorda com nossa {privacy} e nossos {terms}.",
   "guide.byline": "Pela equipe do Waylock · Última atualização: {date}",
   "guide.checkedOn": " em {date}",
-  "guide.build.version": "O build atual do Android se identifica como versão {version} (código {code}), mas os controles de rota ainda precisam de testes em aparelhos antes que estes guias possam dar passos, e o envio ao Play continua em aberto.",
-  "guide.build": "Os controles de rota do build atual do Android ainda precisam de testes em aparelhos antes que estes guias possam dar passos, e o envio ao Play continua em aberto.",
+  "guide.build.version": "O app Android atual é a versão {version} (código {code}). Alguns dos controles de rota dele ainda não terminaram os testes num celular de verdade.",
+  "guide.build": "Alguns controles de rota do app Android atual ainda não terminaram os testes num celular de verdade.",
   "language.name": "Idioma",
   "language.choose": "Leia o Waylock em"
 }

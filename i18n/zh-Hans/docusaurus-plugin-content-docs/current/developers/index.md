@@ -82,4 +82,4 @@ import {GuideByline} from '@site/src/components/ReleaseFacts';
 
 ## 目前的进展 {/* #where-things-stand */}
 
-API、MCP 地址、Webhook 和两步登录自 2026 年 11 月 21 日起上线。Android 应用本身正在内部测试（见[发布状态](../release-status.md)），所以多数人是在网站上使用“其他应用”。这一部分的更改列在[更新日志](./changelog.md)中。
+API、MCP 地址、Webhook 和两步登录自 2026 年 11 月 21 日起上线。Android 版 Waylock 也已向所有人开放（见[发布状态](../release-status.md)），所以你可以在网站上或应用内使用“其他应用”。这一部分的更改列在[更新日志](./changelog.md)中。

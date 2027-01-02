@@ -1,4 +1,4 @@
-import {readdirSync, readFileSync} from 'node:fs';
+import {readdirSync, readFileSync, statSync} from 'node:fs';
 import {join} from 'node:path/posix';
 
 const roots = ['docs', 'i18n', 'src/pages', 'src/content', 'src/components', 'src/theme', 'static'];
@@ -9,6 +9,37 @@ const badText = /NEEDS DECISION|SELF-CHECK|Mount check|Editorial status|Publicat
 
 /** A marker only in capitals: "held until" is also ordinary English (a product page's line about lab results). */
 const heldText = /\bHELD UNTIL\b/;
+
+/**
+ * The release status Waylock had until 2 January 2027, when it opened to everyone, in each language's own words.
+ * No page, picture, feed or build file may say it again. Records keep their old wording.
+ */
+const retiredWords = new RegExp([
+  String.raw`internal[\s-]+test`, String.raw`check\s+availability`,
+  '内部测试', '查看能否安装', '还不能公开安装',
+  'इंटरनल टेस्ट', 'उपलब्धता देखें',
+  'pruebas? internas?', 'ver disponibilidad', 'الاختبار الداخلي', 'اختبار داخلي', 'مراجعة التوفر',
+  'tests? internes?', 'voir la disponibilité', 'testes? internos?',
+  'внутренн[а-яё]+ тестировани', 'проверить доступность', '内部テスト', '提供状況を確認',
+  'اندرونی ٹیسٹنگ', 'دستیابی دیکھیں',
+].join('|'), 'i');
+const ownFile = 'src/build/content-lint.ts';
+const published = ['docs', 'i18n', 'src', 'static', 'seo/project.seo.json', 'docusaurus.config.ts', 'sidebars.ts', 'README.md'];
+
+/** Every text file under `roots` that still gives the retired release status, with the words it uses. */
+export function findRetiredWords(baseDir: string, roots: readonly string[] = published): Array<{path: string; found: string}> {
+  const hits: Array<{path: string; found: string}> = [];
+  const inspect = (path: string): void => {
+    if (records.has(path) || path === ownFile) return;
+    const file = join(baseDir, path);
+    if (statSync(file).isDirectory()) {for (const name of readdirSync(file)) inspect(join(path, name)); return;}
+    if (!/\.(?:mdx?|m?[jt]sx?|json|txt|xml|html|svg|css|webmanifest)$/.test(path)) return;
+    const found = readFileSync(file, 'utf8').match(retiredWords)?.[0];
+    if (found) hits.push({path, found});
+  };
+  for (const root of roots) inspect(root);
+  return hits;
+}
 
 /** Returns one line per shipped file with a forbidden name, an editorial marker or credential-like text. */
 export function findContentFailures(siteDir: string): string[] {
@@ -24,5 +55,6 @@ export function findContentFailures(siteDir: string): string[] {
     }
   };
   for (const root of roots) inspect(root);
+  for (const {path, found} of findRetiredWords(siteDir)) failures.push(`Retired release status "${found}": ${path}`);
   return failures;
 }

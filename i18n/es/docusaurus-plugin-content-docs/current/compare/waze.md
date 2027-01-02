@@ -33,7 +33,7 @@ La [comparación completa](https://waylock.aoneahsan.com/compare/waze) tiene los
 
 Waylock todavía no importa datos de otras apps, así que empiezas de cero.
 
-1. Waylock está en pruebas internas. La instalación pública todavía no está disponible.
+1. Waylock todavía no está en Google Play. Se descarga desde el [sitio web de Waylock](https://waylock.aoneahsan.com/download).
 2. Inicia sesión con Google.
 3. En el Planificador de viajes, pon dónde empiezas y dónde terminas, y pide una parada por distancia a lo largo de la carretera.
 4. Conserva Waze hasta que hayas probado una ruta.

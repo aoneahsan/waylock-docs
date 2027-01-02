@@ -1,15 +1,19 @@
 {
+  "android.name": "App Android",
+  "android.title": "O app Android",
+  "android.text": "Planeje as paradas, trave as que não podem mudar e dirija a rota. Para Android 8.0 ou mais recente.",
+  "android.cta": "Baixar o app",
   "web.name": "Site do Waylock",
   "web.title": "O site",
   "web.text": "Para que serve o Waylock, os planos e sua conta.",
   "web.cta": "Abrir o site",
   "docs.name": "Guias",
   "docs.title": "Estes guias",
-  "docs.text": "Os controles de rota planejados e em que ponto está o lançamento para Android.",
+  "docs.text": "Como os controles de rota funcionam, como instalar o app e em que ponto está o lançamento para Android.",
   "docs.cta": "Ler os guias",
   "page.title": "Obter o Waylock",
-  "page.metaTitle": "Obter o Waylock: o site e estes guias",
-  "page.description": "Todos os lugares em que o Waylock já está disponível: o site e estes guias. O app Android está em teste interno no Google Play, por isso ainda não aparece aqui.",
-  "page.lead": "O Waylock para Android está em teste interno, por isso ainda não aparece aqui. Leia sobre ele no site e deixe estes guias numa aba ao lado.",
+  "page.metaTitle": "Obter o Waylock: o app Android, o site e estes guias",
+  "page.description": "Todos os lugares em que o Waylock já está disponível: o app Android, baixado pelo site do Waylock, o próprio site e estes guias. Ainda não está no Google Play.",
+  "page.lead": "O app Android planeja a rota e acompanha você nela. No site ficam sua conta, seu plano e seus pagamentos, e estes guias explicam o resto. O app é baixado pelo site do Waylock; ele ainda não está no Google Play.",
   "page.here": "Você já está neles"
 }

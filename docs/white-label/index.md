@@ -32,4 +32,4 @@ The [licence price page](https://waylock.aoneahsan.com/white-label/pricing) and 
 - [Checking a licence](/guide/white-label/verify)
 - [Questions buyers ask](/guide/white-label/faq)
 
-Waylock is in Google Play internal testing and is not public yet. A licensed copy is published under the buyer's own developer account.
+Waylock for Android is open to everyone from the [Waylock website](https://waylock.aoneahsan.com/download) and is not on Google Play yet. A licensed copy is published under the buyer's own developer account.

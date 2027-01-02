@@ -82,4 +82,4 @@ Keys, signing secrets and connected assistants are worth protecting. [Two-step s
 
 ## Where things stand
 
-The API, the MCP address, webhooks and two-step sign-in have been live since 21 November 2026. The Android app itself is in internal testing (see [release status](../release-status.md)), so most people reach Other apps on the website. Changes to this section are listed in the [changelog](./changelog.md).
+The API, the MCP address, webhooks and two-step sign-in have been live since 21 November 2026. Waylock for Android is open to everyone too (see [release status](../release-status.md)), so you can use Other apps on the website or in the app. Changes to this section are listed in the [changelog](./changelog.md).

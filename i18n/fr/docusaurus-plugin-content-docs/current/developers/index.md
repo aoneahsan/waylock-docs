@@ -82,4 +82,4 @@ Les clés, les secrets de signature et les assistants connectés méritent d’�
 
 ## Où en sont les choses {/* #where-things-stand */}
 
-L’API, l’adresse MCP, les webhooks et la connexion en deux étapes sont en service depuis le 21 novembre 2026. L’application Android elle-même est en test interne (voir [l’état de la version](../release-status.md)) : la plupart des gens passent donc par Autres applications sur le site web. Les changements de cette partie sont listés dans le [journal des changements](./changelog.md).
+L’API, l’adresse MCP, les webhooks et la connexion en deux étapes sont en service depuis le 21 novembre 2026. Waylock pour Android est lui aussi ouvert à tous (voir [l’état de la version](../release-status.md)) : vous pouvez donc utiliser Autres applications sur le site web ou dans l’application. Les changements de cette partie sont listés dans le [journal des changements](./changelog.md).

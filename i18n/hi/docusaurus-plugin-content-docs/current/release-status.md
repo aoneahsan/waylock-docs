@@ -1,7 +1,7 @@
 ---
 id: release-status
-title: "क्या Waylock अभी उपलब्ध है?"
-description: "Waylock की Android रिलीज़ कहाँ तक पहुँची है: आमंत्रण से इंटरनल टेस्टिंग, डिवाइस की जो जाँचें बाकी हैं, और Google Play की लिस्टिंग से पहले क्या होना है।"
+title: "क्या Waylock उपलब्ध है?"
+description: "Android के लिए Waylock सबके लिए खुला है, Waylock की वेबसाइट से। इंस्टॉल और अपडेट कैसे करें, कौन-सी जाँचें बाकी हैं, और Google Play की स्थिति क्या है।"
 sidebar_label: रिलीज़ की स्थिति
 sidebar_position: 1
 slug: /release-status
@@ -9,14 +9,28 @@ slug: /release-status
 
 import {BuildStatus, GuideByline} from '@site/src/components/ReleaseFacts';
 
-# क्या Waylock अभी उपलब्ध है?
+# क्या Waylock उपलब्ध है?
 
 <GuideByline path="/guide/release-status/" />
 
-Waylock की इंटरनल टेस्टिंग चल रही है। आम लोगों के लिए इंस्टॉल अभी उपलब्ध नहीं है। बुलाए गए टेस्टर Google Play से निजी ऑप्ट-इन लिंक के ज़रिए इंस्टॉल करते हैं। ओपन टेस्टिंग या प्रोडक्शन शुरू होने पर यह पेज Google Play का लिंक देगा। प्लान [वेबसाइट](https://waylock.aoneahsan.com/plans) पर Polar से ख़रीदे जाते हैं, ऐप में नहीं।
+Android के लिए Waylock सबके लिए खुला है। इसे [Waylock की वेबसाइट से डाउनलोड करें](https://waylock.aoneahsan.com/download); यह अभी Google Play पर नहीं है। फ़ोन पर Android 8.0 या उससे नया वर्शन चाहिए। Google से अपना खाता [वेबसाइट](https://waylock.aoneahsan.com/account) पर या ऐप में बनाएँ। मुफ़्त प्लान के लिए भुगतान नहीं करना पड़ता। Pro और परिवार प्लान [वेबसाइट](https://waylock.aoneahsan.com/plans) पर Polar से ख़रीदे जाते हैं, ऐप में नहीं।
 
-<BuildStatus /> ये गाइड बताती हैं कि नियंत्रण कैसे काम करने हैं; ये डिवाइस पर परखे हुए निर्देश नहीं हैं।
+<BuildStatus /> जब तक ये जाँचें पूरी न हों, ये गाइड बताती हैं कि नियंत्रणों को कैसे काम करने के लिए बनाया गया है।
+
+## Waylock कैसे इंस्टॉल करें? {/* #how-do-i-install-waylock */}
+
+1. फ़ोन पर [डाउनलोड पेज](https://waylock.aoneahsan.com/download) खोलें और ऐप डाउनलोड करें।
+2. डाउनलोड की गई फ़ाइल खोलें। Android एक बार ब्राउज़र से इंस्टॉल की अनुमति माँग सकता है। अनुमति दें और वापस जाएँ।
+3. “इंस्टॉल करें” पर टैप करें।
+
+## अपडेट कैसे करें? {/* #how-do-i-update-it */}
+
+नया वर्शन आने पर ऐप बताता है, और उसका “अपडेट” बटन डाउनलोड पेज खोलता है। नया वर्शन पुराने के ऊपर ही इंस्टॉल करें। पहले अनइंस्टॉल न करें।
+
+## Waylock के Google Play पर आने पर क्या बदलेगा? {/* #what-changes-when-waylock-comes-to-google-play */}
+
+अगर ऐप वेबसाइट से इंस्टॉल किया गया है, तो Google Play से इंस्टॉल करने से पहले उसे एक बार अनइंस्टॉल करना होगा। दोनों कॉपी अलग-अलग कुंजियों से साइन की गई हैं, इसलिए Android एक के ऊपर दूसरी नहीं चढ़ा सकता।
 
 ## फिर कहाँ देखें? {/* #where-can-i-check-again */}
 
-तारीख़ वाले अपडेट के लिए इसी पेज पर लौटें। प्रोडक्ट के सामान्य सवाल के लिए [Waylock की टीम](mailto:aoneahsan@gmail.com) को ईमेल करें। सार्वजनिक लिस्टिंग और रिलीज़ हुए ऐप को जाँचने के बाद हम यह पेज अपडेट करेंगे।
+रिलीज़ बदलने पर यह पेज भी बदलता है, और Waylock के Google Play पर आते ही यहाँ उसका लिंक होगा। प्रोडक्ट के सामान्य सवाल के लिए [Waylock की टीम](mailto:aoneahsan@gmail.com) को ईमेल करें।

@@ -82,4 +82,4 @@ Vale la pena proteger las claves, los secretos de firma y los asistentes conecta
 
 ## Cómo están las cosas {/* #where-things-stand */}
 
-La API, la dirección MCP, los webhooks y el inicio de sesión en dos pasos están activos desde el 21 de noviembre de 2026. La app para Android está en pruebas internas (mira el [estado del lanzamiento](../release-status.md)), así que la mayoría llega a Otras apps por el sitio web. Los cambios de esta sección aparecen en el [registro de cambios](./changelog.md).
+La API, la dirección MCP, los webhooks y el inicio de sesión en dos pasos están activos desde el 21 de noviembre de 2026. Waylock para Android también está abierto a todo el mundo (mira el [estado del lanzamiento](../release-status.md)), así que puedes usar Otras apps en el sitio web o en la app. Los cambios de esta sección aparecen en el [registro de cambios](./changelog.md).

@@ -1,15 +1,19 @@
 {
+  "android.name": "Application Android",
+  "android.title": "L’application Android",
+  "android.text": "Préparez les arrêts, verrouillez ceux qui ne peuvent pas bouger et suivez l’itinéraire. Pour Android 8.0 ou plus récent.",
+  "android.cta": "Télécharger l’application",
   "web.name": "Site web de Waylock",
   "web.title": "Le site web",
   "web.text": "À quoi sert Waylock, ses formules et votre compte.",
   "web.cta": "Ouvrir le site web",
   "docs.name": "Guides",
   "docs.title": "Ces guides",
-  "docs.text": "Les commandes d’itinéraire prévues et où en est la version Android.",
+  "docs.text": "Comment marchent les commandes d’itinéraire, comment installer l’application et où en est la version Android.",
   "docs.cta": "Lire les guides",
   "page.title": "Obtenir Waylock",
-  "page.metaTitle": "Obtenir Waylock : le site web et ces guides",
-  "page.description": "Où Waylock est publié aujourd’hui : le site web et ces guides. L’application Android est en test interne sur Google Play, elle n’est donc pas encore ici.",
-  "page.lead": "Waylock pour Android est en test interne, il n’est donc pas encore listé ici. Découvrez-le sur le site web, et gardez ces guides dans un onglet à côté.",
+  "page.metaTitle": "Obtenir Waylock : l’application Android, le site web et ces guides",
+  "page.description": "Où Waylock est publié aujourd’hui : l’application Android, à télécharger sur le site web de Waylock, le site lui-même et ces guides. Pas encore sur Google Play.",
+  "page.lead": "L’application Android prépare l’itinéraire et vous y accompagne. Le site web garde votre compte, votre formule et vos paiements, et ces guides expliquent le reste. L’application se télécharge depuis le site web de Waylock ; elle n’est pas encore sur Google Play.",
   "page.here": "Vous y êtes"
 }

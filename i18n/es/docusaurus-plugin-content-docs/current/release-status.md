@@ -1,7 +1,7 @@
 ---
 id: release-status
-title: ¿Waylock ya está disponible?
-description: "En qué punto está Waylock para Android: pruebas internas con invitación, las pruebas en dispositivos que faltan y lo que debe pasar antes de Google Play."
+title: "¿Waylock está disponible?"
+description: "Waylock para Android está abierto a todo el mundo desde su sitio web. Cómo instalarlo y actualizarlo, qué falta por comprobar y qué pasa con Google Play."
 sidebar_label: Estado del lanzamiento
 sidebar_position: 1
 slug: /release-status
@@ -9,14 +9,28 @@ slug: /release-status
 
 import {BuildStatus, GuideByline} from '@site/src/components/ReleaseFacts';
 
-# ¿Waylock ya está disponible?
+# ¿Waylock está disponible?
 
 <GuideByline path="/guide/release-status/" />
 
-Waylock está en pruebas internas. La instalación pública todavía no está disponible. Quienes tienen invitación la instalan desde Google Play con el enlace privado. Esta página tendrá el enlace a Google Play cuando empiecen las pruebas abiertas o la versión de producción. Los planes se compran en el [sitio web](https://waylock.aoneahsan.com/plans) a través de Polar, no en la app.
+Waylock para Android está abierto a todo el mundo. [Descárgalo desde el sitio web de Waylock](https://waylock.aoneahsan.com/download); todavía no está en Google Play. Necesita Android 8.0 o posterior. Crea tu cuenta con Google en el [sitio web](https://waylock.aoneahsan.com/account) o en la app. El plan Gratis no requiere ningún pago. Pro y Familia se compran en el [sitio web](https://waylock.aoneahsan.com/plans) a través de Polar, no en la app.
 
-<BuildStatus /> Estas guías describen cómo deben funcionar los controles, no instrucciones comprobadas en un dispositivo.
+<BuildStatus /> Hasta que terminen esas pruebas, estas guías describen cómo están diseñados los controles.
+
+## ¿Cómo instalo Waylock? {/* #how-do-i-install-waylock */}
+
+1. Abre la [página de descarga](https://waylock.aoneahsan.com/download) en tu teléfono y descarga la app.
+2. Abre el archivo descargado. Android puede pedirte una vez que permitas instalar desde tu navegador. Permítelo y vuelve.
+3. Toca Instalar.
+
+## ¿Cómo lo actualizo? {/* #how-do-i-update-it */}
+
+La app te avisa cuando hay una versión más nueva, y su botón Actualizar abre la página de descarga. Instala la versión nueva encima de la anterior. No desinstales antes.
+
+## ¿Qué cambia cuando Waylock llegue a Google Play? {/* #what-changes-when-waylock-comes-to-google-play */}
+
+Si lo instalaste desde el sitio web, tendrás que desinstalar esa copia una vez antes de instalar la de Google Play. Las dos copias están firmadas con claves distintas, así que Android no puede poner una encima de la otra.
 
 ## ¿Dónde puedo volver a revisar? {/* #where-can-i-check-again */}
 
-Vuelve a esta página para ver una novedad con fecha. Para una pregunta común sobre el producto, escribe [al equipo de Waylock](mailto:aoneahsan@gmail.com). Actualizaremos la página después de revisar la ficha pública y la app publicada.
+Esta página cambia cuando cambia el lanzamiento, y tendrá el enlace a Google Play en cuanto Waylock esté ahí. Para una pregunta común sobre el producto, escribe [al equipo de Waylock](mailto:aoneahsan@gmail.com).
