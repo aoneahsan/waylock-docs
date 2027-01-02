@@ -25,7 +25,9 @@ Android 版 Waylock 已向所有人开放。请[从 Waylock 网站下载](https:
 
 ## 怎样更新？ {/* #how-do-i-update-it */}
 
-有新版本时，应用会告诉你，“更新”按钮会打开下载页面。直接把新版本装在旧版本上，不要先卸载。
+有新版本时，应用会告诉你。点“立即更新”，应用会下载、检查新版本，再请 Android 安装。第一次更新时，Android 会请你允许 Waylock 安装应用。
+
+1.7.0 版会改为打开下载页面。直接把新版本装在旧版本上，不要先卸载。
 
 ## Waylock 在 Google Play 上架后会有什么变化？ {/* #what-changes-when-waylock-comes-to-google-play */}
 

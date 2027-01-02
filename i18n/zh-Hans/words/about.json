@@ -34,7 +34,7 @@
   "journey.9.body": "版本 1.5.0（代码 5）构建完成，修复了签名版本在打开地图时崩溃的问题。",
   "journey.10.body": "开发者访问上线：访问密钥、API、与 Claude 和 ChatGPT 等助手的连接、带签名的 Webhook，以及两步登录。",
   "journey.11.body": "版本 1.6.0（代码 6）构建完成，支持十种语言。",
-  "journey.12.body": "Waylock 向所有人开放。版本 1.7.0（代码 7）可以从网站下载。",
+  "journey.12.body": "Waylock 向所有人开放。版本 1.8.0（代码 8）可以从网站下载。",
   "journey.next.label": "日期未定",
   "journey.next.body": "在 Google Play 上架。在那之前，请从[下载页面](/download)获取应用。",
   "built.title": "Waylock 是怎么做的",

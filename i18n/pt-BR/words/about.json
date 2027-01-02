@@ -34,7 +34,7 @@
   "journey.9.body": "A versão 1.5.0 (código 5) é gerada, com uma correção para builds assinados que fechavam quando o mapa abria.",
   "journey.10.body": "O acesso para desenvolvedores entra no ar: chaves de acesso, uma API, uma conexão para assistentes como Claude e ChatGPT, webhooks assinados e login em duas etapas.",
   "journey.11.body": "A versão 1.6.0 (código 6) é gerada, em dez idiomas.",
-  "journey.12.body": "O Waylock é aberto a todos. A versão 1.7.0 (código 7) pode ser baixada pelo site.",
+  "journey.12.body": "O Waylock é aberto a todos. A versão 1.8.0 (código 8) pode ser baixada pelo site.",
   "journey.next.label": "Ainda sem data",
   "journey.next.body": "A página no Google Play. Até lá, o app está na [página de download](/download).",
   "built.title": "Como o Waylock é feito",

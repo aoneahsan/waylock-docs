@@ -25,7 +25,9 @@ Waylock pour Android est ouvert à tous. [Téléchargez-le depuis le site web de
 
 ## Comment le mettre à jour ? {/* #how-do-i-update-it */}
 
-L’application vous prévient quand une version plus récente est sortie, et son bouton Mettre à jour ouvre la page de téléchargement. Installez la nouvelle version par-dessus l’ancienne. Ne désinstallez pas avant.
+L’application vous prévient quand une version plus récente est sortie. Touchez Mettre à jour : elle télécharge la nouvelle version, la vérifie et demande à Android de l’installer. La première fois, Android vous demande d’autoriser Waylock à installer des applications.
+
+La version 1.7.0 ouvre la page de téléchargement à la place. Installez la nouvelle version par-dessus l’ancienne. Ne désinstallez pas avant.
 
 ## Qu’est-ce qui change quand Waylock arrive sur Google Play ? {/* #what-changes-when-waylock-comes-to-google-play */}
 

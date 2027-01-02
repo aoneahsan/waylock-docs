@@ -34,7 +34,7 @@
   "journey.9.body": "Se compila la versión 1.5.0 (código 5), con un arreglo para las compilaciones firmadas que se cerraban al abrir el mapa.",
   "journey.10.body": "Se activa el acceso para desarrolladores: claves de acceso, una API, una conexión para asistentes como Claude y ChatGPT, webhooks firmados e inicio de sesión en dos pasos.",
   "journey.11.body": "Se compila la versión 1.6.0 (código 6), en diez idiomas.",
-  "journey.12.body": "Waylock se abre a todo el mundo. La versión 1.7.0 (código 7) se puede descargar desde el sitio web.",
+  "journey.12.body": "Waylock se abre a todo el mundo. La versión 1.8.0 (código 8) se puede descargar desde el sitio web.",
   "journey.next.label": "Todavía sin fecha",
   "journey.next.body": "La ficha en Google Play. Hasta entonces, la app se obtiene en la [página de descarga](/download).",
   "built.title": "Cómo está hecho Waylock",

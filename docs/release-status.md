@@ -25,7 +25,9 @@ Waylock for Android is open to everyone. [Download it from the Waylock website](
 
 ## How do I update it?
 
-The app tells you when a newer version is out, and its Update button opens the download page. Install the new version over the old one. Don't uninstall first.
+The app tells you when a newer version is out. Tap Update now: it downloads the new version, checks it and asks Android to install it. The first time, Android asks you to let Waylock install apps.
+
+Version 1.7.0 opens the download page instead. Install the new version over the old one. Don't uninstall first.
 
 ## What changes when Waylock comes to Google Play?
 

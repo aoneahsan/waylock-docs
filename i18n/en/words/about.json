@@ -34,7 +34,7 @@
   "journey.9.body": "Version 1.5.0 (code 5) is built, with a fix for signed builds that crashed when the map opened.",
   "journey.10.body": "Developer access goes live: access keys, an API, a connection for assistants such as Claude and ChatGPT, signed webhooks and two-step sign-in.",
   "journey.11.body": "Version 1.6.0 (code 6) is built, in ten languages.",
-  "journey.12.body": "Waylock opens to everyone. Version 1.7.0 (code 7) can be downloaded from the website.",
+  "journey.12.body": "Waylock opens to everyone. Version 1.8.0 (code 8) can be downloaded from the website.",
   "journey.next.label": "Not dated yet",
   "journey.next.body": "A Google Play listing. Until then, the app comes from the [download page](/download).",
   "built.title": "How Waylock is built",

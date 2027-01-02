@@ -5,7 +5,7 @@
   "utilityStoryGate4": true,
   "utilityApprovedWords": {
     "/sitemap/": "463fc3be58e00e47",
-    "/feed/": "7118e76f4244ced1"
+    "/feed/": "d835f0c2e543ab49"
   },
   "routeControlsApprovedWords": "54ff09590c6722c6",
   "accountDataApprovedWords": "76a3f6cd96a91762",
@@ -13,8 +13,8 @@
   "hostedDeletionAndStatusProof": false,
   "websiteLegalLinksLive": true,
   "firstFeedPublicationDate": "2026-11-08",
-  "signedBuildVersion": "1.7.0",
-  "signedBuildVersionCode": 7,
+  "signedBuildVersion": "1.8.0",
+  "signedBuildVersionCode": 8,
   "storyGate4ApprovalLog": [
     {
       "date": "2026-12-18",
@@ -68,60 +68,71 @@
         "every page that said who can install Waylock, in ten languages"
       ],
       "note": "Owner chose \"Publish as finished\" in session for the words that say Waylock is open to everyone: ten languages, published when ready, he reviews them live."
+    },
+    {
+      "date": "2027-01-02",
+      "approvedBy": "owner",
+      "surfaces": [
+        "/feed/",
+        "/",
+        "/guide/release-status/",
+        "/about-developer/"
+      ],
+      "note": "The same \"Publish as finished\" answer, for the words of version 1.8.0: its number in the news line, and how the app now updates itself. Ten languages; he reviews them live."
     }
   ],
   "translationApprovedWords": {
     "zh-Hans": {
       "/sitemap/": "cc08321a11c682e1",
-      "/feed/": "3145347b317d5a3d",
+      "/feed/": "d6abc734f93589e3",
       "/guide/route-controls/": "7fcfbd78b1ac0167",
       "/guide/account-and-data/": "7a2eed3e62f98455"
     },
     "hi": {
       "/sitemap/": "2c5daae38b873c5f",
-      "/feed/": "a86e72d396fb6db3",
+      "/feed/": "ca1834f10cc22ca0",
       "/guide/route-controls/": "df7296ebf0036ab4",
       "/guide/account-and-data/": "6e58842ddbde2da1"
     },
     "es": {
       "/sitemap/": "fe0ba9c6d0a9e6ca",
-      "/feed/": "70e1d88914b08d50",
+      "/feed/": "82f3ec0b30d0a5f5",
       "/guide/route-controls/": "877e9096fd817df4",
       "/guide/account-and-data/": "157fd0daf89260d5"
     },
     "ar": {
       "/sitemap/": "96109ac9636c4318",
-      "/feed/": "2534a4c4f31d40c8",
+      "/feed/": "4e92ff7889055c8e",
       "/guide/route-controls/": "9aeb1749b6c2b62d",
       "/guide/account-and-data/": "eb38cf9bd43641dc"
     },
     "fr": {
       "/sitemap/": "e04fb84acbbb97b2",
-      "/feed/": "8454833fd6fab346",
+      "/feed/": "278d832933f6a605",
       "/guide/route-controls/": "914b544ffba852c1",
       "/guide/account-and-data/": "af36fd96c02ada53"
     },
     "pt-BR": {
       "/sitemap/": "10bbdaa511648cec",
-      "/feed/": "ee0f6f6672d9cec5",
+      "/feed/": "e4cdcd195ca3d428",
       "/guide/route-controls/": "e959b950344f1824",
       "/guide/account-and-data/": "f17f380fa35426a8"
     },
     "ru": {
       "/sitemap/": "63a437fa62cec402",
-      "/feed/": "2b674c9c5456cd42",
+      "/feed/": "972f18d3ff9dbf24",
       "/guide/route-controls/": "700ac1223bd31f98",
       "/guide/account-and-data/": "0e376194ad4cfce6"
     },
     "ja": {
       "/sitemap/": "c1b8145604941cf1",
-      "/feed/": "fe235bda2a6d1a74",
+      "/feed/": "0ca235728d8fae8f",
       "/guide/route-controls/": "31d149b49542749d",
       "/guide/account-and-data/": "e84dc50ea8a67889"
     },
     "ur": {
       "/sitemap/": "6197e6ca8f0dfc9e",
-      "/feed/": "6e18d5b9ac695246",
+      "/feed/": "7166fcf0fc4cebdd",
       "/guide/route-controls/": "0a6650795f1eb88f",
       "/guide/account-and-data/": "2a25ccf92d3f80f0"
     }
