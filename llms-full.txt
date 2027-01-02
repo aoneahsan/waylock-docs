@@ -2715,7 +2715,7 @@ The first version, v1 , went live.
 
 Source: https://waylock-docs.aoneahsan.com/guide/developers/two-step-sign-in/
 
-By the Waylock team · Last updated: 31 December 2026
+By the Waylock team · Last updated: 2 January 2027
 
 After Google, Waylock asks for a six-digit code from an app on your phone, so someone with your Google password still can't open your routes. It's optional for everyone and free on every plan. It lives on the website under Account → Two-step sign-in (opens in a new tab) , and in the Android app under Settings → Two-step sign-in . Turning it on in one turns it on for both.
 
@@ -2749,8 +2749,6 @@ A remembered browser never skips:
 
 - Allowing an assistant to change or delete anything.
 
-- Admin, for Waylock staff.
-
 The browser is remembered by a cookie only Waylock's server can read. It's listed on Two-step sign-in, under Remembered browsers on the website and Remembered devices in the app, where Forget or Forget all makes it ask for a code next time. Signing out forgets that browser too.
 
 Recent sign-ins lists where your account is signed in, and Sign out everywhere else signs out every other browser and device. The one you're using stays signed in.
@@ -2783,7 +2781,7 @@ What support can't do: see or send your recovery codes, read your keys or signin
 
 Choose Turn off two-step and type a code. Your remembered browsers and devices are forgotten too.
 
-Staff accounts keep two-step on; if a staff member's phone is gone, a more senior admin resets it from Admin. Admin asks for a fresh code at every staff sign-in, even on a remembered browser.
+Staff accounts keep two-step on; if a staff member's phone is gone, a more senior admin resets it from Admin.
 
 ---
 
